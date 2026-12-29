@@ -38,7 +38,7 @@ ul.task-list li input[type="checkbox"] {
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting-37eea08aefeeee20ff55810ff984fec1.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-2dc456a5dab08b554e8c7f43b672ec2f.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-886f52482f979aed299fb4325aa733cb.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -83,21 +83,21 @@ ul.task-list li input[type="checkbox"] {
 background: #9b0014;
       }
 </style>
-<link rel="icon" type="image/png" sizes="180x180" href="https://enricotoffalini.github.io/il-valore-del-voto/assets/favicon-180.png">
-<link rel="apple-touch-icon" href="https://enricotoffalini.github.io/il-valore-del-voto/assets/favicon-180.png">
+<link rel="icon" type="image/png" sizes="180x180" href="https://il-valore-del-voto.github.io/assets/favicon-180.png">
+<link rel="apple-touch-icon" href="https://il-valore-del-voto.github.io/assets/favicon-180.png">
 <meta property="og:type" content="website">
-<meta property="og:url" content="https://enricotoffalini.github.io/il-valore-del-voto/approfondimenti/fuoricorso.html">
+<meta property="og:url" content="https://il-valore-del-voto.github.io/approfondimenti/fuoricorso.html">
 
 
 <meta property="og:title" content="Perché tutti vogliono meno studenti fuori corso – Il valore del voto">
 <meta property="og:description" content="I soldi c’entrano, ma non spiegano tutto">
-<meta property="og:image" content="https://enricotoffalini.github.io/il-valore-del-voto/assets/social/fuoricorso.jpg">
+<meta property="og:image" content="https://il-valore-del-voto.github.io/assets/social/fuoricorso.jpg">
 <meta property="og:site_name" content="Il valore del voto">
 <meta property="og:locale" content="it_IT">
 <meta property="og:image:alt" content="Perché conta finire in tempo?">
 <meta name="twitter:title" content="Perché tutti vogliono meno studenti fuori corso – Il valore del voto">
 <meta name="twitter:description" content="I soldi c’entrano, ma non spiegano tutto">
-<meta name="twitter:image" content="https://enricotoffalini.github.io/il-valore-del-voto/assets/social/fuoricorso.jpg">
+<meta name="twitter:image" content="https://il-valore-del-voto.github.io/assets/social/fuoricorso.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image:alt" content="Perché conta finire in tempo?">
 </head>
@@ -549,22 +549,28 @@ if (window.matchMedia("(max-width: 767px)").matches) {
       tasti(v.map(function (x) { return x[0]; }), function (i) { var x = v[i]; dopo.style.transform = "translateX(" + x[1] / 6.7 * W + "px)"; e.c.textContent = "+" + x[1].toFixed(2).replace(".", ","); e.t.textContent = "deviazioni standard, con i biscotti in aula. Un giudizio medio supera circa il " + x[2] + "% di quelli dati senza."; }).scegli(0);
     },
     graduatoria: function () {
-      h("p", "guida", "Venti docenti ugualmente bravi. Chi vince il premio?");
-      var N = 20, n = 5, giri = 0, vinto = {}, pronto = false, g = tela(400, 206), Y = function (m) { return Math.max(30, Math.min(186, 108 - (m - 8) * 40)); };
+      var guida = h("p", "guida", " ");
+      var N = 20, n = 5, migliori = [6, 13], diversi = false, quota = {}, giri = 0, vinto = {}, pronto = false, g = tela(400, 206), Y = function (m) { return Math.max(30, Math.min(186, 108 - (m - 8) * 40)); };
       s("line", { x1: 0, x2: 400, y1: 108, y2: 108, "class": "vera" }, g); s("text", { x: 0, y: 12, "class": "fascia" }, g, "↑ giudizio medio degli studenti"); s("text", { x: 0, y: 204, "class": "fascia" }, g, "docente 1"); s("text", { x: 400, y: 204, "text-anchor": "end", "class": "fascia" }, g, "docente 20");
       var p = []; for (var i = 0; i < N; i++) { var c = s("circle", { r: 7 }, g); c.style.transform = "translate(" + (10 + i * 20) + "px,108px)"; p.push(c); }
       g.getBoundingClientRect();
       var e = esito(false);
       function norm() { return Math.sqrt(-2 * Math.log(1 - Math.random())) * Math.cos(2 * Math.PI * Math.random()); }
+      function medie() { return p.map(function (_, i) { var v = diversi && migliori.indexOf(i) >= 0 ? 8.5 : 8; for (var t = 0, k = 0; k < n; k++) t += Math.max(1, Math.min(10, Math.round(v + 1.5 * norm()))); return [t / n + Math.random() * 1e-6, i]; }); }
+      function primi(m) { return m.slice().sort(function (a, b) { return b[0] - a[0]; }).slice(0, 2).map(function (x) { return x[1]; }); }
+      function giusti() { // quota di premi che va ai due docenti migliori, in 2.000 prove
+        if (!quota[n]) { for (var s = 0, r = 0; r < 2000; r++) s += primi(medie()).filter(function (i) { return migliori.indexOf(i) >= 0; }).length; quota[n] = Math.round(s / 40); }
+        return quota[n];
+      }
       function gira() {
         giri++;
-        var m = p.map(function (_, i) { for (var t = 0, k = 0; k < n; k++) t += Math.max(1, Math.min(10, Math.round(8 + 1.5 * norm()))); return [t / n + Math.random() * 1e-6, i]; });
-        var top = m.slice().sort(function (a, b) { return b[0] - a[0]; }).slice(0, 2).map(function (x) { return x[1]; });
-        m.forEach(function (x, i) { var v = top.indexOf(i) >= 0; p[i].style.transform = "translate(" + (10 + i * 20) + "px," + Y(x[0]) + "px)"; p[i].setAttribute("class", v ? "lode" : ""); if (v) vinto[i] = 1; });
+        var m = medie(), top = primi(m);
+        m.forEach(function (x, i) { var v = top.indexOf(i) >= 0; p[i].style.transform = "translate(" + (10 + i * 20) + "px," + Y(x[0]) + "px)"; p[i].setAttribute("class", (v ? "lode" : "") + (diversi && migliori.indexOf(i) >= 0 ? " meglio" : "")); if (v) vinto[i] = 1; });
         top.sort(function (a, b) { return a - b; });
-        e.t.textContent = "In bianco i due premiati: i docenti " + (top[0] + 1) + " e " + (top[1] + 1) + ". " + (giri > 1 ? "In " + giri + " prove hanno vinto " + Object.keys(vinto).length + " docenti diversi, tutti bravi uguale." : "Non insegnano meglio degli altri: hanno solo trovato studenti più generosi. E con altri studenti?");
+        e.t.textContent = "In bianco i due premiati: i docenti " + (top[0] + 1) + " e " + (top[1] + 1) + ". " + (diversi ? "I due più bravi sono il 7 e il 14, cerchiati. Con " + n + " risposte, in 2.000 prove simulate, a loro va il " + giusti() + "% dei premi." : giri > 1 ? "In " + giri + " prove hanno vinto " + Object.keys(vinto).length + " docenti diversi, tutti bravi uguale." : "Non insegnano meglio degli altri: hanno solo trovato studenti più generosi. E con altri studenti?");
         b.textContent = "Ripeti con altri studenti";
       }
+      tasti(["Tutti ugualmente bravi", "Due più bravi degli altri"], function (i) { diversi = i === 1; giri = 0; vinto = {}; guida.textContent = diversi ? "Venti docenti, due insegnano meglio. Il premio li trova?" : "Venti docenti ugualmente bravi. Chi vince il premio?"; if (pronto) gira(); }).scegli(0);
       tasti(["5 risposte per docente", "50 risposte per docente"], function (i) { n = i ? 50 : 5; giri = 0; vinto = {}; if (pronto) gira(); }).scegli(0);
       var b = h("button", "tasto pieno", "Raccogli i questionari"); b.type = "button"; b.onclick = gira;
       pronto = true;
@@ -575,7 +581,7 @@ if (window.matchMedia("(max-width: 767px)").matches) {
       var d = h("div", "date"), q = []; for (var i = 0; i < 6; i++) q.push(h("span", "", String(i + 1), d));
       var g = document.createElement("div"); g.className = "variazioni"; g.setAttribute("aria-live", "polite");
       var r = v.map(function (x) { var o = h("div", "voce", "", g); h("span", "", x[0], o); var b = h("i", "", "", o); return [b, h("strong", "", "", o)]; });
-      var t = tasti(["Sei appelli l'anno", "Tre appelli l'anno"], function (k) {
+      var t = tasti(["Prima della riforma: sei appelli", "Dopo la riforma: tre appelli"], function (k) {
         q.forEach(function (x, i) { x.classList.toggle("via", k === 1 && i % 2 === 1); x.textContent = k ? i / 2 + 1 | 0 : i + 1; });
         r.forEach(function (x, i) { x[0].style.setProperty("--q", (k ? 100 + v[i][1] : 100) / 1.35 + "%"); x[1].textContent = k ? (v[i][1] > 0 ? "+" : "−") + Math.abs(v[i][1]) + "%" : "prima"; });
       });
@@ -633,9 +639,8 @@ if (window.matchMedia("(max-width: 767px)").matches) {
     ["j.labeco.2024.102567", "Dati amministrativi", "Bertoni, Rettore e Rocco 2024", "Un grande ateneo italiano, che l'articolo non nomina. Almeno un terzo delle differenze tra i giudizi sullo stesso corso viene da come ciascuno usa la scala. Invitano alla cautela nell'usarli per premiare i docenti."],
     ["0034654313496870", "Rassegna", "Spooren, Brockx e Mortelmans 2013", "Rassegna sulla validità delle opinioni degli studenti: molte domande cruciali restano senza una risposta chiara."],
     ["s11092-024-09450-9", "Meta-analisi", "Il riscontro degli studenti a scuola", "23 studi nelle scuole primarie e secondarie, non all'università. Dare ai docenti il riscontro degli studenti migliora un po' l'insegnamento (d = 0,27), di più se ricevono un aiuto per usarlo."],
-    ["j.euroecorev.2025.105222", "Quasi esperimento", "Bratti, Granato e Havari 2026", "Economia a Bologna, prima e dopo il passaggio da sei a tre appelli, a confronto con corsi dello stesso ateneo rimasti com'erano. La riforma comprendeva anche altri cambiamenti."],
+    ["j.euroecorev.2025.105222", "Quasi esperimento", "Bratti, Granato e Havari 2026", "Economia a Bologna, prima e dopo il passaggio da sei a tre appelli, a confronto con corsi dello stesso ateneo rimasti com'erano. La media degli esami alla laurea non è scesa. La riforma comprendeva anche altri cambiamenti."],
     ["ifn011", "Studio econometrico", "Bagues, Sylos Labini e Zinovyeva 2008", "Università pubbliche italiane. I voti cambiano molto tra atenei e corsi. Dove si superavano più esami, i laureati andavano in media peggio nel mercato del lavoro."],
-    ["archinternmed.2011.1662", "Studio osservazionale", "Fenton e colleghi 2012", "51.946 adulti americani. I pazienti più soddisfatti avevano meno accessi al pronto soccorso, ma più ricoveri, spese più alte e mortalità maggiore. Non dimostra una causa."],
     ["problems-caused-by-grade-inflation", "Post di blog", "Andrew Gelman, gennaio 2025", "Uno statistico della Columbia su che cosa si perde quando quasi tutti i voti sono alti: gli studenti più bravi devono distinguersi in altri modi."],
     // documenti
     ["LG_Nuclei_2026", "Linee guida", "ANVUR 2026", "Indicazioni per i Nuclei di valutazione. A pagina 13: le opinioni degli studenti non sono adatte a valutare i singoli docenti, ma sono essenziali per migliorare i corsi."],
@@ -796,7 +801,7 @@ if (window.matchMedia("(max-width: 767px)").matches) {
     }
       var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
       var mailtoRegex = new RegExp(/^mailto:/);
-        var filterRegex = new RegExp("https:\/\/enricotoffalini\.github\.io\/il-valore-del-voto");
+        var filterRegex = new RegExp("https:\/\/il-valore-del-voto\.github\.io");
       var isInternal = (href) => {
           return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
       }

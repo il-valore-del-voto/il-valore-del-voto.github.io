@@ -1,1 +1,1 @@
-Sitemap: https://enricotoffalini.github.io/il-valore-del-voto/sitemap.xml
+Sitemap: https://il-valore-del-voto.github.io/sitemap.xml

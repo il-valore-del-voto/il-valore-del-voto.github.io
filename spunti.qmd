@@ -13,7 +13,7 @@ Da tenere in tasca quando qualcuno propone un nuovo premio o indicatore.
 Il grosso, qui, è culturale. Prima di cambiare le regole vorremmo cambiare il modo in cui ne parliamo.
 :::
 
-Non abbiamo una riforma da far approvare. Ci piacerebbe che di voti, premi e appelli si discutesse con la stessa curiosità, e la stessa pignoleria, che mettiamo nel discutere i dati di una ricerca. Quelli che seguono sono spunti. Qualcuno sarà sbagliato, e ci interessa capire quale.
+Quelli che seguono sono spunti. Qualcuno sarà sbagliato, e ci interessa capire quale.
 
 ## Parlare dei voti che diamo
 
@@ -21,7 +21,7 @@ Dei punteggi di soddisfazione, nei Consigli di corso di studio, si parla di cont
 
 Eppure chi insegna fa i conti ogni giorno con questo problema, di solito da solo. La soddisfazione di chi ascolta si gioca su un equilibrio delicato tra la qualità degli obiettivi e un po' di condiscendenza, che ben dosata può anche fare bene. Aggiungo un argomento difficile, o faccio un ripasso in più?
 
-Varrebbe la pena parlarne anche con gli studenti. Che cosa si aspettano da un voto? Preferirebbero un 30 che prendono tutti o un 27 che dice qualcosa?
+Varrebbe la pena parlarne anche con gli studenti. Che cosa si aspettano da un voto? Preferirebbero un 30 che prendono in tanti o un 27 che dice qualcosa? Oggi, con borse e selezioni che guardano solo il numero, scegliere il 30 è ragionevole. Ma se chi legge potesse vedere quanto vale quel 27, risponderebbero ancora così?
 
 ## Cinque domande da tenere in tasca {#prove}
 
@@ -55,7 +55,7 @@ Lo stesso contesto farebbe comodo a chi coordina i corsi, che oggi vede la soddi
 
 ### Provare con meno appelli {#appelli}
 
-A [Bologna](appelli.qmd) è andata bene. Andrebbe bene anche altrove? Si potrebbe provare in qualche insegnamento, come faremmo per uno studio: confrontandolo con insegnamenti simili, decidendo prima che cosa guardare e offrendo più sostegno durante il corso. Con un'attenzione in più per chi lavora, ha figli, è malato o ha una disabilità.
+A [Bologna](appelli.qmd) è andata bene. Andrebbe bene anche altrove? Si potrebbe provare in qualche insegnamento, come faremmo per uno studio: confrontandolo con insegnamenti simili, decidendo prima che cosa guardare (non solo quanti esami si superano, ma anche come vanno quelli successivi) e offrendo più sostegno durante il corso. Con un'attenzione in più per chi lavora, ha figli, è malato o ha una disabilità.
 
 ### Guardare anche che cosa si impara {#misure}
 
@@ -77,7 +77,7 @@ Intanto c'è un'abitudine che non costa niente. Quando un indicatore di velocit�
 Molto si può fare senza aspettare nessuno. Chi insegna può spiegare in aula che cosa distingue un voto dall'altro, e confrontare qualche prova con un collega. Chi studia può usare i commenti dei questionari per raccontare che cosa non ha funzionato, e che cosa invece è servito anche se era faticoso. Chi siede in una commissione può portare una delle cinque domande.
 
 ::: {.qui}
-A Psicologia siamo in tanti a costruire questionari, verificarne la validità e progettare esperimenti. Ci sembra un buon posto da cui cominciare a ragionarne insieme, anche (e volentieri) con chi non è d'accordo.
+A Psicologia ci piacerebbe cominciare a ragionarne insieme, anche (e volentieri) con chi non è d'accordo.
 :::
 
 ::: {.avanti}

@@ -17,7 +17,7 @@ No, vogliamo voti che dicano qualcosa. Se in magistrale il 110 e lode ce l'hanno
 
 ### Un voto alto non mi aiuta a trovare lavoro o a vincere un concorso?
 
-Se lo hai solo tu, sì. Se ce l'hanno tutti il vantaggio sparisce, e la selezione si sposta su tirocini, contatti e master a pagamento. Ti sembrano criteri più equi di un buon esame?
+Sì, e finché si guarda il voto e basta è ragionevole volerlo alto. Ma se ce l'hanno in tanti il vantaggio si riduce, e la selezione può spostarsi su tirocini, contatti e master a pagamento. Ti sembrano criteri più equi di un buon esame?
 
 ### Le mie opinioni sui corsi non contano più?
 
@@ -25,7 +25,7 @@ Contano, e vorremmo che fossero lette meglio. Un commento preciso ("le regole de
 
 ### Con meno appelli non rischio di restare indietro?
 
-A Economia, a [Bologna](../appelli.qmd), è successo il contrario: meno abbandoni, più crediti, più lauree nei tempi ([Bratti, Granato e Havari 2026](https://doi.org/10.1016/j.euroecorev.2025.105222)). È un solo caso, e varrebbe la pena [provare altrove](../spunti.qmd#appelli) con un'attenzione in più per chi lavora, ha figli, è malato o ha una disabilità.
+A Economia, a [Bologna](../appelli.qmd), dopo una riforma che li ha dimezzati, è successo il contrario: meno abbandoni, più crediti, più lauree nei tempi ([Bratti, Granato e Havari 2026](https://doi.org/10.1016/j.euroecorev.2025.105222)). È un solo caso, e su chi lavora non dà risultati a parte. Varrebbe la pena [provare altrove](../spunti.qmd#appelli), controllando proprio questo e con un'attenzione in più anche per chi ha figli, è malato o ha una disabilità.
 
 ## Per chi insegna
 
@@ -70,7 +70,3 @@ Sì, e infatti ci piacerebbe che se ne facessero altri. Con uno studio, anche be
 ### Perché dovrei fidarmi di voi?
 
 Non devi. Quasi ogni numero ha un link alla fonte (le [due eccezioni](dati.qmd#eccezioni) sono dichiarate), i [dati si possono scaricare](dati.qmd) e nelle pagine sui singoli temi c'è un riquadro su ciò che i dati non dimostrano.
-
-### Perché proprio voi, a Psicologia?
-
-Perché i numeri di cui parliamo sono anche i nostri, e perché misurare, validare e studiare gli incentivi è il nostro lavoro. Il manifesto, però, è scritto per tutte le discipline.

@@ -33,7 +33,7 @@ Undici magistrali di Psicologia nella stessa università. In una il 110 e lode l
 :::
 ::::
 
-Chi ha scritto questo manifesto insegna qui, e prima di chiedere agli altri di cambiare conviene guardarsi in casa. Questa pagina parla ai colleghi e agli studenti della Scuola di Psicologia, con dati quasi tutti pubblici, che chiunque può ricontrollare.
+Chi ha scritto questo manifesto insegna qui, e questa pagina parla prima di tutto ai colleghi e agli studenti della Scuola di Psicologia. I dati sono quasi tutti pubblici, e chiunque può ricontrollarli.
 
 ## I voti di laurea, in triennale e in magistrale {#livelli}
 
@@ -55,17 +55,23 @@ Ne esce una salita ripida, da circa un terzo dei laureati a circa la metà, e po
 
 Quale numero usare, allora? Il solo 2025 ci farebbe sembrare più severi di quanto siamo stati, il solo 2022 più generosi. Mettendo insieme i laureati degli ultimi cinque anni si arriva a **circa il 48%**. È una stima, quindi guardate più l'andamento che la singola cifra. Il massimo cade negli anni degli esami a distanza: sarà un caso? Questi dati non bastano per dirlo.
 
-## Undici magistrali, undici metri
+## Undici magistrali, dal 16% al 60% di lodi
 
 ![Voti di laurea nelle magistrali di Psicologia a Padova, laureati 2025. Tra parentesi il numero di laureati; in basso, per confronto, Psicologia in tutta Italia. Le quote più piccole non hanno la cifra: sono nei [dati](approfondimenti/dati.qmd). Elaborazione nostra su dati [AlmaLaurea](https://www2.almalaurea.it/cgi-php/universita/statistiche/visualizza.php?anno=2025&corstipo=LS&ateneo=70019&facolta=tutti&gruppo=6&livello=2&area4=tutti&pa=70019&classe=tutti&postcorso=tutti&isstella=0&presiui=tutti&disaggregazione=postcorso&LANG=it&CONFIG=profilo).](figs/lode_psicologia_padova.png){fig-alt="Barre divise in quattro fasce di voto per undici corsi magistrali di Psicologia a Padova. Il 110 e lode va dal 15,7% al 59,8%, i voti sotto 100 da zero al 34,7%. In Psicologia in Italia: 42,9% e 13,3%."}
 
-Non è una classifica, e un corso in alto non ha fatto niente di male. Gli studenti, le dimensioni e i contenuti sono diversi, e dove i laureati sono poche decine le percentuali oscillano. Ma chi legge "110 e lode in Psicologia, Padova" su un curriculum, come fa a sapere quale di questi undici metri è stato usato?
+Non è una classifica, e un corso in alto non ha fatto niente di male. Gli studenti, le dimensioni e i contenuti sono diversi, e dove i laureati sono poche decine le percentuali oscillano. Ma chi legge "110 e lode in Psicologia, Padova" su un curriculum, come fa a sapere se in quel corso era un voto raro o il più comune?
 
 ## Agli esami, soprattutto dal 27 in su
 
 ![Voti degli esami superati nei corsi di Psicologia a Padova: 51.411 esami nelle triennali, 38.762 nelle magistrali. In rosso i voti da 27 in su. Elaborazione nostra sulle [tabelle ECTS 2025/26](https://wwwassets.unipd.it/sites/default/files/pdf_imported_files/Psicologia_ECTS_2526._0.pdf) dell'Ateneo.](figs/voti_esami_psicologia.png){fig-alt="Distribuzione dei voti d'esame: da 27 in su il 62% nelle triennali e il 75% nelle magistrali."}
 
 La scala va da 18 a 30 e lode, e noi ne usiamo soprattutto l'ultimo pezzo. I voti da 27 in su sono il 62% nelle triennali e il 75% nelle magistrali. Il voto più frequente, in entrambi i casi, è 30.
+
+## I punti che non vengono dagli esami
+
+Una parte del voto di laurea non viene dagli esami. In una [triennale di Psicologia](https://www.psicologia.unipd.it/sites/psicologia.unipd.it/files/rpf-L3_1.pdf#page=7) si possono aggiungere alla media fino a 8 punti: 4 per la prova finale, 2 per le lodi, 2 per chi finisce in tempo. In una [magistrale](https://www.psicologia.unipd.it/regolamento-prove-finali-corso-psicologia-di-comunit%C3%A0-della-promozione-del-benessere-e-del) una prova finale giudicata "buona" vale da 4 a 6 punti, più 2 per chi finisce in tempo.
+
+Facciamo un esempio. Con la media del 28 si parte da 102,7. Una prova finale "buona", la laurea in corso, e si può arrivare a 110. Ma due punti di velocità che cosa c'entrano con quello che si è imparato?
 
 ## Il gradimento è pubblico, i voti no {#asimmetria}
 
@@ -91,12 +97,6 @@ Mettere in piazza i voti dei singoli docenti sarebbe un altro errore. Ci sembrer
 ![Voto medio di laurea magistrale in Psicologia a Padova (110 e lode = 113). Elaborazione nostra su dati [AlmaLaurea](https://www2.almalaurea.it/cgi-php/universita/statistiche/visualizza.php?anno=tutti&corstipo=LS&ateneo=70019&facolta=tutti&gruppo=6&livello=2&area4=tutti&pa=70019&classe=tutti&postcorso=tutti&isstella=0&presiui=tutti&disaggregazione=&LANG=it&CONFIG=profilo).](figs/voto_psicologia_padova.png){fig-alt="Linea del voto medio di laurea magistrale: 110,7 nel 2005, 106,3 nel 2014, 109,1 nel 2022, 107,6 nel 2025."}
 
 I nostri voti non salgono da vent'anni senza sosta, come a volte si sente dire. Sono scesi fino al 2014, risaliti fino al 2022 e poi calati di nuovo (e i primi anni vanno presi con prudenza, perché i primi laureati della riforma erano pochi e in gran parte in corso). Il livello però è sempre stato alto. Con una media che non scende mai sotto 106, lo spazio per distinguere è poco.
-
-## I punti che non vengono dagli esami
-
-Una parte del voto di laurea non viene dagli esami. In una [triennale di Psicologia](https://www.psicologia.unipd.it/sites/psicologia.unipd.it/files/rpf-L3_1.pdf#page=7) si possono aggiungere alla media fino a 8 punti: 4 per la prova finale, 2 per le lodi, 2 per chi finisce in tempo. In una [magistrale](https://www.psicologia.unipd.it/regolamento-prove-finali-corso-psicologia-di-comunit%C3%A0-della-promozione-del-benessere-e-del) una prova finale giudicata "buona" vale da 4 a 6 punti, più 2 per chi finisce in tempo.
-
-Facciamo un esempio. Con la media del 28 si parte da 102,7. Una prova finale "buona", la laurea in corso, e si può arrivare a 110. Ma due punti di velocità che cosa c'entrano con quello che si è imparato?
 
 ## Che cosa si potrebbe provare a Psicologia
 

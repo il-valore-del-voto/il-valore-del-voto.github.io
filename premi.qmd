@@ -6,7 +6,7 @@ subtitle: "All'Università di Padova la soddisfazione degli studenti può valere
 ---
 
 ::: {.palco data-scena="graduatoria"}
-È una simulazione con dati inventati, non i risultati del premio. Come nel premio di Padova, vince il primo 10% (qui 2 docenti su 20) e bastano 5 risposte.
+È una simulazione con dati inventati, non i risultati del premio. Come nel premio di Padova, vince il primo 10% (qui 2 docenti su 20) e bastano 5 risposte. Supponiamo che in media i giudizi riflettano la bravura, l'ipotesi più favorevole al premio. Il mezzo punto in più dei due docenti migliori l'abbiamo scelto noi.
 :::
 
 ::: {.tesi}
@@ -39,17 +39,19 @@ Le regole sono pubbliche, sul [sito dell'Ateneo](https://www.unipd.it/premialita
 
 | | |
 |:---|:---------|
-| **Chi concorre** | Ricercatori a tempo determinato (RTDa, RTDb, RTT) a tempo pieno, cioè chi non è ancora professore. I professori associati e ordinari no |
+| **Chi può vincere** | Ricercatori a tempo determinato (RTDa, RTDb, RTT) a tempo pieno, cioè chi non è ancora professore. I professori associati e ordinari no |
 | **Che cosa conta** | Il punteggio della domanda sulla "soddisfazione complessiva" |
 | **Quali corsi** | Almeno 15 ore di didattica e almeno 5 risposte di studenti frequentanti |
 | **Come si vince** | Si entra nel primo 10% del proprio corso di studio: 500 euro lordi. Entro il 25%: attestato di merito |
 | **Chi è escluso** | Chi ha un altro insegnamento sotto la mediana del proprio corso di studio |
 | **Risultato 2023/24** | 704 ricercatori a tempo determinato valutati, 107 premi, 192 attestati |
-| **Spesa 2023/24** | 71.855,85 euro |
+| **Spesa 2023/24** | 71.855,85 euro, cioè 671,55 a premio: i 500 lordi che riceve il ricercatore più gli oneri a carico dell'Ateneo |
 
-Il premio è nato per il 2023/24 ed è stato confermato per il 2024/25 (di questa conferma [non abbiamo un documento pubblico](approfondimenti/dati.qmd#eccezioni)). È ancora un'iniziativa giovane, e forse è il momento migliore per ragionarci sopra.
+In graduatoria entrano tutti gli insegnamenti del corso di studio, anche quelli di associati e ordinari, ma il premio va solo ai ricercatori. Per questo i premiati possono essere il 15% dei ricercatori valutati, e non il 10%. Può darsi che ricevano in media punteggi più alti, o che conti il numero di insegnamenti: chi ne ha più di uno ha più occasioni di vincere, ma anche di essere escluso.
 
-L'intenzione è buona, e la condividiamo: chi insegna bene merita di essere riconosciuto, e succede di rado. Sullo strumento, invece, abbiamo qualche perplessità, per almeno tre motivi.
+Il premio è nato per il 2023/24 ed è stato confermato per il 2024/25, con gli stessi criteri (decreto rettorale n. 2959 del 2026, [che in rete non abbiamo trovato](approfondimenti/dati.qmd#eccezioni)). È ancora un'iniziativa giovane, e forse è il momento migliore per ragionarci sopra.
+
+L'intenzione è buona, e la condividiamo: chi insegna bene merita di essere riconosciuto, e succede di rado. Con chi ha ricevuto il premio, ovviamente, non ce l'abbiamo. Sullo strumento, invece, abbiamo qualche perplessità, per almeno tre motivi.
 
 ## Perché il criterio del premio ci lascia perplessi
 
@@ -86,9 +88,7 @@ Con cinque risposte si entra in graduatoria. Basta quindi uno studente un po' pi
 | Do voti che distinguono | Faccio capire che sarò di manica larga |
 | | Porto i cioccolatini |
 
-La prima riga è la stessa, e questo spiega perché l'idea del premio sembri sensata. È dalla seconda in poi che le strade si dividono. Un'ovvia considerazione economica suggerisce che si comincerà dai fattori che costano meno. Chi non si piega al gioco lo fa solo per un surplus di etica individuale, cioè per lo sforzo di restare indifferente agli incentivi.
-
-Anche in medicina la soddisfazione è molto usata come indicatore di qualità. [Fenton e colleghi 2012](https://doi.org/10.1001/archinternmed.2011.1662) hanno seguito un campione nazionale di circa 52.000 adulti americani. A parità di condizioni di salute e di altre caratteristiche, il quarto più soddisfatto delle cure andava un po' meno al pronto soccorso del quarto meno soddisfatto, ma aveva più ricoveri, spese più alte e una mortalità superiore del 26%. Lo studio è osservazionale e non dimostra una causa. Riguarda i pazienti, non gli studenti. Però mostra che piacere e fare bene possono essere due cose diverse.
+La prima riga è la stessa, e questo spiega perché l'idea del premio sembri sensata. È dalla seconda in poi che le strade si dividono. Un'ovvia considerazione economica suggerisce che si comincerà dai fattori che costano meno.
 
 ## E se togliessimo i 500 euro? {#reputazione}
 
@@ -100,14 +100,12 @@ Qualcosa cambierebbe, ma non tutto. L'incentivo resta soprattutto sociale. Nella
 
 Una soglia così bassa ha senso, perché serve a scoprire i problemi gravi. Ma quel numero gira anche dove nessuna regola lo prevede. In una commissione, in un corridoio, nella testa di chi deve preparare un esame e *pensa* che qualcuno, prima o poi, lo guarderà. Quanto pesa? Non lo sappiamo. Ma non ce ne chiamiamo fuori: insegniamo anche noi, e un punteggio alto fa piacere e fa comodo anche a noi.
 
-Con chi ha ricevuto il premio non ce l'abbiamo, ovviamente. Ce l'abbiamo con il criterio, anche quando ci favorisce.
-
 ::: {.limiti}
 Non abbiamo prove che il premio di Padova abbia già cambiato il modo di insegnare o di dare i voti, e non abbiamo trovato nessuna valutazione pubblica dei suoi effetti. Sarebbe utile averne una.
 :::
 
 ::: {.qui}
-Il premio riguarda solo i ricercatori a tempo determinato. Associati e ordinari, che hanno già un posto stabile, non concorrono. L'incentivo arriva quindi proprio ai colleghi in posizione più delicata, per i quali un punteggio basso può pesare di più. Si calcola dentro ogni corso di studio e mette quindi in fila persone che dovrebbero progettare insieme lo stesso percorso. A Psicologia le competenze per costruire una misura migliore non mancano. [Qualche idea →](spunti.qmd#premi)
+Il premio riguarda solo i ricercatori a tempo determinato. Associati e ordinari, che hanno già un posto stabile, stanno nella stessa graduatoria ma non possono vincerlo. L'incentivo arriva quindi proprio ai colleghi in posizione più delicata, per i quali un punteggio basso può pesare di più. Si calcola dentro ogni corso di studio e mette quindi in fila persone che dovrebbero progettare insieme lo stesso percorso. A Psicologia le competenze per costruire una misura migliore non mancano. [Qualche idea →](spunti.qmd#premi)
 :::
 
 ::: {.avanti}

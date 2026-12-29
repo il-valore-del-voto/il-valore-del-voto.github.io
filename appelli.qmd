@@ -10,7 +10,7 @@ Economia, Bologna: effetti stimati di una riorganizzazione che comprendeva il ta
 :::
 
 ::: {.tesi}
-Più appelli aiutano a laurearsi? A Economia, a Bologna, li hanno dimezzati. E i laureati sono aumentati.
+Più appelli aiutano a laurearsi? A Economia, a Bologna, li hanno dimezzati, riorganizzando gli esami. E i laureati sono aumentati.
 :::
 
 :::: {.numeri}
@@ -35,7 +35,7 @@ Più appelli aiutano a laurearsi? A Economia, a Bologna, li hanno dimezzati. E i
 
 ## Gli appelli in Italia, un sistema insolito
 
-Ogni sessione offre di solito due o tre date per esame. Chi non passa ci riprova dopo poche settimane, chi passa può rifiutare il voto e ripresentarsi. A chi viene da fuori va spiegato due volte, perché in altri paesi non funziona così.
+Ogni sessione offre di solito due o tre date per esame. Chi non passa ci riprova dopo poche settimane, chi passa può rifiutare il voto e ripresentarsi. In altri paesi non funziona così.
 
 Con tanta flessibilità dovremmo laurearci prima e perdere meno studenti per strada. Succede il contrario. Per la Commissione europea la libera ripetizione degli esami è uno dei **disincentivi** da eliminare proprio per ridurre abbandoni e ritardi (lo scrive nel [rapporto 2026 sull'Italia](http://publications.europa.eu/resource/cellar/6f9d0be8-5f63-11f1-9af0-01aa75ed71a1.0001.03/DOC_1), un documento di lavoro dei suoi uffici).
 
@@ -43,7 +43,7 @@ Con tanta flessibilità dovremmo laurearci prima e perdere meno studenti per str
 
 Massimiliano Bratti, Silvia Granato ed Enkelejda Havari hanno studiato il passaggio da sei a tre appelli in un articolo sull'[*European Economic Review*](https://doi.org/10.1016/j.euroecorev.2025.105222), ad accesso aperto. Hanno confrontato i corsi di Economia, prima e dopo, con corsi dello stesso ateneo in cui non era cambiato niente (soprattutto di scienze politiche e psicologia).
 
-![Effetti stimati del passaggio da sei a tre appelli l'anno. Grafico nostro su dati di [Bratti, Granato e Havari 2026](https://doi.org/10.1016/j.euroecorev.2025.105222) (CC BY 4.0).](figs/bologna_appelli.png){fig-alt="Barre: abbandono al primo anno -32%, crediti +33%, esami superati +22%, laurea nei tempi +22%, conseguimento della laurea +7%."}
+![Effetti stimati della riforma che ha portato gli appelli da sei a tre l'anno. Grafico nostro su dati di [Bratti, Granato e Havari 2026](https://doi.org/10.1016/j.euroecorev.2025.105222) (CC BY 4.0).](figs/bologna_appelli.png){fig-alt="Barre: abbandono al primo anno -32%, crediti +33%, esami superati +22%, laurea nei tempi +22%, conseguimento della laurea +7%."}
 
 Gli stessi effetti in valore assoluto, sempre da Bratti, Granato e Havari:
 
@@ -55,22 +55,32 @@ Gli stessi effetti in valore assoluto, sempre da Bratti, Granato e Havari:
 | Laurea entro i tempi previsti | +9,1 punti percentuali |
 | Conseguimento della laurea | +5,7 punti percentuali |
 
-Come si spiega? Una nostra ipotesi: con molte date a disposizione si rimanda, oppure ci si presenta "per provare". Con poche si studia durante il corso e si arriva preparati. Chiunque abbia fatto l'università in Italia riconoscerà almeno uno dei due comportamenti.
+Come si spiega? Una nostra ipotesi: con molte date a disposizione si rimanda, oppure ci si presenta "per provare". Con poche si studia durante il corso e si arriva preparati.
+
+### Sono stati proprio gli appelli?
+
+Sembra di sì. Test d'ingresso per tutti, lezioni più compatte e l'invito ai docenti a fare prove intermedie erano arrivati un anno prima, e in quell'anno gli autori non vedono miglioramenti. Insieme al taglio degli appelli alcuni corsi di laurea sono stati accorpati e ne è nato uno in inglese, ma i risultati sul primo anno reggono anche guardando solo i corsi che c'erano sia prima sia dopo.
+
+### Più esami superati. E la preparazione?
+
+È la domanda che facciamo a tutti gli indicatori di velocità, e vale anche qui. Gli autori hanno guardato i voti: tra chi si è laureato la media degli esami non è scesa, anzi è salita di circa 0,7 punti su 30. È un buon indizio, da leggere con prudenza perché la riforma ha cambiato anche chi arriva alla laurea. E sono sempre voti, dati dai docenti di quei corsi: un esame comune ed esterno direbbe di più.
 
 ## E chi parte svantaggiato?
 
 È l'obiezione più seria. Chi lavora, o ha meno sostegno a casa, potrebbe avere più bisogno di date. Gli autori hanno controllato usando il tipo di scuola superiore come indizio della condizione familiare, e trovano che la riforma ha aiutato anche gli studenti arrivati dagli istituti tecnici e professionali.
+
+È un po' rassicurante anche per chi lavora: gli autori ricordano che a lavorare durante gli studi sono più spesso gli studenti di famiglie svantaggiate. Su chi lavora, però, lo studio non dà risultati a parte, e prima di provare altrove bisognerebbe guardare anche questo.
 
 ## Quanto tempo costa un appello?
 
 Una prova nuova da scrivere, la sorveglianza, la correzione, la registrazione. Moltiplicato per ogni data, in ogni insegnamento. Quelle ore si potrebbero usare per prove fatte meglio, con domande aperte e casi da discutere, e per restituire agli studenti qualcosa di più di un numero. A patto, naturalmente, di usarle davvero così.
 
 ::: {.limiti}
-È un solo studio, in una sola facoltà, e la riduzione degli appelli faceva parte di una riorganizzazione più ampia, con prove intermedie, test d'ingresso e un nuovo calendario. Gli autori non trovano segni chiari che i risultati dipendano da voti più generosi, ma non possono escluderlo, e avvertono che altrove potrebbe andare diversamente. Per questo ci piacerebbe vedere qualche altra prova, più che una regola per tutti.
+È un solo studio, in una sola facoltà. Gli autori non trovano segni chiari che i risultati dipendano da voti più generosi, ma non possono escluderlo, e avvertono che altrove potrebbe andare diversamente. Per questo ci piacerebbe vedere qualche altra prova, più che una regola per tutti.
 :::
 
 ::: {.qui}
-Il [calendario 2025/26](https://www.psicologia.unipd.it/sites/psicologia.unipd.it/files/periodi%20attivita%20didattiche%20a.a.%2025-26.pdf) prevede tre sessioni, da metà gennaio a metà settembre. La Scuola di Psicologia è grande, con molti corsi simili tra loro, e insegna a progettare studi. Chi meglio per provarci? [Come si potrebbe fare →](spunti.qmd#appelli)
+Il [calendario 2025/26](https://www.psicologia.unipd.it/sites/psicologia.unipd.it/files/periodi%20attivita%20didattiche%20a.a.%2025-26.pdf) prevede tre sessioni, da metà gennaio a metà settembre. La Scuola di Psicologia è grande, con molti corsi simili tra loro: le condizioni per un confronto ci sono. [Come si potrebbe fare →](spunti.qmd#appelli)
 :::
 
 ::: {.avanti}

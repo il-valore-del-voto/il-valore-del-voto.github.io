@@ -10,7 +10,7 @@ Certificato immaginario, percentuali vere: due magistrali di Psicologia a Padova
 :::
 
 ::: {.tesi}
-Due persone si presentano allo stesso concorso, tutte e due con 110 e lode. Per una era un voto raro, per l'altra la norma. Chi legge non lo saprà mai.
+Due persone si presentano allo stesso concorso, tutte e due con 110 e lode. Per una era un voto raro, per l'altra la norma. Dal solo voto, chi legge non può saperlo.
 :::
 
 ## Due corsi, lo stesso voto
@@ -33,6 +33,12 @@ Prendiamo due magistrali di Psicologia dell'Università di Padova, laureati 2025
 
 Chi si è laureato nel corso A è più bravo? Non necessariamente. Ma le due informazioni non sono equivalenti, e un certificato potrebbe dirlo con mezza riga: *110 e lode, come il 16% dei laureati dello stesso corso*. Nessun voto cambia, nessuna quota da rispettare.
 
+## Il contesto non toglie il soffitto {#soffitto}
+
+Se nel corso B la lode l'ha presa il 60% dei laureati, scriverlo sul certificato non aiuta a distinguere tra quelle persone: restano tutte alla pari. L'informazione che manca nel voto il contesto non può rimetterla. Per averla bisognerebbe tornare a usare più spazio nella scala.
+
+Serve di più con gli altri voti. Prendiamo un 102. Nel corso A più di un laureato su tre ha preso meno di 100, nel corso B uno su venti. Lo stesso 102 sta quindi verso la metà del gruppo in un caso, tra gli ultimi nell'altro.
+
 ## Un voto con il contesto esiste già
 
 - **In Europa.** La [guida ECTS](https://education.ec.europa.eu/education-levels/higher-education/inclusive-and-connected-higher-education/european-credit-transfer-and-accumulation-system) prevede che gli atenei pubblichino la distribuzione dei voti, per convertirli da un paese all'altro. L'Università di Padova [lo fa](https://www.unipd.it/tabella-ects-conversione-voti), ma per classe di laurea: tutti i corsi della stessa classe hanno la stessa tabella.
@@ -46,10 +52,10 @@ Manca l'ultimo passo, cioè portare questa informazione dove si decide davvero: 
 | A favore | Contro |
 |:--|:--|
 | Non tocca i voti né la libertà di chi valuta | Può aumentare la competizione tra studenti |
-| Toglie il vantaggio di avere un metro generoso | In un corso molto selettivo un buon laureato può risultare a metà classifica |
+| Fa vedere se in quel corso un voto era raro o comune | Non dice perché: metro generoso o studenti molto preparati? In un corso molto selettivo un buon laureato può risultare a metà classifica |
 | Usa dati che ci sono già | Con pochi laureati il dato è instabile: servono più anni insieme |
 
-Il secondo limite è il più serio. Per questo il contesto va messo **accanto** al voto, senza sostituirlo, e andrebbe letto insieme a una descrizione del corso.
+Soffitto a parte, tra i limiti della tabella il più serio è il secondo. Per questo il contesto va messo **accanto** al voto, senza sostituirlo, e andrebbe letto insieme a una descrizione del corso.
 
 ## Prova tu
 

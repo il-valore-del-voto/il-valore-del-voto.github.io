@@ -35,21 +35,23 @@ Che cosa ci dice un 110 e lode, se in Italia, in magistrale, lo prendono quattro
 
 ::: {.premessa}
 ::: {.sotto}
-Poco. E il voto è solo il pezzo più visibile. I fondi alle università seguono i tempi di laurea, i premi ai docenti seguono il gradimento, e che cosa si sia imparato nel frattempo non lo controlla quasi nessuno. Ogni scelta avrà avuto le sue ragioni. Messe insieme, però, a nostro parere ci stanno portando verso un laureificio.
+Poco, se vogliamo riconoscere chi ha fatto molto più degli altri. E il voto è solo il pezzo più visibile. Crediti, lauree nei tempi e gradimento possono portare fondi, premi o reputazione, e che cosa si sia imparato nel frattempo non lo controlla quasi nessuno. Ogni scelta avrà avuto le sue ragioni. Messe insieme, però, a nostro parere ci stanno portando verso un laureificio.
 :::
 
 ::: {}
-Questo manifesto **nasce a Psicologia, a Padova, e parla per primi a noi**, perché i voti, i premi e gli appelli di cui discutiamo sono anche i nostri. Il meccanismo riguarda comunque tutta l'università italiana, qualunque sia la disciplina.
+Questo manifesto **nasce a Psicologia, a Padova, e parla per primi a noi**, perché i voti, i premi e gli appelli di cui discutiamo sono anche i nostri, e costruire misure e studiare gli incentivi è il mestiere di molti di noi. Il meccanismo riguarda comunque tutta l'università italiana, qualunque sia la disciplina.
 
-Nel 2025, in Italia, ha preso 110 e lode il 40,7% dei laureati magistrali. A Psicologia a Padova, tra il 2021 e il 2025, circa il 48%: nel 2014 era un terzo, nel 2022 più o meno la metà, nel 2025 il 41,3%. In Italia la quota si muove molto meno, e nella media degli stessi cinque anni è intorno al 44% ([tutti gli anni](padova.qmd#stima)).
+A Psicologia a Padova, nella media 2021-2025, il 110 e lode in magistrale l'ha preso circa il 48% dei laureati, in Italia circa il 44%. Sono stime nostre, [spiegate qui](padova.qmd#stima).
 
 ::: {.nota}
-Lauree magistrali biennali. AlmaLaurea pubblica la quota di 110 e lode [solo per il 2025](https://www2.almalaurea.it/cgi-php/universita/statistiche/visualizza.php?anno=2025&corstipo=LS&ateneo=tutti&facolta=tutti&gruppo=tutti&livello=2&area4=tutti&pa=tutti&classe=tutti&postcorso=tutti&isstella=0&presiui=tutti&disaggregazione=gruppo&LANG=it&CONFIG=profilo); per gli altri anni la stimiamo dal voto medio ([come](approfondimenti/dati.qmd#stima)). Il dato italiano del 2025 comprende due atenei telematici appena entrati, che lo abbassano: senza, sarebbe il 42,8%. La media e gli altri anni non li contano. Per i confronti preferiamo la media di cinque anni, perché un anno solo può ingannare. Nelle triennali la quota è molto più bassa: 13,5% in Italia e 21,8% a Psicologia a Padova, nel 2025.
+Lauree magistrali biennali. Il 40,7% del 2025 è il dato pubblicato da AlmaLaurea e comprende due atenei telematici appena entrati; la media e gli altri anni non li contano ([metodo](approfondimenti/dati.qmd#stima)).
 :::
 :::
 :::
 
 ## Sei fatti su voti, fondi e opinioni
+
+Immaginate due corsi in cui aumentano sia gli esami superati sia la soddisfazione degli studenti. Nel primo il docente ha trovato un modo migliore di spiegare. Nel secondo ha reso più facile l'esame. Quale dei due verrà premiato? Con gli indicatori di cui parliamo qui, tutti e due allo stesso modo.
 
 ::: {.punto}
 ::: {.cifra}
@@ -58,7 +60,7 @@ Lauree magistrali biennali. AlmaLaurea pubblica la quota di 110 e lode [solo per
 ::: {}
 ### In magistrale il voto massimo è anche il più comune
 
-Sono i laureati magistrali con 110 e lode in tutta Italia, nel 2025. Altri tre su dieci hanno preso tra 105 e 110, e sotto 100 è rimasto uno su sette ([tutti i voti](voti.qmd#distribuzione)). Chi è andato molto oltre come lo dimostra? E poi dipende dal corso: a Psicologia a Padova, nello stesso anno, tra una magistrale e l'altra si andava dal 16% al 60%. Lì la nostra stima sugli ultimi cinque anni è di circa 48 su 100 ([anno per anno](padova.qmd#stima)).
+Sono i laureati magistrali con 110 e lode in tutta Italia, nel 2025. Altri tre su dieci hanno preso tra 105 e 110, e sotto 100 è rimasto uno su sette ([tutti i voti](voti.qmd#distribuzione)). Chi è andato molto oltre come lo dimostra? E poi dipende dal corso: a Psicologia a Padova, nello stesso anno, la quota era del 41,3%, ma tra una magistrale e l'altra si andava dal 16% al 60%. Sugli ultimi cinque anni la nostra stima è più alta, circa 48 su 100 ([anno per anno](padova.qmd#stima)).
 [I voti →](voti.qmd)
 
 [Fonti: AlmaLaurea, laureati 2025, [Italia](https://www2.almalaurea.it/cgi-php/universita/statistiche/visualizza.php?anno=2025&corstipo=LS&ateneo=tutti&facolta=tutti&gruppo=tutti&livello=2&area4=tutti&pa=tutti&classe=tutti&postcorso=tutti&isstella=0&presiui=tutti&disaggregazione=gruppo&LANG=it&CONFIG=profilo) e [Psicologia a Padova](https://www2.almalaurea.it/cgi-php/universita/statistiche/visualizza.php?anno=2025&corstipo=LS&ateneo=70019&facolta=tutti&gruppo=6&livello=2&area4=tutti&pa=70019&classe=tutti&postcorso=tutti&isstella=0&presiui=tutti&disaggregazione=postcorso&LANG=it&CONFIG=profilo); la media 2021-2025 è una [stima nostra](approfondimenti/dati.qmd#stima)]{.fonte}
@@ -92,9 +94,9 @@ Sono i laureati magistrali con 110 e lode in tutta Italia, nel 2025. Altri tre s
 −0,18
 :::
 ::: {}
-### Uno studente soddisfatto ha imparato di più?
+### Nei corsi più graditi si impara di più?
 
-No, se a misurarlo non è il suo docente. In 160 corsi di veterinaria il gradimento cresceva con i voti (+0,35), ma all'esame nazionale esterno i corsi più graditi andavano un po' **peggio** (−0,18). Altri studi, con esami comuni o con i voti dei corsi successivi, trovano un legame debole, nullo o negativo.
+Non risulta, quando a misurarlo non è il docente del corso. In 160 corsi di veterinaria il gradimento cresceva con i voti (+0,35), ma all'esame nazionale esterno i corsi più graditi andavano un po' **peggio** (−0,18). Altri studi, con esami comuni o con i voti dei corsi successivi, trovano un legame debole, nullo o negativo.
 [Le opinioni →](opinioni.qmd)
 
 [Fonte dei due numeri: [Gilbert e Gilbert 2025](https://doi.org/10.1186/s12909-025-06896-3). [Gli altri studi](opinioni.qmd#apprendimento)]{.fonte}
@@ -146,9 +148,9 @@ A Padova chiunque, compresa la madre di un docente, può leggere online quanto s
 −32%
 :::
 ::: {}
-### Meno appelli, e gli abbandoni sono scesi
+### A Bologna hanno dimezzato gli appelli. Che cosa è successo?
 
-È successo a Economia, a Bologna, passando da sei a tre appelli l'anno. Gli abbandoni al primo anno sono calati di circa un terzo, mentre crediti e lauree nei tempi sono aumentati. È un caso solo, d'accordo, ma studiato bene. Perché non provare anche altrove?
+A Economia, dal 2010, si è passati da sei a tre appelli l'anno, dentro una riorganizzazione più ampia. Gli abbandoni al primo anno sono calati di circa un terzo, crediti e lauree nei tempi sono aumentati, e la media degli esami non è scesa. È un caso solo, ma studiato bene. Perché non provare anche altrove?
 [Gli appelli →](appelli.qmd)
 
 [Fonte: [Bratti, Granato e Havari 2026](https://doi.org/10.1016/j.euroecorev.2025.105222)]{.fonte}
@@ -175,7 +177,7 @@ Nessuno decide di abbassare il livello. Basta che a ciascuno convenga un po'. È
 **3.** Alleggerire comincia a convenire. Un ripasso in più, un argomento difficile in meno, un voto un po' più alto.
 :::
 ::: {}
-**4.** I numeri migliorano. Se sia migliorata anche la preparazione, non l'ha misurato nessuno.
+**4.** I numeri migliorano. Se sia migliorata anche la preparazione, quei numeri non lo dicono.
 :::
 
 ::: {.ritorno}
@@ -190,7 +192,7 @@ e il giro ricomincia
 
 Si chiama legge di Goodhart: quando una misura diventa un obiettivo, smette di essere una buona misura ([Strathern 1997](https://doi.org/10.1002/(SICI)1234-981X(199707)5:3%3C305::AID-EURO184%3E3.0.CO;2-4)).
 
-A che punto siamo in Italia? È difficile dirlo. Il terzo passaggio è documentato soprattutto [all'estero](approfondimenti/ricerche.qmd), e in Italia mancano proprio le misure che servirebbero per saperlo. Il che, a pensarci, è già una risposta.
+A che punto siamo in Italia? È difficile dirlo. Il terzo passaggio è documentato soprattutto [all'estero](approfondimenti/ricerche.qmd), e in Italia mancano proprio le misure che servirebbero per saperlo.
 
 > "Studenti, docenti e vertici dell'ateneo sembrano impegnati in un gioco individualmente razionale, ma socialmente distruttivo"
 >
@@ -199,8 +201,6 @@ A che punto siamo in Italia? È difficile dirlo. Il terzo passaggio è documenta
 ## Se l'università non decide in base all'evidenza scientifica, chi dovrebbe farlo?
 
 In aula insegniamo a non scambiare una correlazione per una causa e a diffidare di una misura mai validata. Sarebbe paradossale che l'università introducesse premi o valorizzasse indicatori senza considerare la letteratura scientifica sull'argomento.
-
-A Psicologia costruire misure, verificarne la validità e studiare gli incentivi è il mestiere di molti di noi. Cominciare da casa ci sembra il minimo.
 
 ## Da dove cominciare
 
@@ -219,7 +219,9 @@ Non abbiamo una riforma in tasca. Prima delle regole, vorremmo cambiare il modo 
 ::::: {.studenti .piena}
 ## E se all'università ci studi?
 
-Questo manifesto non ce l'ha con te, semmai il contrario. Un 110 e lode che hanno in tanti vale meno soprattutto per chi se l'è guadagnato, e un corso che ti chiede molto può piacerti poco oggi e tornarti utile fra qualche anno. Le tue opinioni ci servono per migliorare i corsi, molto meno per fare la classifica dei docenti. Abbiamo raccolto qui le [domande e le obiezioni](approfondimenti/obiezioni.qmd) più comuni.
+Che cosa ci perdi tu, se il massimo lo prendono in tanti? Finché borse, concorsi e selezioni guardano il voto e basta, preferire un 30 a un 27 è ragionevole, e da solo nessuno può farci niente. Ma se il voto non distingue più, rischiano di contare di più i tirocini non pagati, i master costosi e le conoscenze, cioè strade più comode per chi parte avvantaggiato. Dati diretti non ne abbiamo: è un nostro ragionamento.
+
+Un corso che ti chiede molto, poi, può piacerti poco oggi e tornarti utile fra qualche anno. Le tue opinioni ci servono per migliorare i corsi, molto meno per fare la classifica dei docenti. Abbiamo raccolto qui le [domande e le obiezioni](approfondimenti/obiezioni.qmd) più comuni.
 :::::
 
 ::: {.limiti .metodo}

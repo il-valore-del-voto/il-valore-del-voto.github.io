@@ -19,7 +19,7 @@ website:
   search:
     location: navbar
     type: overlay
-  site-url: &base https://enricotoffalini.github.io/il-valore-del-voto
+  site-url: &base https://il-valore-del-voto.github.io
   open-graph:
     locale: it_IT
   twitter-card:

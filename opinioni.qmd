@@ -10,7 +10,7 @@ Punti simulati: ogni volta riproducono la correlazione riportata dallo studio in
 :::
 
 ::: {.tesi}
-Gli studenti più soddisfatti sono anche i più preparati? Quando la preparazione la misura qualcun altro, il legame è quasi nullo. A volte è negativo.
+Dai corsi più graditi si esce più preparati? Quando la preparazione la misura qualcun altro, il legame è quasi nullo. A volte è negativo.
 :::
 
 :::: {.numeri}
