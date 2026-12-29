@@ -1,0 +1,76 @@
+---
+title: "Domande e obiezioni"
+image: /assets/social/obiezioni.jpg
+image-alt: "Sì, ma…"
+subtitle: "Su voti, opinioni degli studenti, premi e appelli"
+---
+
+::: {.palco data-scena="obiezioni"}
+Oppure scorri: sono tutte qui sotto.
+:::
+
+## Per chi studia
+
+### Volete voti più bassi?
+
+No, vogliamo voti che dicano qualcosa. Se in magistrale il 110 e lode ce l'hanno [più di quattro su dieci](../padova.qmd#stima), chi ha dato molto di più non può dimostrarlo. Si potrebbe cominciare senza toccare nessun voto, indicando [quanti hanno preso lo stesso voto o uno più alto](percentili.qmd).
+
+### Un voto alto non mi aiuta a trovare lavoro o a vincere un concorso?
+
+Se lo hai solo tu, sì. Se ce l'hanno tutti il vantaggio sparisce, e la selezione si sposta su tirocini, contatti e master a pagamento. Ti sembrano criteri più equi di un buon esame?
+
+### Le mie opinioni sui corsi non contano più?
+
+Contano, e vorremmo che fossero lette meglio. Un commento preciso ("le regole dell'esame sono cambiate a metà corso") serve più di un punteggio. Quello che un punteggio non può fare è dire [quanto un corso ha insegnato](../opinioni.qmd).
+
+### Con meno appelli non rischio di restare indietro?
+
+A Economia, a [Bologna](../appelli.qmd), è successo il contrario: meno abbandoni, più crediti, più lauree nei tempi ([Bratti, Granato e Havari 2026](https://doi.org/10.1016/j.euroecorev.2025.105222)). È un solo caso, e varrebbe la pena [provare altrove](../spunti.qmd#appelli) con un'attenzione in più per chi lavora, ha figli, è malato o ha una disabilità.
+
+## Per chi insegna
+
+### E se i nostri studenti fossero davvero bravi?
+
+Può essere, soprattutto dove c'è una selezione all'ingresso. Ma allora perché, nella stessa Scuola e nella stessa classe di laurea, i 110 e lode vanno dal 16% al 60%? Senza una misura comune un corso di studenti ottimi e un corso di manica larga hanno lo stesso aspetto.
+
+### Se tutti raggiungono gli obiettivi, non è giusto che tutti prendano il massimo?
+
+È una posizione seria: il voto come certificazione, non come confronto. Richiede però obiettivi scritti, uguali per tutti e verificati in modo controllabile. E richiede di non usare poi quel voto per confrontare le persone, cosa che concorsi e selezioni fanno di continuo.
+
+### La libertà di insegnamento?
+
+Nessuno vuole imporre un voto o una quota. Semmai chiediamoci quanto è libero, oggi, chi vorrebbe chiedere di più ai propri studenti e sa che il suo punteggio finirà online.
+
+### Ci sono docenti che insegnano male. Come li si individua?
+
+I questionari segnalano bene i problemi gravi: assenze, disorganizzazione, scorrettezze. Per quelli servono, e lì si deve intervenire. Altra cosa è mettere in fila centinaia di docenti che lavorano bene per differenze di pochi decimi.
+
+### I premi sono pochi soldi. Perché preoccuparsi?
+
+Perché un premio dice a tutti che cosa conta. E un attestato finisce nei curriculum e nelle conversazioni, soprattutto di chi ha un contratto a termine.
+
+### Volete rendere pubblici i voti che dà ogni docente?
+
+No. Sarebbe un'altra classifica, con gli stessi difetti. Farebbe comodo che li conoscesse chi ha la responsabilità del corso di studio, come oggi conosce la soddisfazione. La [differenza di trattamento](../padova.qmd#asimmetria) spinge tutti nella stessa direzione.
+
+### I fuori corso non sono un problema?
+
+Sì, e costano cari agli studenti. Ridurli insegnando meglio va benissimo. Ma quando il numero scende, siamo sicuri che non sia successo [abbassando le richieste](fuoricorso.qmd)? Oggi l'indicatore non distingue i due casi.
+
+## Sul metodo
+
+### La Commissione europea non chiede il contrario?
+
+Su un punto sì. Lo stesso rapporto che critica la libera ripetizione degli esami propone di legare i finanziamenti alle valutazioni dei corsi da parte degli studenti e ai tassi di completamento. Siamo d'accordo sulla prima parte e in disaccordo sulla seconda, per le [ragioni che spieghiamo](../opinioni.qmd). In quel paragrafo il rapporto non cita studi per nessuna delle due indicazioni. Per questo ci basiamo sulle ricerche e non sull'autorevolezza di chi parla.
+
+### Vi basate su un solo studio per gli appelli?
+
+Sì, e infatti ci piacerebbe che se ne facessero altri. Con uno studio, anche ben fatto, non si cambiano le regole di tutti. Si può però smettere di dire che non vale la pena provare.
+
+### Perché dovrei fidarmi di voi?
+
+Non devi. Quasi ogni numero ha un link alla fonte (le [due eccezioni](dati.qmd#eccezioni) sono dichiarate), i [dati si possono scaricare](dati.qmd) e nelle pagine sui singoli temi c'è un riquadro su ciò che i dati non dimostrano.
+
+### Perché proprio voi, a Psicologia?
+
+Perché i numeri di cui parliamo sono anche i nostri, e perché misurare, validare e studiare gli incentivi è il nostro lavoro. Il manifesto, però, è scritto per tutte le discipline.

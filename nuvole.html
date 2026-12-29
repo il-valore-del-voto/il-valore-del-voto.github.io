@@ -1,0 +1,78 @@
+<script>
+// Nuvolette sulle fonti: ogni link a una fonte di questo elenco apre, al passaggio del mouse, una scheda con che cos'è e che cosa dice.
+// Per aggiungerne una basta una riga: [pezzo dell'indirizzo, tipo, titolo, spiegazione]. Vince la prima voce che corrisponde. Scrivere solo ciò che dice la fonte.
+(function () {
+  var fonti = [
+    // studi
+    ["s12909-025-06896-3", "Studio osservazionale", "Gilbert e Gilbert 2025", "160 corsi di una facoltà di veterinaria. Il gradimento cresce con i voti dati nel corso (ρ = 0,35) e cala un po' dove l'esame nazionale esterno va meglio (ρ = −0,18)."],
+    ["SOR-EDU.AETBZC", "Esperimento naturale", "Boring, Ottoboni e Stark 2016", "Un'università francese: 23.001 questionari su 379 docenti, esame finale comune e anonimo. Legame tra gradimento ed esame quasi nullo (0,04). I docenti uomini ricevono opinioni migliori."],
+    ["j.stueduc.2016.08.007", "Meta-analisi", "Uttl, White e Gonzalez 2017", "97 studi su gruppi paralleli dello stesso corso, con esame comune. r = 0,12 corretto per gli effetti dei piccoli studi; −0,06 negli studi che tengono conto della preparazione iniziale."],
+    ["peerj.7225", "Meta-analisi", "Uttl, Cnudde e White 2019", "Riprende gli studi sui gruppi paralleli. Il legame tra gradimento e apprendimento è 0,31 prima del 1981 e 0,06 dopo. È quasi zero quando gli autori non hanno conflitti di interesse."],
+    ["j.econedurev.2014.04.002", "Assegnazione casuale", "Braga, Paccagnella e Pellizzari 2014", "Bocconi, studenti assegnati a caso ai docenti. Chi prepara meglio per i corsi successivi riceve in media opinioni peggiori."],
+    ["10.1086/653808", "Assegnazione casuale", "Carrell e West 2010", "Accademia dell'aeronautica degli Stati Uniti. Chi ottiene buoni risultati nel proprio esame è più apprezzato, ma i suoi studenti vanno peggio nei corsi avanzati."],
+    ["01973533.2020.1756817", "Rassegna", "Stroebe 2020", "Riassume le ricerche sulle opinioni degli studenti e sostiene che incoraggino una didattica peggiore e voti più generosi."],
+    ["00346543051003281", "Meta-analisi", "Cohen 1981", "La più citata tra quelle vecchie: legame medio di 0,43 tra gradimento e risultati. Uttl e colleghi la criticano perché dà lo stesso peso a studi piccoli e grandi."],
+    ["medu.13627", "Esperimento", "Hessler e colleghi 2018", "118 studenti di medicina divisi a caso in 20 gruppi, stessi docenti e stesso materiale. Con i biscotti i giudizi salgono: docenti d = 0,68, materiale 0,66, corso 0,51. Non misura la qualità della didattica."],
+    ["00986280701700318", "Esperimento", "Youmans e Jee 2007", "Sei gruppi dello stesso corso. Ai tre che ricevono cioccolato prima del questionario il corso piace di più."],
+    ["j.labeco.2024.102567", "Dati amministrativi", "Bertoni, Rettore e Rocco 2024", "Un grande ateneo italiano, che l'articolo non nomina. Almeno un terzo delle differenze tra i giudizi sullo stesso corso viene da come ciascuno usa la scala. Invitano alla cautela nell'usarli per premiare i docenti."],
+    ["0034654313496870", "Rassegna", "Spooren, Brockx e Mortelmans 2013", "Rassegna sulla validità delle opinioni degli studenti: molte domande cruciali restano senza una risposta chiara."],
+    ["s11092-024-09450-9", "Meta-analisi", "Il riscontro degli studenti a scuola", "23 studi nelle scuole primarie e secondarie, non all'università. Dare ai docenti il riscontro degli studenti migliora un po' l'insegnamento (d = 0,27), di più se ricevono un aiuto per usarlo."],
+    ["j.euroecorev.2025.105222", "Quasi esperimento", "Bratti, Granato e Havari 2026", "Economia a Bologna, prima e dopo il passaggio da sei a tre appelli, a confronto con corsi dello stesso ateneo rimasti com'erano. La riforma comprendeva anche altri cambiamenti."],
+    ["ifn011", "Studio econometrico", "Bagues, Sylos Labini e Zinovyeva 2008", "Università pubbliche italiane. I voti cambiano molto tra atenei e corsi. Dove si superavano più esami, i laureati andavano in media peggio nel mercato del lavoro."],
+    ["archinternmed.2011.1662", "Studio osservazionale", "Fenton e colleghi 2012", "51.946 adulti americani. I pazienti più soddisfatti avevano meno accessi al pronto soccorso, ma più ricoveri, spese più alte e mortalità maggiore. Non dimostra una causa."],
+    ["problems-caused-by-grade-inflation", "Post di blog", "Andrew Gelman, gennaio 2025", "Uno statistico della Columbia su che cosa si perde quando quasi tutti i voti sono alti: gli studenti più bravi devono distinguersi in altri modi."],
+    // documenti
+    ["LG_Nuclei_2026", "Linee guida", "ANVUR 2026", "Indicazioni per i Nuclei di valutazione. A pagina 13: le opinioni degli studenti non sono adatte a valutare i singoli docenti, ma sono essenziali per migliorare i corsi."],
+    ["Proposta-LG-rilevazione", "Proposta di linee guida", "ANVUR 2019", "Sul questionario agli studenti. A pagina 6: la sola domanda sulla soddisfazione complessiva non può fare da sintesi della scheda."],
+    ["premialita-rtd-didattica", "Pagina ufficiale", "Il premio ai ricercatori, Università di Padova", "I criteri del premio per il 2023/24, con il decreto che riporta 704 ricercatori valutati, 107 premi e 192 attestati."],
+    ["vsa05112024", "Verbale", "Senato accademico di Padova, 5 novembre 2024", "Il parere favorevole al premio. Entrano in graduatoria gli insegnamenti di almeno 15 ore, valutati da almeno 5 studenti frequentanti."],
+    ["decreto-ministeriale-n-982", "Decreto", "DM 982/2026", "I criteri con cui lo Stato divide tra gli atenei il fondo ordinario del 2026."],
+    ["1166%20del", "Decreto", "DM 1166/2024", "Definisce il costo standard per studente: contano gli studenti in corso e quelli al primo anno fuori corso."],
+    ["773%20del", "Decreto", "DM 773/2024", "La programmazione 2024-2026 delle università, con gli indicatori che contano per una parte dei fondi."],
+    ["Piano-attivit", "Programma", "ANVUR, attività 2026-2028", "Prevede che il TECO, il test sulle competenze finora volontario, diventi obbligatorio e si estenda man mano a tutti i corsi."],
+    ["6f9d0be8-5f63", "Documento di lavoro", "Commissione europea, rapporto 2026 sull'Italia", "Indica tra i disincentivi la libera ripetizione degli esami. Propone anche di legare i fondi alle valutazioni degli studenti e ai completamenti, cosa che non condividiamo."],
+    ["PIAAC_IIc", "Indagine", "OCSE, competenze degli adulti", "In Italia, tra i 25 e i 65 anni, un titolo terziario vale 19 punti in più di un diploma nella comprensione dei testi. La media OCSE è 33."],
+    ["insightsinterpretations", "Sintesi", "OCSE, competenze degli adulti 2023", "Riporta le soglie dei livelli di competenza: ognuno copre circa 50 punti sulla scala da 0 a 500."],
+    ["rapporto-almalaurea-2026", "Rapporto annuale", "AlmaLaurea, Rapporto 2026", "Voti, tempi e percorsi dei laureati del 2025 negli atenei che aderiscono al consorzio."],
+    ["almalaurea.it/cgi-php", "Dati", "AlmaLaurea, Profilo dei laureati", "Dati sui laureati di ogni ateneo e corso. La quota di 110 e lode è pubblicata solo per l'ultimo anno; nelle medie la lode vale 113."],
+    ["Psicologia_ECTS_2526", "Dati", "Tabelle ECTS 2025/26, Università di Padova", "Quante volte è stato dato ogni voto d'esame. I corsi della stessa classe di laurea sono tutti insieme."],
+    ["tabella-ects-conversione-voti", "Dati", "Tabelle ECTS, Università di Padova", "La distribuzione dei voti d'esame, per classe di laurea. I voti dei singoli insegnamenti non ci sono."],
+    ["opinionistudenti.didattica.unipd.it", "Sito pubblico", "Opinioni degli studenti, Università di Padova", "I risultati dei questionari per ogni insegnamento, con il nome del docente."],
+    ["programmazione%20didattica_0", "Documento di ateneo", "Politiche per la programmazione didattica, Padova", "Prevede un controllo periodico di tutti i corsi di studio, con gli indicatori da verificare."],
+    ["Nota-metodologica-completa-2026", "Nota metodologica", "Classifica Censis 2026", "Spiega come si calcolano i punteggi degli atenei, compresi quelli sugli studenti regolari."],
+    // nostri
+    ["dati.html#stima", "Stima nostra", "Come stimiamo i 110 e lode", "AlmaLaurea pubblica la quota solo per il 2025. Per gli altri anni la ricaviamo dal voto medio, guardando quanto cambiano insieme voto medio e lodi da un ateneo all'altro."],
+    ["padova.html#stima", "Stima nostra", "I 110 e lode, anno per anno", "Solo il 2025 è un dato pubblicato. Gli altri anni sono stimati dal voto medio di laurea: conta più l'andamento che la singola cifra."],
+    ["dati.html#eccezioni", "Senza fonte pubblica", "Due eccezioni dichiarate", "In due casi non abbiamo un documento pubblico da linkare. Diciamo quali sono e restiamo sul generico."]
+  ];
+  var n = document.createElement("div"), corrente = null, timer = null, tocco = false;
+  n.className = "nuvola"; n.hidden = true; n.setAttribute("role", "note"); n.id = "nuvola"; document.body.appendChild(n);
+  function el(tag, classe, testo) { var e = document.createElement(tag); e.className = classe; e.textContent = testo; n.appendChild(e); return e; }
+  function chiudi() { n.hidden = true; if (corrente) corrente.removeAttribute("aria-describedby"); corrente = null; }
+  function dopo() { clearTimeout(timer); timer = setTimeout(chiudi, 220); }
+  function apri(a, f) {
+    clearTimeout(timer); if (corrente === a) return; chiudi(); corrente = a; a.setAttribute("aria-describedby", "nuvola");
+    n.textContent = ""; el("span", "tipo", f[1]); el("strong", "titolo", f[2]); el("span", "testo", f[3]);
+    var l = el("a", "vai", /^https?:/.test(a.getAttribute("href")) ? "Apri la fonte →" : "Leggi la spiegazione →"); l.href = a.href; if (a.target) { l.target = a.target; l.rel = "noopener"; }
+    n.hidden = false;
+    var q = a.getClientRects()[0], larga = document.documentElement.clientWidth, w = n.offsetWidth, h = n.offsetHeight, testa = document.getElementById("quarto-header");
+    var x = Math.max(10, Math.min(larga - w - 10, q.left + q.width / 2 - w / 2)), sopra = q.top - h - 12 > (testa ? testa.getBoundingClientRect().bottom : 0);
+    n.style.left = x + scrollX + "px"; n.style.top = (sopra ? q.top - h - 12 : q.bottom + 12) + scrollY + "px";
+    n.style.setProperty("--punta", Math.max(16, Math.min(w - 16, q.left + q.width / 2 - x)) + "px"); n.classList.toggle("sotto", !sopra);
+  }
+  document.querySelectorAll("main a[href], .quarto-title-banner a[href]").forEach(function (a) {
+    var u = a.href, f = fonti.find(function (x) { return u.indexOf(x[0]) >= 0; });
+    if (!f || a.querySelector("img")) return;
+    a.classList.add("con-nuvola");
+    a.addEventListener("pointerenter", function (e) { if (e.pointerType !== "touch") { clearTimeout(timer); timer = setTimeout(function () { apri(a, f); }, 110); } });
+    a.addEventListener("pointerleave", function (e) { if (e.pointerType !== "touch") dopo(); });
+    a.addEventListener("pointerdown", function (e) { tocco = e.pointerType === "touch"; });
+    a.addEventListener("focus", function () { if (a.matches(":focus-visible") && !tocco) apri(a, f); }); a.addEventListener("blur", function () { if (!tocco) dopo(); });
+    a.addEventListener("click", function (e) { if (tocco && corrente !== a) { e.preventDefault(); apri(a, f); } }); // sul telefono il primo tocco apre la nuvoletta
+  });
+  n.addEventListener("pointerenter", function () { clearTimeout(timer); }); n.addEventListener("pointerleave", function (e) { if (e.pointerType !== "touch") dopo(); });
+  document.addEventListener("keydown", function (e) { if (e.key === "Escape") chiudi(); });
+  document.addEventListener("pointerdown", function (e) { if (!n.hidden && !n.contains(e.target) && !(corrente && corrente.contains(e.target))) chiudi(); });
+  addEventListener("resize", chiudi);
+})();
+</script>

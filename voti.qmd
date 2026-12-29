@@ -1,0 +1,94 @@
+---
+title: "I voti di laurea sono al soffitto"
+image: /assets/social/voti.jpg
+image-alt: "Quanto vale la lode?"
+subtitle: "Un voto informa solo se lascia spazio sopra di sé"
+---
+
+::: {.palco data-scena="gruppi"}
+AlmaLaurea, laureati magistrali 2025. Ogni pallino è un laureato su cento. Scegli un'area.
+:::
+
+::: {.tesi}
+Se in magistrale il massimo dei voti lo prendono più di quattro laureati su dieci, come si riconosce chi è davvero bravo?
+:::
+
+:::: {.numeri}
+::: {}
+[circa 44%]{.num} dei laureati magistrali italiani ha preso 110 e lode tra il 2021 e il 2025, secondo la nostra [stima anno per anno](padova.qmd#stima)
+
+[Stima nostra su dati AlmaLaurea]{.fonte}
+:::
+
+::: {}
+[7 su 10]{.num} dei laureati magistrali del 2025 in Italia hanno preso almeno 105
+
+[[AlmaLaurea, laureati 2025](https://www2.almalaurea.it/cgi-php/universita/statistiche/visualizza.php?anno=2025&corstipo=LS&ateneo=tutti&facolta=tutti&gruppo=tutti&livello=2&area4=tutti&pa=tutti&classe=tutti&postcorso=tutti&isstella=0&presiui=tutti&disaggregazione=gruppo&LANG=it&CONFIG=profilo)]{.fonte}
+:::
+
+::: {}
+[13,5% o 58,9%]{.num} la quota di 110 e lode in magistrale nel 2025 nella stessa università, Padova: a ingegneria industriale e dell'informazione, oppure a lettere
+
+[[AlmaLaurea, laureati 2025](https://www2.almalaurea.it/cgi-php/universita/statistiche/visualizza.php?anno=2025&corstipo=LS&ateneo=70019&facolta=tutti&gruppo=tutti&livello=2&area4=tutti&pa=70019&classe=tutti&postcorso=tutti&isstella=0&presiui=tutti&disaggregazione=gruppo&LANG=it&CONFIG=profilo)]{.fonte}
+:::
+::::
+
+## Il voto più alto è il più comune {#distribuzione}
+
+Nelle lauree magistrali biennali il 110 e lode è il singolo voto più frequente: nel 2025 l'ha preso il [40,7%](https://www2.almalaurea.it/cgi-php/universita/statistiche/visualizza.php?anno=2025&corstipo=LS&ateneo=tutti&facolta=tutti&gruppo=tutti&livello=2&area4=tutti&pa=tutti&classe=tutti&postcorso=tutti&isstella=0&presiui=tutti&disaggregazione=gruppo&LANG=it&CONFIG=profilo) dei laureati, il 42,8% (calcolo nostro) senza i due atenei telematici appena entrati nei dati. Se aggiungiamo chi sta tra 105 e 110 arriviamo a sette laureati su dieci; sotto 100 ne resta uno su sette.
+
+![Come si distribuiscono i voti di laurea in Italia, laureati 2025. "Da 105 a 110" è senza la lode. Le fasce sono quelle pubblicate da AlmaLaurea e non sono larghe uguali: "meno di 100" va da 66 a 99. Elaborazione nostra su dati AlmaLaurea ([triennali](https://www2.almalaurea.it/cgi-php/universita/statistiche/visualizza.php?anno=2025&corstipo=L&ateneo=tutti&facolta=tutti&gruppo=tutti&livello=1&area4=tutti&pa=tutti&classe=tutti&postcorso=tutti&isstella=0&presiui=tutti&disaggregazione=&LANG=it&CONFIG=profilo), [magistrali](https://www2.almalaurea.it/cgi-php/universita/statistiche/visualizza.php?anno=2025&corstipo=LS&ateneo=tutti&facolta=tutti&gruppo=tutti&livello=2&area4=tutti&pa=tutti&classe=tutti&postcorso=tutti&isstella=0&presiui=tutti&disaggregazione=&LANG=it&CONFIG=profilo)).](figs/voti_fasce.png){fig-alt="Barre divise in quattro fasce di voto. Triennali: 110 e lode 13,5%, da 105 a 110 19,7%, da 100 a 104 20,1%, meno di 100 46,6%. Magistrali: 110 e lode 40,7%, da 105 a 110 29,9%, da 100 a 104 14,6%, meno di 100 14,8%."}
+
+In magistrale, insomma, i laureati stanno in gran parte in cima. I trentaquattro voti da 66 a 99, messi insieme, raccolgono poco più di un terzo dei laureati che raccoglie il solo 110 e lode.
+
+Nelle triennali il quadro è molto diverso, con il 110 e lode al [13,5%](https://www2.almalaurea.it/cgi-php/universita/statistiche/visualizza.php?anno=2025&corstipo=L&ateneo=tutti&facolta=tutti&gruppo=tutti&livello=1&area4=tutti&pa=tutti&classe=tutti&postcorso=tutti&isstella=0&presiui=tutti&disaggregazione=&LANG=it&CONFIG=profilo) e quasi la metà dei laureati sotto 100. Il soffitto di cui parliamo qui è soprattutto quello delle magistrali.
+
+Nemmeno le magistrali, poi, sono tutte uguali.
+
+![Laureati magistrali biennali con 110 e lode nel 2025, per gruppo disciplinare. Sono esclusi i gruppi per cui il dato di Padova manca o non è pubblicato. Elaborazione nostra su dati [AlmaLaurea](https://www2.almalaurea.it/cgi-php/universita/statistiche/visualizza.php?anno=2025&corstipo=LS&ateneo=70019&facolta=tutti&gruppo=tutti&livello=2&area4=tutti&pa=70019&classe=tutti&postcorso=tutti&isstella=0&presiui=tutti&disaggregazione=gruppo&LANG=it&CONFIG=profilo).](figs/lode_gruppi.png){fig-alt="Grafico a punti: quota di 110 e lode per gruppo disciplinare in Italia e a Padova. In totale 40,7% in Italia e 31,4% a Padova. Psicologia: 42,9% e 41,3%."}
+
+A Padova ha preso 110 e lode il 13,5% di chi ha finito una magistrale in ingegneria industriale o dell'informazione, e il 58,9% di chi l'ha finita in lettere. Possibile che dipenda tutto dalla preparazione? È difficile crederlo, e nel suo [Rapporto 2026](https://www.almalaurea.it/document-download/rapporto-almalaurea-2026-sui-percorsi-di-laurea) (p. 114) anche AlmaLaurea chiama in causa il metro di valutazione, che cambia da un corso all'altro. Nei concorsi e nelle selezioni, intanto, quei voti vengono confrontati come se il metro fosse uno solo.
+
+## Più che un'inflazione, ormai è un soffitto
+
+Il voto medio di laurea in Italia è salito da 102,3 nel 2015 a 104,0 nel 2022. Poi è sceso a 102,8.
+
+![Voto medio di laurea in Italia, tutti i tipi di corso (110 e lode = 113). Elaborazione nostra su dati [AlmaLaurea, Rapporto 2026](https://www.almalaurea.it/document-download/rapporto-almalaurea-2026-sui-percorsi-di-laurea), figura 9.1.](figs/voto_italia.png){fig-alt="Linea del voto medio di laurea in Italia: 102,3 nel 2015, 104,0 nel 2022, 102,8 nel 2025."}
+
+Problema risolto? No. Una parte del calo si deve all'ingresso nei dati di due atenei telematici, senza i quali il 2025 si ferma a 103,5. Soprattutto, quando in magistrale quattro persone su dieci sono già al massimo la media può anche scendere un po', ma il voto continua a dire poco.
+
+Andrew Gelman, statistico alla Columbia, [osserva](https://statmodeling.stat.columbia.edu/2025/01/19/problems-caused-by-grade-inflation/) che in alcune università potrebbe non bastare più nemmeno correggere i voti per la severità di chi li dà, perché nei voti è rimasta troppo poca informazione.
+
+## Il voto finale parte già in salita
+
+Tra la media degli esami e il voto di laurea ci sono in media 6,1 punti in più per le triennali e 6,5 per le magistrali biennali (Rapporto AlmaLaurea 2026, tavola 9.1). Sono i punti della prova finale e dei vari bonus, compreso in molti casi quello per chi finisce in tempo. Chi prosegue con la magistrale guadagna poi, sempre in media, altri 5,9 punti rispetto alla propria triennale.
+
+## Chi ci rimette, se il massimo ce l'hanno in tanti
+
+Non abbiamo dati su questo, è un ragionamento. Il primo punto lo fa anche Gelman, riprendendo il matematico Peter Woit.
+
+Per primo ci rimette chi è molto bravo. Se il voto non serve più a distinguersi bisogna trovare altri modi, cioè tirocini, contatti, esperienze spesso non pagate, e sono strade più comode per chi parte avvantaggiato.
+
+Ci rimette anche chi studia in un corso severo, perché il suo 105 può valere più di un 110 e lode preso altrove e nessuno lo saprà mai. E ci rimette chi deve scegliere: scuole di specializzazione, dottorati, aziende, commissioni di concorso.
+
+Quanto a chi insegna, ha mai provato a dare un 27 dove tutti si aspettano 30?
+
+## Harvard e l'Inghilterra se ne stanno occupando
+
+Nel maggio 2026 i docenti di **Harvard** hanno [approvato un tetto](https://current.fas.harvard.edu/stories/faculty-decisively-approve-grading-changes): dal 2027 le A non potranno superare il 20% degli iscritti a un corso, più quattro. Nel 2025 erano [circa il 60% dei voti](https://www.harvardmagazine.com/university-news/harvard-faculty-approve-a-cap-on-a-grades), vent'anni prima il 24%.
+
+In **Inghilterra** i voti di laurea li [controlla un'autorità pubblica](https://www.officeforstudents.org.uk/media/c5wfhf2c/ofs-ara-2026_accessible.pdf), l'Office for Students. I laureati con il massimo sono passati dal 15,8% del 2010/11 al 28,8% del 2023/24 (l'anno prima erano un po' di più), e secondo il suo modello quasi il 40% di questi voti non si spiega con le caratteristiche degli studenti.
+
+E in Italia? Per quanto ne sappiamo, nessuno fa un controllo simile.
+
+::: {.limiti}
+Un corso può selezionare bene all'ingresso, insegnare bene e avere molti ottimi studenti. I dati di AlmaLaurea non permettono di separare questo caso da quello di un metro generoso, e nemmeno il voto lo permette.
+:::
+
+::: {.qui}
+A Psicologia a Padova, tra il 2021 e il 2025, il 110 e lode l'ha preso circa il 48% dei laureati magistrali. La quota è salita fino al 2022 e poi è scesa ([anno per anno](padova.qmd#stima)): nel 2025 era il 41,3%, contro il 42,9% di Psicologia in Italia, e tra un corso e l'altro si andava dal 15,7% al 59,8%. Nelle triennali padovane di Psicologia la quota è più bassa (21,8% nel 2025), ma supera di parecchio quella di Psicologia in Italia (13,8%). [Tutti i numeri di Psicologia a Padova →](padova.qmd)
+:::
+
+::: {.avanti}
+Avanti: [che cosa paga il sistema →](fondi.qmd)
+:::

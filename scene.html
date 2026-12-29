@@ -1,0 +1,194 @@
+<script>
+// Navbar (cursore, linea di lettura) e scene interattive in testata alle pagine.
+// In una pagina: ::: {.palco data-scena="nome"} con dentro la didascalia. I dati veri li scrive R/figure.R in soffitto_dati.html.
+(function () {
+  /* ---- navbar ---- */
+  var lista = document.querySelector(".navbar-nav"), testa = document.getElementById("quarto-header");
+  if (lista) {
+    var cursore = document.createElement("li"), attiva = lista.querySelector(".nav-link.active");
+    cursore.className = "cursore"; cursore.setAttribute("aria-hidden", "true"); cursore.setAttribute("role", "presentation");
+    lista.appendChild(cursore);
+    if (!attiva && /approfondimenti\//.test(location.pathname)) { attiva = lista.querySelector(".dropdown-toggle"); if (attiva) attiva.classList.add("active"); }
+    var sposta = function (a) {
+      lista.querySelectorAll(".sopra").forEach(function (x) { x.classList.remove("sopra"); });
+      if (!a) { cursore.style.opacity = 0; return; }
+      var l = lista.getBoundingClientRect(), r = a.getBoundingClientRect();
+      cursore.style.opacity = 1; cursore.style.width = r.width + "px"; cursore.style.transform = "translateX(" + (r.left - l.left) + "px)";
+      a.classList.add("sopra");
+    };
+    var torna = function () { sposta(attiva); };
+    lista.querySelectorAll(".nav-item > .nav-link").forEach(function (a) {
+      a.addEventListener("mouseenter", function () { sposta(a); }); a.addEventListener("focus", function () { sposta(a); });
+    });
+    lista.addEventListener("mouseleave", torna); lista.addEventListener("focusout", torna); window.addEventListener("resize", torna);
+    torna(); if (document.fonts) document.fonts.ready.then(torna);
+    var linea = document.createElement("div"); linea.className = "lettura"; testa.appendChild(linea);
+    var leggi = function () {
+      var tot = document.documentElement.scrollHeight - innerHeight;
+      linea.style.transform = "scaleX(" + (tot > 0 ? Math.min(1, scrollY / tot) : 0) + ")";
+      testa.classList.toggle("stretta", scrollY > 80);
+    };
+    addEventListener("scroll", leggi, { passive: true }); leggi();
+  }
+
+  /* ---- scene ---- */
+  var palco = document.querySelector(".palco"), banner = document.querySelector(".quarto-title-banner");
+  if (!palco || !banner) return;
+  var riga = document.createElement("div"); riga.className = "testata";
+  riga.appendChild(banner.querySelector(".quarto-title")); riga.appendChild(palco); banner.appendChild(riga);
+  var area = document.createElement("div"); area.className = "area"; palco.prepend(area);
+  var ns = "http://www.w3.org/2000/svg";
+  function h(tag, classe, testo, dentro) { var e = document.createElement(tag); if (classe) e.className = classe; if (testo) e.textContent = testo; (dentro || area).appendChild(e); return e; }
+  function s(tag, attr, dentro, testo) { var e = document.createElementNS(ns, tag); for (var k in attr) e.setAttribute(k, attr[k]); if (testo) e.textContent = testo; if (dentro) dentro.appendChild(e); return e; }
+  function tela(l, a) { return s("svg", { viewBox: "0 0 " + l + " " + a, "aria-hidden": "true" }, area); }
+  function tasti(nomi, azione, classe) {
+    var g = h("div", "tasti " + (classe || "")); g.setAttribute("role", "group");
+    var b = nomi.map(function (n, i) { var t = h("button", "tasto", n, g); t.type = "button"; t.onclick = function () { scegli(i); }; return t; });
+    function scegli(i) { b.forEach(function (x, j) { x.setAttribute("aria-pressed", i === j); }); azione(i); }
+    return { scegli: scegli, b: b };
+  }
+  function esito(cifra) { var p = h("p", "esito"); p.setAttribute("aria-live", "polite"); var c = cifra ? h("span", "cifrona", " ", p) : null; return { c: c, t: h("span", "chi", "", p) }; }
+  function virgola(x) { return x.toFixed(1).replace(".", ","); }
+
+  // cento pallini contro il soffitto
+  function pallini() {
+    var g = tela(400, 206), p = [];
+    s("line", { x1: 0, x2: 3000, y1: 28, y2: 28, "class": "tetto" }, g);
+    s("text", { x: 0, y: 20, "class": "fascia alta" }, g, "110 e lode"); s("text", { x: 0, y: 120, "class": "fascia" }, g, "tutti gli altri voti");
+    for (var i = 0; i < 100; i++) { var c = s("circle", { r: 8 }, g); c.style.transform = "translate(" + (10 + (i * 37) % 380) + "px,330px)"; c.style.transitionDelay = i * 6 + "ms"; p.push(c); }
+    g.getBoundingClientRect();
+    return function (x) {
+      var n = Math.round(x);
+      p.forEach(function (c, i) { var su = i < n, j = su ? i : i - n, r = su ? 3 : 5;
+        c.style.transform = "translate(" + (10 + Math.floor(j / r) * 20) + "px," + ((su ? 40 : 136) + (j % r) * (su ? 20 : 17)) + "px)"; c.setAttribute("class", su ? "lode" : ""); });
+    };
+  }
+  function elenco(voci, frase, inizio) {
+    var muovi = pallini(), e = esito(true);
+    var t = tasti(voci.map(function (v) { return v.nome; }), function (i) { muovi(voci[i].lode); e.c.textContent = virgola(voci[i].lode) + "%"; e.t.textContent = frase(voci[i]); }, "barre");
+    t.b.forEach(function (b, i) { b.style.setProperty("--q", voci[i].lode / 62 * 100 + "%"); h("span", "q", Math.round(voci[i].lode) + "%", b); });
+    t.scegli(inizio);
+  }
+  function carte(testi, altro, link) {
+    var c = h("div", "carta"), n = h("div", "conta", "", c), d = h("p", "domanda", "", c), a = link ? h("a", "", "Leggi la risposta →", c) : null, i = -1;
+    c.setAttribute("aria-live", "polite");
+    var b = h("button", "tasto", altro); b.type = "button";
+    b.onclick = function () { i = (i + 1) % testi.length; n.textContent = (i + 1) + " di " + testi.length; d.textContent = testi[i]; if (a) a.href = link[i];
+      c.classList.remove("gira"); void c.offsetWidth; c.classList.add("gira"); };
+    b.onclick();
+  }
+
+  var scene = {
+    gruppi: function () {
+      var v = window.lodeGruppi; if (!v) return;
+      elenco(v, function (x) { return "ha preso 110 e lode in magistrale all'Università di Padova, area «" + x.nome + "». In Italia, nella stessa area, il " + virgola(x.italia) + "%."; }, v.map(function (x) { return x.nome; }).indexOf("Psicologia"));
+    },
+    corsi: function () {
+      var v = window.lodeCorsi; if (!v) return;
+      h("p", "guida", "Dati AlmaLaurea: laureati magistrali del 2025 in Psicologia a Padova");
+      elenco(v, function (x) { return x === v[0] ? "ha preso 110 e lode, contando insieme tutte le " + (v.length - 1) + " magistrali (" + String(x.n).replace(/(\d)(\d{3})$/, "$1.$2") + " laureati)." : "ha preso 110 e lode in " + x.nome + " (" + x.n + " laureati)."; }, 0);
+      area.querySelector(".barre .tasto").classList.add("intero");
+    },
+    certificato: function () {
+      var c = h("div", "carta certificato"); h("div", "conta", "Laurea magistrale in Psicologia", c); h("div", "votone", "110 e lode", c);
+      var riga = h("p", "contesto", "", c), corsi = ["15,7", "59,8"], k = 0, con = false;
+      function scrivi() { riga.textContent = con ? "Nello stesso corso l'ha preso il " + corsi[k] + "% dei laureati." : "E gli altri laureati dello stesso corso?"; riga.classList.toggle("muto", !con); }
+      var a = tasti(["Corso A", "Corso B"], function (i) { k = i; scrivi(); }), b = tasti(["Il voto com'è oggi", "Il voto con il contesto"], function (i) { con = i === 1; scrivi(); });
+      a.scegli(0); b.scegli(1);
+    },
+    fondi: function () {
+      var v = [["Più crediti al primo anno", "Chi passa al secondo anno con almeno 40 crediti", "Quota premiale", "Sì"],
+        ["Laureandi più soddisfatti", "Chi è soddisfatto dell'intero corso di laurea (questionario AlmaLaurea, non OPIS)", "Quota premiale", "Sì"],
+        ["Più studenti iscritti", "Quanti sono, esclusi quelli fuori corso da più di un anno", "Costo standard", "Sì"],
+        ["Più laureati in tempo", "I laureati triennali e a ciclo unico entro la durata normale", "Programmi di ateneo", "Sì, se l'ateneo sceglie questo indicatore"],
+        ["Più laureati che lavorano", "I magistrali occupati a un anno dal titolo", "Programmi di ateneo", "Sì, se l'ateneo sceglie questo indicatore"],
+        ["Studenti più preparati", "Quanti partecipano ai test sulle competenze, non come vanno", "Per i risultati, nessuna", "Per ora no. I test TECO, in arrivo per tutti, servono all'accreditamento dei corsi"]];
+      h("p", "guida", "Un ateneo cresce in una di queste cose. Lo Stato se ne accorge?");
+      var m = document.createElement("div"); m.className = "misuratore"; m.setAttribute("aria-live", "polite");
+      var r = ["Che cosa conta il ministero", "Voce del finanziamento", "Può portare fondi?"].map(function (n, i) { var d = h("div", "voce" + (i === 2 ? " nero" : ""), "", m); h("span", "", n, d); return h("strong", "", "", d); });
+      var t = tasti(v.map(function (x) { return x[0]; }), function (i) { r.forEach(function (e, j) { e.textContent = v[i][j + 1]; }); });
+      area.appendChild(m); t.scegli(0);
+    },
+    ritardo: function () {
+      var v = [["Fondo statale", "denaro", 1, 1, 0], ["Tasse normali a Padova", "denaro", 1, 1, 0], ["Indicatori ANVUR", "reputazione", 1, 0, 0], ["Classifica Censis", "reputazione", 1, 0, 0]];
+      h("p", "guida", "Uno studente è in ritardo. Per chi conta ancora come regolare?");
+      var g = document.createElement("div"); g.className = "luci";
+      var l = v.map(function (x) { var d = h("div", "luce", "", g); h("small", "", x[1], d); h("strong", "", x[0], d); return [d, h("span", "", "", d)]; });
+      var t = tasti(["In corso", "Un anno di ritardo", "Due anni o più"], function (i) { l.forEach(function (d, j) { var si = v[j][2 + i]; d[0].classList.toggle("spenta", !si); d[1].textContent = si ? "sì" : "no"; }); });
+      area.appendChild(g); g.setAttribute("aria-live", "polite"); t.scegli(1);
+    },
+    biscotti: function () {
+      var g = tela(400, 190), W = 400, X = function (z) { return (z + 3) / 6.7 * W; };
+      function curva(d) { var p = "M0 170"; for (var i = 0; i <= 80; i++) { var z = -3 + i * 6.7 / 80; p += "L" + X(z).toFixed(1) + " " + (170 - 140 * Math.exp(-z * z / 2)).toFixed(1); } return p + "L400 170Z"; }
+      s("path", { d: curva(), "class": "prima" }, g); var dopo = s("path", { d: curva(), "class": "dopo" }, g);
+      s("line", { x1: 0, x2: 400, y1: 170, y2: 170, "class": "base" }, g);
+      s("text", { x: 0, y: 187, "class": "fascia" }, g, "meno soddisfatti"); s("text", { x: 400, y: 187, "text-anchor": "end", "class": "fascia" }, g, "più soddisfatti");
+      var e = esito(true), v = [["Giudizi sui docenti", 0.68, 75], ["Sul materiale", 0.66, 75], ["Sul corso", 0.51, 69]];
+      tasti(v.map(function (x) { return x[0]; }), function (i) { var x = v[i]; dopo.style.transform = "translateX(" + x[1] / 6.7 * W + "px)"; e.c.textContent = "+" + x[1].toFixed(2).replace(".", ","); e.t.textContent = "deviazioni standard, con i biscotti in aula. Un giudizio medio supera circa il " + x[2] + "% di quelli dati senza."; }).scegli(0);
+    },
+    graduatoria: function () {
+      h("p", "guida", "Venti docenti ugualmente bravi. Chi vince il premio?");
+      var N = 20, n = 5, giri = 0, vinto = {}, pronto = false, g = tela(400, 206), Y = function (m) { return Math.max(30, Math.min(186, 108 - (m - 8) * 40)); };
+      s("line", { x1: 0, x2: 400, y1: 108, y2: 108, "class": "vera" }, g); s("text", { x: 0, y: 12, "class": "fascia" }, g, "↑ giudizio medio degli studenti"); s("text", { x: 0, y: 204, "class": "fascia" }, g, "docente 1"); s("text", { x: 400, y: 204, "text-anchor": "end", "class": "fascia" }, g, "docente 20");
+      var p = []; for (var i = 0; i < N; i++) { var c = s("circle", { r: 7 }, g); c.style.transform = "translate(" + (10 + i * 20) + "px,108px)"; p.push(c); }
+      g.getBoundingClientRect();
+      var e = esito(false);
+      function norm() { return Math.sqrt(-2 * Math.log(1 - Math.random())) * Math.cos(2 * Math.PI * Math.random()); }
+      function gira() {
+        giri++;
+        var m = p.map(function (_, i) { for (var t = 0, k = 0; k < n; k++) t += Math.max(1, Math.min(10, Math.round(8 + 1.5 * norm()))); return [t / n + Math.random() * 1e-6, i]; });
+        var top = m.slice().sort(function (a, b) { return b[0] - a[0]; }).slice(0, 2).map(function (x) { return x[1]; });
+        m.forEach(function (x, i) { var v = top.indexOf(i) >= 0; p[i].style.transform = "translate(" + (10 + i * 20) + "px," + Y(x[0]) + "px)"; p[i].setAttribute("class", v ? "lode" : ""); if (v) vinto[i] = 1; });
+        top.sort(function (a, b) { return a - b; });
+        e.t.textContent = "In bianco i due premiati: i docenti " + (top[0] + 1) + " e " + (top[1] + 1) + ". " + (giri > 1 ? "In " + giri + " prove hanno vinto " + Object.keys(vinto).length + " docenti diversi, tutti bravi uguale." : "Non insegnano meglio degli altri: hanno solo trovato studenti più generosi. E con altri studenti?");
+        b.textContent = "Ripeti con altri studenti";
+      }
+      tasti(["5 risposte per docente", "50 risposte per docente"], function (i) { n = i ? 50 : 5; giri = 0; vinto = {}; if (pronto) gira(); }).scegli(0);
+      var b = h("button", "tasto pieno", "Raccogli i questionari"); b.type = "button"; b.onclick = gira;
+      pronto = true;
+      e.t.textContent = "Ogni pallino è un docente. Insegnano tutti ugualmente bene e meritano tutti 8, la linea tratteggiata. Ma ogni studente è più severo o più generoso, a caso.";
+    },
+    appelli: function () {
+      var v = [["Abbandoni al primo anno", -32], ["Crediti al primo anno", 33], ["Lauree nei tempi", 22], ["Lauree conseguite", 7]];
+      var d = h("div", "date"), q = []; for (var i = 0; i < 6; i++) q.push(h("span", "", String(i + 1), d));
+      var g = document.createElement("div"); g.className = "variazioni"; g.setAttribute("aria-live", "polite");
+      var r = v.map(function (x) { var o = h("div", "voce", "", g); h("span", "", x[0], o); var b = h("i", "", "", o); return [b, h("strong", "", "", o)]; });
+      var t = tasti(["Sei appelli l'anno", "Tre appelli l'anno"], function (k) {
+        q.forEach(function (x, i) { x.classList.toggle("via", k === 1 && i % 2 === 1); x.textContent = k ? i / 2 + 1 | 0 : i + 1; });
+        r.forEach(function (x, i) { x[0].style.setProperty("--q", (k ? 100 + v[i][1] : 100) / 1.35 + "%"); x[1].textContent = k ? (v[i][1] > 0 ? "+" : "−") + Math.abs(v[i][1]) + "%" : "prima"; });
+      });
+      area.appendChild(g); t.scegli(0); setTimeout(function () { t.scegli(1); }, 900);
+    },
+    domande: function () { carte([].map.call(document.querySelectorAll("#prove ol > li"), function (x) { return x.textContent.trim(); }), "Un'altra domanda"); },
+    obiezioni: function () {
+      var t = [].slice.call(document.querySelectorAll("main h3"));
+      carte(t.map(function (x) { return x.textContent.trim(); }), "Un'altra obiezione", t.map(function (x) { return "#" + (x.id || x.parentNode.id); }));
+    },
+    correlazione: function () {
+      var g = tela(400, 230), n = 160, seme = 7, X = [], E = [], i;
+      function u() { seme = (seme * 16807) % 2147483647; return seme / 2147483647; }
+      function z() { return Math.sqrt(-2 * Math.log(u())) * Math.cos(2 * Math.PI * u()); }
+      function std(a) { var m = a.reduce(function (p, q) { return p + q; }) / n, d = Math.sqrt(a.reduce(function (p, q) { return p + (q - m) * (q - m); }, 0) / n); return a.map(function (q) { return (q - m) / d; }); }
+      for (i = 0; i < n; i++) { X.push(z()); E.push(z()); }
+      X = std(X); E = std(E); var b = X.reduce(function (p, q, i) { return p + q * E[i]; }, 0) / n; E = std(E.map(function (q, i) { return q - b * X[i]; })); // residui: la correlazione mostrata è esatta
+      s("line", { x1: 0, x2: 400, y1: 208, y2: 208, "class": "base" }, g); s("text", { x: 400, y: 225, "text-anchor": "end", "class": "fascia" }, g, "gradimento →");
+      var asse = s("text", { x: 0, y: 12, "class": "fascia" }, g, "↑ apprendimento"), p = X.map(function (x) { var c = s("circle", { r: 4.5 }, g); c.style.transform = "translate(" + (200 + x * 54) + "px,105px)"; return c; });
+      var retta = s("line", { x1: -190, x2: 190, y1: 0, y2: 0, "class": "retta" }, g);
+      g.getBoundingClientRect();
+      var e = esito(true), v = [
+        ["Esame nazionale", -0.18, "Gilbert e Gilbert 2025, 160 corsi di veterinaria: all'esame esterno i corsi più graditi vanno un po' peggio.", "ρ"],
+        ["Voti nel corso", 0.35, "Gilbert e Gilbert 2025, stessi 160 corsi: dove i voti sono più alti, il gradimento è maggiore.", "ρ"],
+        ["Esame comune", 0.04, "Boring e colleghi 2016, università francese: con un esame comune e anonimo, quasi nessun legame.", "r"],
+        ["Meta-analisi", 0.12, "Uttl e colleghi 2017, tutti gli studi: legame debole.", "r"],
+        ["Meta-analisi, a parità di preparazione iniziale", -0.06, "Uttl e colleghi 2017, solo gli studi che ne tengono conto: nessun legame.", "r"]];
+      tasti(v.map(function (x) { return x[0]; }), function (k) {
+        var r = v[k][1]; asse.textContent = k === 1 ? "↑ voti nel corso" : "↑ apprendimento";
+        p.forEach(function (c, i) { c.style.transform = "translate(" + (200 + X[i] * 54) + "px," + (108 - (r * X[i] + Math.sqrt(1 - r * r) * E[i]) * 32) + "px)"; });
+        retta.style.transform = "translate(200px,108px) rotate(" + -Math.atan(r * 32 / 54) * 180 / Math.PI + "deg)";
+        e.c.textContent = v[k][3] + " = " + v[k][1].toFixed(2).replace(".", ",").replace("-", "−"); e.t.textContent = v[k][2];
+      }).scegli(0);
+    }
+  };
+  if (scene[palco.dataset.scena]) scene[palco.dataset.scena]();
+})();
+</script>

@@ -1,0 +1,85 @@
+---
+title: "Voti, premi, appelli: da dove cominciare"
+image: /assets/social/spunti.jpg
+image-alt: "Da dove si comincia?"
+subtitle: "Spunti per discuterne, senza un pacchetto già pronto"
+---
+
+::: {.palco data-scena="domande"}
+Da tenere in tasca quando qualcuno propone un nuovo premio o indicatore.
+:::
+
+::: {.tesi}
+Il grosso, qui, è culturale. Prima di cambiare le regole vorremmo cambiare il modo in cui ne parliamo.
+:::
+
+Non abbiamo una riforma da far approvare. Ci piacerebbe che di voti, premi e appelli si discutesse con la stessa curiosità, e la stessa pignoleria, che mettiamo nel discutere i dati di una ricerca. Quelli che seguono sono spunti. Qualcuno sarà sbagliato, e ci interessa capire quale.
+
+## Parlare dei voti che diamo
+
+Dei punteggi di soddisfazione, nei Consigli di corso di studio, si parla di continuo. E dei voti che diamo? Quand'è l'ultima volta che ci siamo chiesti insieme che cosa distingue un 27 da un 30, o quando si merita la lode?
+
+Eppure chi insegna fa i conti ogni giorno con questo problema, di solito da solo. La soddisfazione di chi ascolta si gioca su un equilibrio delicato tra la qualità degli obiettivi e un po' di condiscendenza, che ben dosata può anche fare bene. Aggiungo un argomento difficile, o faccio un ripasso in più?
+
+Varrebbe la pena parlarne anche con gli studenti. Che cosa si aspettano da un voto? Preferirebbero un 30 che prendono tutti o un 27 che dice qualcosa?
+
+## Cinque domande da tenere in tasca {#prove}
+
+Quando si discute di un nuovo premio, di una soglia o di un indicatore, può aiutare chiedersi:
+
+1. Quale comportamento vogliamo ottenere?
+2. Come sappiamo che questo numero lo misura?
+3. Qual è il modo più facile per alzarlo senza ottenere il risultato?
+4. Come ci accorgeremo degli effetti, anche di quelli che non volevamo?
+5. E se non funziona, quando ci fermiamo?
+
+Sono più o meno le domande che faremmo a un articolo da revisionare. Valgono anche per le idee qui sotto.
+
+## Qualche strada da esplorare
+
+### Riconoscere chi insegna, in un altro modo {#premi}
+
+I questionari sono preziosi se letti dentro i corsi di studio, domanda per domanda e insieme ai commenti. Per dire grazie a chi insegna forse c'è di meglio: per esempio tenere conto di chi negli anni ha fatto più ore di lezione o più sessioni d'esame.
+
+E chi è alle prime esperienze, di che cosa avrebbe bisogno?
+
+A insegnare si impara spesso per prove ed errori, trovandosi quasi all'improvviso a gestire decine di ore di lezione. E in genere ci si sente soli.
+
+Un collega più esperto con cui preparare il primo corso, o che ogni tanto venga in aula, potrebbe aiutare più di un attestato. Nelle scuole, del resto, il riscontro degli studenti migliora l'insegnamento soprattutto quando i docenti [ricevono un aiuto per usarlo](https://doi.org/10.1007/s11092-024-09450-9).
+
+### Dare un contesto ai voti {#contesto}
+
+Un 110 e lode che ha preso il 16% dei laureati e uno che ha preso il 60% oggi si leggono allo stesso modo. Si potrebbe scrivere accanto al voto quanti, nello stesso corso, hanno preso quel voto o uno più alto. Il voto resterebbe quello deciso dal docente, senza tetti né quote. [Come funziona, con pregi e limiti →](approfondimenti/percentili.qmd)
+
+Lo stesso contesto farebbe comodo a chi coordina i corsi, che oggi vede la soddisfazione [molto più facilmente dei voti](padova.qmd#asimmetria).
+
+### Provare con meno appelli {#appelli}
+
+A [Bologna](appelli.qmd) è andata bene. Andrebbe bene anche altrove? Si potrebbe provare in qualche insegnamento, come faremmo per uno studio: confrontandolo con insegnamenti simili, decidendo prima che cosa guardare e offrendo più sostegno durante il corso. Con un'attenzione in più per chi lavora, ha figli, è malato o ha una disabilità.
+
+### Guardare anche che cosa si impara {#misure}
+
+I voti alti sono meritati? Per saperlo servirebbe uno sguardo indipendente da chi insegna. Le possibilità sono diverse e nessuna è perfetta:
+
+::: {.impila .favore}
+| Strumento | A favore | Contro |
+|:-----|:-----|:-----|
+| Prova comune a più insegnamenti dello stesso tipo | Poco costosa, vicina ai contenuti | Richiede accordo tra docenti |
+| Valutatori esterni, a campione | Controllano il metro e non solo gli studenti | Costano tempo |
+| Test nazionali sulle competenze (il TECO dell'ANVUR, che dovrebbe diventare [obbligatorio per tutti i corsi](fondi.qmd#teco)) | Confrontabili tra atenei | Se non contano per lo studente, l'impegno può essere basso; se contano troppo, si insegna per il test |
+| Risultati negli esami successivi | Dati già disponibili | Vale solo per materie in sequenza |
+:::
+
+Intanto c'è un'abitudine che non costa niente. Quando un indicatore di velocità migliora, dare un'occhiata anche alla preparazione. Aumentano gli studenti in corso? Bene. E come vanno negli esami successivi? [Perché tutti vogliono meno fuori corso →](approfondimenti/fuoricorso.qmd)
+
+## Che cosa può fare ciascuno
+
+Molto si può fare senza aspettare nessuno. Chi insegna può spiegare in aula che cosa distingue un voto dall'altro, e confrontare qualche prova con un collega. Chi studia può usare i commenti dei questionari per raccontare che cosa non ha funzionato, e che cosa invece è servito anche se era faticoso. Chi siede in una commissione può portare una delle cinque domande.
+
+::: {.qui}
+A Psicologia siamo in tanti a costruire questionari, verificarne la validità e progettare esperimenti. Ci sembra un buon posto da cui cominciare a ragionarne insieme, anche (e volentieri) con chi non è d'accordo.
+:::
+
+::: {.avanti}
+Hai dei dubbi? [Domande e obiezioni →](approfondimenti/obiezioni.qmd)
+:::

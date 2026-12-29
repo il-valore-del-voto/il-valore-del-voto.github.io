@@ -1,0 +1,116 @@
+---
+title: "Che cosa premiano i fondi alle università"
+image: /assets/social/fondi.jpg
+image-alt: "Che cosa finanzia lo Stato?"
+subtitle: "Lo Stato conta i crediti, i tempi e la soddisfazione, non che cosa si è imparato"
+---
+
+::: {.palco data-scena="fondi"}
+Dai decreti [982/2026](https://www.mur.gov.it/it/atti-e-normativa/decreto-ministeriale-n-982-del-29-07-2026) e [773/2024](https://www.mur.gov.it/sites/default/files/2024-07/Decreto%20Ministeriale%20n.%20773%20del%2010-06-2024.pdf), semplificati: le voci hanno pesi molto diversi. [Come funziona →](#come)
+:::
+
+::: {.tesi}
+Un ateneo può ricevere più fondi se i suoi studenti vanno avanti, o se sono soddisfatti. Con quale preparazione escano, per ora, non glielo chiede nessuno.
+:::
+
+:::: {.numeri}
+::: {}
+[38%]{.num} del fondo statale 2026 si divide in base al numero di studenti, esclusi quelli fuori corso da più di un anno
+
+[[DM 982/2026](https://www.mur.gov.it/it/atti-e-normativa/decreto-ministeriale-n-982-del-29-07-2026), al netto delle quote vincolate]{.fonte}
+:::
+
+::: {}
+[20%]{.num} della quota premiale dipende da indicatori come i crediti al primo anno e la soddisfazione dei laureandi, rilevata a fine corso e [non con le OPIS](#soddisfazione)
+
+[[DM 773/2024](https://www.mur.gov.it/sites/default/files/2024-07/Decreto%20Ministeriale%20n.%20773%20del%2010-06-2024.pdf), art. 6 e tabella 6]{.fonte}
+:::
+
+::: {}
+[0]{.num} indicatori ministeriali misurano, per ora, le competenze raggiunte. [Il TECO potrebbe cambiare le cose](#teco)
+
+[Conteggio nostro sugli indicatori del [DM 773/2024](https://www.mur.gov.it/sites/default/files/2024-07/Decreto%20Ministeriale%20n.%20773%20del%2010-06-2024.pdf)]{.fonte}
+:::
+::::
+
+## Come lo Stato divide i fondi {#come}
+
+Il fondo di finanziamento ordinario (FFO) è la principale entrata statale delle università. Una parte segue la storia di ogni ateneo, un'altra la ricerca. Qui ci interessano le voci che dipendono dagli studenti, e sono soprattutto tre.
+
+**Il costo standard** guarda quanti sono. Per il 2026 il [decreto 982/2026](https://www.mur.gov.it/it/atti-e-normativa/decreto-ministeriale-n-982-del-29-07-2026) distribuisce così il **38%** del fondo, al netto delle quote con vincolo di destinazione. Secondo il [decreto 1166/2024](https://www.mur.gov.it/sites/default/files/2024-09/Decreto%20Ministeriale%20n.%201166%20del%2007-08-2024.pdf) si contano gli studenti in corso e quelli al primo anno fuori corso. Dal secondo anno fuori corso in poi uno studente non conta più. Attenzione, però: non è un premio a chi ha pochi ritardatari. Chi è molto in ritardo vale zero, e se si laurea o se ne va la quota [non cambia](approfondimenti/fuoricorso.qmd#zero).
+
+**La quota premiale** guarda i risultati. Il [decreto 773/2024](https://www.mur.gov.it/sites/default/files/2024-07/Decreto%20Ministeriale%20n.%20773%20del%2010-06-2024.pdf) ne assegna il 60% alla ricerca, il 20% al reclutamento dei docenti e il restante 20% a dieci indicatori uguali per tutti gli atenei statali. Tra questi ci sono i crediti acquisiti al primo anno e la soddisfazione dei laureandi.
+
+**I programmi di ateneo** sono progetti finanziati a parte, con molti meno soldi. Qui è ogni ateneo a scegliere su quali indicatori farsi valutare, e se manca gli obiettivi restituisce una parte dei fondi.
+
+## Che cosa misura il ministero, e che cosa no
+
+Questi sono gli indicatori del [decreto 773/2024](https://www.mur.gov.it/sites/default/files/2024-07/Decreto%20Ministeriale%20n.%20773%20del%2010-06-2024.pdf) più vicini alla didattica:
+
+| Che cosa si misura | Indicatore | Dove conta |
+|:---|:---------|:----|
+| Avanzamento | Studenti che passano al secondo anno con almeno 40 crediti (A, a) | Quota premiale |
+| Gradimento | Laureandi complessivamente soddisfatti del corso di laurea, dal questionario AlmaLaurea (C, a) | Quota premiale |
+| Velocità | Laureati entro la durata normale del corso (A, d) | Programmi, se scelto |
+| Lavoro | Laureati magistrali occupati a un anno dal titolo (B, k) | Programmi, se scelto |
+| Competenze | Solo la quota di studenti che *partecipa* alle indagini sull'efficacia della didattica (A, f), non i risultati | Programmi, se scelto |
+
+L'ultima riga merita una seconda lettura. Gli strumenti per misurare le competenze esistono, il ministero incoraggia a usarli, e poi conta quanti studenti hanno *partecipato*. Come sia andata, l'indicatore non lo dice.
+
+### Il TECO, in arrivo per tutti {#teco}
+
+Qualcosa però si muove. L'ANVUR, l'agenzia che valuta le università, ha un test sulle competenze degli studenti, il TECO, finora volontario. Lo stesso [decreto 773/2024](https://www.mur.gov.it/sites/default/files/2024-07/Decreto%20Ministeriale%20n.%20773%20del%2010-06-2024.pdf) (art. 8) obbliga gli atenei a sottoporre gli studenti a test di questo tipo, con risultati confrontabili nel tempo e tra corsi, e ne prevede l'estensione a tutti i corsi di studio dall'anno accademico 2026/27. Il [programma ANVUR 2026-2028](https://anvur.amministrazionetrasparente.cineca.it/archiviofile/anvur/ATTI%20GENERALI/Piani%20delle%20attivit%C3%A0/Piano-attivit%C3%A0-ANVUR-2026-28.pdf) parla di un'estensione progressiva, a partire soprattutto dall'area sanitaria.
+
+Non è ancora la realtà di tutti i corsi. E i risultati sono pensati per l'accreditamento, cioè per l'autorizzazione periodica dei corsi: nei documenti che abbiamo letto non c'è scritto che serviranno a dividere i fondi. Sarebbe comunque la prima volta che quello che gli studenti sanno fare viene misurato dappertutto. Con quali vantaggi e quali rischi? Ne parliamo negli [spunti](spunti.qmd#misure).
+
+### Quale soddisfazione? Non quella delle OPIS {#soddisfazione}
+
+Qui è facile confondersi. Le OPIS, le opinioni degli studenti, sono i questionari che si compilano per ogni insegnamento. L'indicatore ministeriale usa un'altra fonte, il questionario AlmaLaurea, che si compila una volta sola, alla vigilia della laurea, e chiede un giudizio sull'intero corso. Conta come soddisfatto chi risponde almeno "più sì che no" (la definizione è riportata nella [relazione 2024 dell'Università di Genova](https://unige.it/sites/unige.it/files/2025-05/Relazione%20del%20Rettore%20sui%20risultati%20dell%27attivit%C3%A0%20di%20ricerca%20formazione%20trasferimento%20tecnologico%202024_0.pdf), alla voce C_a; per gli atenei fuori da AlmaLaurea si usano i dati che comunicano loro).
+
+Quindi un docente con OPIS alte non porta, per questo, un euro in più dal ministero. Le OPIS contano per altre vie, di cui parliamo nelle pagine su [opinioni](opinioni.qmd) e [premi](premi.qmd).
+
+### Come si migliorano quei numeri?
+
+Fin qui i documenti. Il resto è un nostro ragionamento. L'intenzione è buona, non lasciare indietro nessuno. Ma come ci si arriva? Con più tutorato e una didattica migliore, che costano. Oppure con esami più facili, che non costano niente. Visto da Roma, il risultato può essere lo stesso.
+
+## Pagare gli esami superati: un precedente italiano
+
+Che cosa succede quando si finanziano gli esami superati? In Italia lo abbiamo già provato. Nel 2008 Manuel Bagues, Mauro Sylos Labini e Natalia Zinovyeva hanno [studiato](https://doi.org/10.1093/cesifo/ifn011) il sistema allora in vigore, che premiava gli atenei proprio così. I voti variavano molto tra atenei e corsi, e le differenze sembravano dipendere dalla severità più che dalla preparazione. I dipartimenti che andavano meglio su quell'indicatore, poi, avevano laureati che andavano **peggio** nel mercato del lavoro.
+
+I criteri di oggi sono diversi, ma l'idea di pagare l'avanzamento senza guardare l'apprendimento è rimasta.
+
+## Che cosa dice l'Europa dell'università italiana
+
+L'Italia ha davvero pochi laureati, e ci mettono molto. Secondo il [rapporto 2026 della Commissione europea](http://publications.europa.eu/resource/cellar/6f9d0be8-5f63-11f1-9af0-01aa75ed71a1.0001.03/DOC_1) è laureato il 31,1% dei 25-34enni, contro il 44,8% dell'Unione (siamo penultimi). Il 43,8% degli studenti non ha finito la triennale nemmeno tre anni dopo la durata prevista, mentre nei 25 paesi UE con dati la quota è del 32,5%.
+
+Tra le cause il rapporto mette alcuni disincentivi del sistema italiano, cioè esami ripetibili liberamente, nessun minimo annuale di crediti e nessun obbligo di frequenza. Ne parliamo nella pagina sugli [appelli](appelli.qmd).
+
+Poi propone una cosa che **non condividiamo**, legare i finanziamenti alle valutazioni dei corsi da parte degli studenti e ai tassi di completamento. Lo segnaliamo perché una fonte va citata anche quando ci dà torto. Le nostre ragioni sono nelle pagine su [opinioni](opinioni.qmd) e [premi](premi.qmd).
+
+## Più titoli, più competenze?
+
+Fino a un certo punto. L'indagine OCSE sulle competenze degli adulti misura direttamente che cosa le persone sanno fare, con una prova uguale in tutti i paesi. Nella comprensione dei testi il punteggio va da 0 a 500, e la media italiana è 245.
+
+Come si leggono questi punti? L'OCSE li divide in livelli, larghi [circa 50 punti](https://educacionfpydeportes.gob.es/dam/jcr:a8e49b84-bc36-4225-ba3e-353fa97c7f6b/insightsinterpretations.pdf). Al livello 1 si capiscono testi brevi, con le informazioni in evidenza. Ai livelli 4 e 5 si affrontano testi lunghi, e se ne colgono anche i significati nascosti. Cinquanta punti in più, insomma, vogliono dire salire di un gradino.
+
+In Italia, tra i 25 e i 65 anni, chi ha una laurea o un altro titolo terziario supera in media di **19 punti** chi si è fermato al diploma: poco più di un terzo di gradino. Nella media OCSE la distanza è di **33 punti**, circa due terzi (le frazioni sono un calcolo nostro). E i laureati italiani ottengono in media un punteggio più basso dei diplomati finlandesi ([scheda OCSE sull'Italia, 2024](https://inapp.gov.it/wp-content/uploads/Non-organizzati/PIAAC_IIc_Country-note_IT.pdf)).
+
+Dipende da molte cose, a cominciare dalla scuola, e riguarda generazioni diverse. Resta il fatto che contare i titoli non equivale a contare le competenze.
+
+## Il caso degli studenti in corso {#fuoricorso}
+
+Tra tutti questi numeri ce n'è uno di cui nelle commissioni didattiche si parla più che degli altri: quanti studenti sono in corso. Compare nei fondi, nell'accreditamento, nelle classifiche, negli obiettivi di ateneo. È solo questione di soldi?
+
+A guardare bene, no. Per il fondo statale uno studente al primo anno fuori corso vale quanto uno in corso. Per gli indicatori dell'ANVUR e per la [classifica Censis](https://www.censis.it/wp-content/uploads/2026/07/Nota-metodologica-completa-2026-1.pdf), invece, è già fuori. Sul primo anno di ritardo, secondo noi, pesa soprattutto la reputazione. [Chi guarda quel numero, e perché →](approfondimenti/fuoricorso.qmd)
+
+::: {.limiti}
+Questi documenti mostrano quali comportamenti il sistema premia. Non dimostrano che un certo ateneo, o un certo docente, abbia abbassato le richieste per ottenere fondi. Per saperlo servirebbero misure dell'apprendimento confrontabili nel tempo, che oggi non ci sono.
+:::
+
+::: {.qui}
+Tra i laureati magistrali del 2025 in Psicologia a Padova il 73,7% ha finito in corso, contro il 69,5% di Psicologia in Italia ([AlmaLaurea](https://www2.almalaurea.it/cgi-php/universita/statistiche/visualizza.php?anno=2025&corstipo=LS&ateneo=70019&facolta=tutti&gruppo=6&livello=2&area4=tutti&pa=70019&classe=tutti&postcorso=tutti&isstella=0&presiui=tutti&disaggregazione=&LANG=it&CONFIG=profilo)). È un buon risultato per gli indicatori. Se sia un buon risultato anche per la preparazione non lo sappiamo, perché non lo misuriamo.
+:::
+
+::: {.avanti}
+Avanti: [che cosa dicono davvero le opinioni degli studenti →](opinioni.qmd)
+:::

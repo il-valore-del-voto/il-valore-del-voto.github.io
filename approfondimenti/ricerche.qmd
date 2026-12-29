@@ -1,0 +1,59 @@
+---
+title: "Le ricerche sulle opinioni degli studenti"
+image: /assets/social/ricerche.jpg
+image-alt: "Che cosa dicono gli studi?"
+subtitle: "Che cosa è stato fatto, come, e quanto pesa"
+---
+
+::: {.palco data-scena="biscotti"}
+Curve teoriche. I tre valori vengono da un solo esperimento, [Hessler e colleghi 2018](https://doi.org/10.1111/medu.13627).
+:::
+
+In inglese si chiamano *student evaluations of teaching* (SET) e si studiano da quasi un secolo. Qui riassumiamo gli studi che citiamo nel sito, con i loro limiti.
+
+## Gradimento e apprendimento
+
+La domanda è: gli studenti dei docenti più apprezzati imparano di più? Per rispondere serve una misura dell'apprendimento indipendente dal docente.
+
+::: {.impila}
+| Studio | Come | Risultato |
+|:---|:-----|:-----|
+| [Uttl, White e Gonzalez 2017](https://doi.org/10.1016/j.stueduc.2016.08.007) | Meta-analisi di 97 confronti tra gruppi paralleli dello stesso corso | Legame debole (r = 0,12, intervallo di confidenza da 0,03 a 0,21) corretto per gli effetti dei piccoli studi; nullo (r = −0,06, da −0,17 a 0,07) tenendo conto della preparazione iniziale |
+| [Uttl, Cnudde e White 2019](https://doi.org/10.7717/peerj.7225) | Meta-analisi degli stessi confronti, divisi per periodo e per conflitto di interessi degli autori | r = 0,31 negli studi prima del 1981, 0,06 in quelli dal 1981 in poi. Quasi zero quando gli autori non hanno interessi in gioco |
+| [Stroebe 2020](https://doi.org/10.1080/01973533.2020.1756817) | Rassegna: sei studi sui voti nei corsi successivi, compresi Braga e Carrell | Legame negativo in cinque studi, assente in uno |
+| [Boring, Ottoboni e Stark 2016](https://doi.org/10.14293/S2199-1006.1.SOR-EDU.AETBZC.v1) | Francia: 23.001 questionari, 379 docenti, esame finale comune e anonimo | Legame quasi nullo (r = 0,04) |
+| [Braga, Paccagnella e Pellizzari 2014](https://doi.org/10.1016/j.econedurev.2014.04.002) | Bocconi: studenti assegnati a caso ai docenti, risultati nei corsi successivi | Legame negativo: chi prepara meglio riceve opinioni peggiori. Le opinioni risentono perfino del tempo atmosferico |
+| [Carrell e West 2010](https://doi.org/10.1086/653808) | Accademia dell'aeronautica degli Stati Uniti: studenti assegnati a caso | Chi fa andar bene gli studenti nel proprio esame è più apprezzato, ma i suoi studenti vanno peggio nei corsi avanzati |
+| [Gilbert e Gilbert 2025](https://doi.org/10.1186/s12909-025-06896-3) | Veterinaria: 160 corsi, esame nazionale esterno | Opinioni più alte dove i voti sono più alti (ρ = 0,35), leggermente più basse dove l'esame esterno va meglio (ρ = −0,18) |
+:::
+
+Abbiamo letto i valori di Uttl, White e Gonzalez 2017 in due lavori che li riportano, cioè Uttl, Cnudde e White 2019 e Stroebe 2020.
+
+Le meta-analisi più vecchie trovavano legami più forti: in [Cohen 1981](https://doi.org/10.3102/00346543051003281) r = 0,43. Uttl e colleghi sostengono che dipendeva soprattutto da studi molto piccoli.
+
+## Che cosa sposta il punteggio
+
+::: {.impila}
+| Studio | Come | Risultato |
+|:---|:-----|:-----|
+| [Bertoni, Rettore e Rocco 2024](https://doi.org/10.1016/j.labeco.2024.102567) | Dati amministrativi di un grande ateneo italiano: economia, ingegneria civile, giurisprudenza e medicina | Almeno un terzo delle differenze tra i giudizi sullo stesso corso dipende dallo stile di risposta. In una simulazione, le graduatorie tra corsi ne escono molto alterate |
+| [Hessler e colleghi 2018](https://doi.org/10.1111/medu.13627) | Esperimento: 118 studenti di medicina divisi a caso in 20 gruppi, metà con i biscotti | Giudizi migliori con i biscotti, su docenti (d = 0,68), materiale (0,66) e corso (0,51) |
+| [Youmans e Jee 2007](https://doi.org/10.1080/00986280701700318) | Sei gruppi dello stesso corso; in tre, cioccolato offerto prima del questionario | Giudizi più alti nei gruppi con il cioccolato |
+| [Spooren, Brockx e Mortelmans 2013](https://doi.org/10.3102/0034654313496870) | Rassegna della letteratura | La validità resta discussa; molti fattori estranei alla didattica sono associati ai punteggi |
+:::
+
+## Effetti sui voti
+
+[Stroebe 2020](https://doi.org/10.1080/01973533.2020.1756817) riassume le prove di un circolo: gli studenti premiano i corsi facili e i voti generosi, i docenti hanno bisogno di buone opinioni, quindi conviene essere generosi. [Langbein 2008](https://doi.org/10.1016/j.econedurev.2006.12.003) lo descrive come un gioco razionale per ciascuno e dannoso per tutti.
+
+Le prove vengono soprattutto dagli Stati Uniti, dove le opinioni pesano molto sulle carriere. In Italia pesano meno, almeno finora. Quanto conti qui questo meccanismo è una domanda aperta.
+
+## Quando il riscontro degli studenti funziona
+
+Una [meta-analisi del 2025](https://doi.org/10.1007/s11092-024-09450-9) su 23 studi, nelle scuole, trova che dare ai docenti il riscontro degli studenti migliora un po' l'insegnamento (d = 0,27). L'effetto è maggiore se i docenti ricevono un aiuto per interpretarlo e se ne discutono con gli studenti.
+
+È la differenza che ci interessa: lo stesso questionario può essere un buono strumento di lavoro e un pessimo criterio di premio.
+
+::: {.limiti}
+Quasi tutti questi studi sono stranieri, e le loro misure sono diverse: i numeri non vanno confrontati tra una riga e l'altra. Le correlazioni di Boring e di Gilbert descrivono contesti specifici. Gli studi sullo stile di risposta non dicono che le opinioni siano prive di informazione, ma che i confronti tra corsi e docenti sono poco affidabili.
+:::

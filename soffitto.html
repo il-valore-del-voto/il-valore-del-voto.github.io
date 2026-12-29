@@ -1,0 +1,65 @@
+<script>
+// Home: cento laureati contro il soffitto del 110 e lode. I dati (serieLode) li scrive R/figure.R in soffitto_dati.html.
+(function () {
+  var box = document.getElementById("soffitto");
+  if (!box || !window.serieLode) return;
+  var gruppi = [["padova", "Psicologia, Padova", "dei laureati magistrali in Psicologia a Padova"], ["italia", "Tutte le magistrali, Italia", "di tutti i laureati magistrali in Italia"]];
+  var ns = "http://www.w3.org/2000/svg", dove = 1, anno = serieLode.italia.anni.length - 1; // si apre sull'Italia nel 2025, dato pubblicato; anno = null: media degli ultimi cinque anni
+  function el(nome, attr, testo) {
+    var e = document.createElementNS(ns, nome);
+    for (var k in attr) e.setAttribute(k, attr[k]);
+    if (testo) e.textContent = testo;
+    return e;
+  }
+  function bottone(dentro, testo, azione) {
+    var b = document.createElement("button");
+    b.type = "button"; b.textContent = testo; b.onclick = azione;
+    return box.querySelector(dentro).appendChild(b);
+  }
+  var svg = el("svg", { viewBox: "0 0 400 206", role: "img" });
+  svg.appendChild(el("line", { x1: 0, x2: 3000, y1: 28, y2: 28, "class": "tetto" }));
+  svg.appendChild(el("text", { x: 0, y: 20, "class": "fascia alta" }, "110 e lode"));
+  svg.appendChild(el("text", { x: 0, y: 120, "class": "fascia" }, "tutti gli altri voti"));
+  var punti = [];
+  for (var i = 0; i < 100; i++) {
+    var c = el("circle", { r: 8, cx: 0, cy: 0 });
+    c.style.transform = "translate(" + (10 + (i * 37) % 380) + "px, 330px)";
+    c.style.transitionDelay = (i * 7) + "ms";
+    punti.push(svg.appendChild(c));
+  }
+  box.querySelector(".scena").appendChild(svg);
+  var bGruppi = gruppi.map(function (g, k) { return bottone(".scelte", g[1], function () { dove = k; mostra(); }); });
+  var anni = serieLode.padova.anni, ultimo = anni[anni.length - 1];
+  var bAnni = anni.map(function (a, k) {
+    var b = bottone(".anni", "", function () { anno = k; mostra(); });
+    b.innerHTML = '<span class="asta"></span><span class="et">\u2019' + String(a).slice(2) + "</span>";
+    if (a === ultimo) b.className = "vero";
+    return b;
+  });
+  var bVero = bottone(".media", ultimo + ", dato ufficiale", function () { anno = anni.length - 1; mostra(); });
+  var bMedia = bottone(".media", "Media " + (ultimo - 4) + "-" + ultimo, function () { anno = null; mostra(); });
+  function mostra() { // riscrive anche la frase .chi che sta in index.qmd: se cambia una, cambiare l'altra
+    var s = serieLode[gruppi[dove][0]], x = anno === null ? s.media : s.lode[anno], n = Math.round(x);
+    punti.forEach(function (p, i) {
+      var su = i < n, j = su ? i : i - n, righe = su ? 3 : 4;
+      p.style.transform = "translate(" + (10 + Math.floor(j / righe) * 20) + "px, " + ((su ? 40 : 136) + (j % righe) * 20) + "px)";
+      p.setAttribute("class", su ? "lode" : "");
+    });
+    var vero = anni[anno] === ultimo, quando = anno === null ? "tra il " + (ultimo - 4) + " e il " + ultimo : "nel " + anni[anno];
+    box.querySelector(".cifrona").textContent = (vero ? s.lode[anno].toFixed(1).replace(".", ",") : n) + "%";
+    box.querySelector(".chi").textContent = gruppi[dove][2] + " " + quando + ' ha preso "110 e lode"' + (vero ? " (dato AlmaLaurea)." : " (nostra stima).");
+    svg.setAttribute("aria-label", n + " pallini su cento contro la linea del 110 e lode");
+    bGruppi.forEach(function (b, k) { b.setAttribute("aria-pressed", k === dove); });
+    bAnni.forEach(function (b, k) {
+      b.setAttribute("aria-pressed", k === anno);
+      b.classList.toggle("dentro", anno === null && k >= anni.length - 5);
+      b.setAttribute("aria-label", anni[k] + ": " + Math.round(s.lode[k]) + "%");
+      b.title = anni[k] + ": " + Math.round(s.lode[k]) + "%" + (anni[k] === ultimo ? "" : " (stima)");
+      b.firstChild.style.height = s.lode[k] * 1.25 + "px";
+    });
+    bMedia.setAttribute("aria-pressed", anno === null); bVero.setAttribute("aria-pressed", vero);
+  }
+  svg.getBoundingClientRect(); // fissa la posizione di partenza, poi i pallini salgono
+  mostra();
+})();
+</script>

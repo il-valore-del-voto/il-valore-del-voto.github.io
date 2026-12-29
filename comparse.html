@@ -1,0 +1,39 @@
+<script>
+// comparse allo scorrimento ("scroll reveal"): titoli, numeri, figure, tabelle e riquadri entrano quando arrivano sullo schermo.
+// Il testo corrente resta fermo. Senza JavaScript, o con le animazioni ridotte, la pagina è semplicemente già tutta visibile.
+(function () {
+  if (!("IntersectionObserver" in window) || matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+  var tipi = { // selettore: animazione (gli stili .entra-* sono in styles.scss)
+    "main h2, main h3, .punto > .cifra": "lato",
+    "main figure img, .qui": "svela",
+    ".pitto svg": "pezzi",
+    ".quadro tbody td .si, .quadro tbody td .no": "scatto",
+    ".tesi, .numeri > div, .premessa > div, .giro > div, .richieste li, main blockquote, main tbody tr, .limiti, .breve, .avanti": "sale"
+  };
+  var tutti = Object.keys(tipi).join(","), attesa = new Set();
+  function entra(e, ritardo) {
+    attesa.delete(e); oss.unobserve(e); e.classList.remove("attesa");
+    if (ritardo === null) return;
+    e.style.setProperty("--ritardo", ritardo + "ms"); e.classList.add("entra-" + e.dataset.entra);
+  }
+  var oss = new IntersectionObserver(function (voci) {
+    var n = 0;
+    voci.forEach(function (v) {
+      if (v.isIntersecting) entra(v.target, Math.min(n++ * 80, 480)); // chi arriva insieme entra in fila
+      else if (v.boundingClientRect.top < 0) entra(v.target, null);   // già superato, per esempio con un'ancora
+    });
+  }, { rootMargin: "0px 0px -12% 0px" });
+  document.querySelectorAll(tutti).forEach(function (e) {
+    var quadro = e.matches("tr") && e.closest(".quadro"); // nei quadri sì/no entrano le caselle, non le righe
+    if (quadro || e.closest(".palco") || (e.parentElement.closest(tutti) && !e.closest(".quadro"))) return;
+    if (e.getBoundingClientRect().top < innerHeight) return; // quello che si vede subito non si nasconde
+    for (var k in tipi) if (e.matches(k)) { e.dataset.entra = tipi[k]; break; }
+    if (e.dataset.entra === "pezzi") [].forEach.call(e.children, function (x, i, a) { x.style.setProperty("--i", i / a.length); });
+    e.classList.add("attesa"); attesa.add(e); oss.observe(e);
+  });
+  // in fondo alla pagina non deve restare niente di nascosto
+  addEventListener("scroll", function () {
+    if (attesa.size && innerHeight + scrollY >= document.documentElement.scrollHeight - 4) Array.from(attesa).forEach(function (e) { entra(e, 0); });
+  }, { passive: true });
+})();
+</script>

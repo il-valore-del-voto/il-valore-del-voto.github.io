@@ -1,0 +1,90 @@
+project:
+  type: website
+  output-dir: docs
+  render:
+    - "*.qmd"
+    - "approfondimenti/*.qmd"
+  resources:
+    - assets/fonts/*
+    - assets/social/*.jpg
+    - assets/favicon-180.png
+    - data/*.csv
+    - .nojekyll
+    - figs/*_m.png
+
+website:
+  title: "Il valore del voto"
+  description: "Voti, incentivi e formazione all'università. Un manifesto basato sui dati, nato a Psicologia a Padova."
+  favicon: assets/favicon.svg
+  search:
+    location: navbar
+    type: overlay
+  site-url: &base https://enricotoffalini.github.io/il-valore-del-voto
+  open-graph:
+    locale: it_IT
+  twitter-card:
+    card-style: summary_large_image
+  navbar:
+    background: primary
+    collapse-below: xl
+    pinned: true
+    left:
+      - text: "Voti [di laurea]{.sotto}"
+        href: voti.qmd
+      - text: "Fondi [alle università]{.sotto}"
+        href: fondi.qmd
+      - text: "Opinioni [degli studenti]{.sotto}"
+        href: opinioni.qmd
+      - text: "Premi [ai docenti]{.sotto}"
+        href: premi.qmd
+      - text: "Appelli [d'esame]{.sotto}"
+        href: appelli.qmd
+      - text: "Psicologia [i dati di Padova]{.sotto}"
+        href: padova.qmd
+      - text: "Spunti [da dove cominciare]{.sotto}"
+        href: spunti.qmd
+      - text: "Per capire meglio [ricerche, dubbi, dati]{.sotto}"
+        menu:
+          - text: "Fuori corso [perché tutti ne vogliono meno]{.sotto}"
+            href: approfondimenti/fuoricorso.qmd
+          - text: "Domande e obiezioni [di chi studia e di chi insegna]{.sotto}"
+            href: approfondimenti/obiezioni.qmd
+          - text: "Le ricerche [opinioni degli studenti e apprendimento]{.sotto}"
+            href: approfondimenti/ricerche.qmd
+          - text: "Un contesto per il voto [quanti hanno preso lo stesso]{.sotto}"
+            href: approfondimenti/percentili.qmd
+          - text: "Dati, metodo e fonti [per ricontrollare tutto]{.sotto}"
+            href: approfondimenti/dati.qmd
+  page-footer:
+    left: |
+      Iniziativa personale di docenti di Psicologia dell'Università di Padova. Non è un sito istituzionale e non rappresenta l'Ateneo.
+    right: |
+      [Dati e fonti](/approfondimenti/dati.qmd)
+
+social-base: *base
+
+filters:
+  - link-esterni.lua
+  - social.lua
+
+format:
+  html:
+    theme: [cosmo, styles.scss]
+    toc: true
+    title-block-banner: "#9b0014"
+    title-block-banner-color: "#ffffff"
+    toc-title: "In questa pagina"
+    toc-depth: 2
+    lang: it
+    include-in-header: icone.html
+    include-after-body:
+      - telefono.html
+      - soffitto_dati.html
+      - scene.html
+      - nuvole.html
+      - comparse.html
+    link-external-newwindow: true
+    link-external-icon: false
+    fig-cap-location: bottom
+    anchor-sections: false
+    smooth-scroll: true

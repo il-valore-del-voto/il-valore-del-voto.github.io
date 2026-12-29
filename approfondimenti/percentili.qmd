@@ -1,0 +1,56 @@
+---
+title: "Dare un contesto al voto di laurea"
+image: /assets/social/percentili.jpg
+image-alt: "In quanti hanno preso il mio voto?"
+subtitle: "Lo stesso 110 e lode, ma si vede quanti l'hanno preso"
+---
+
+::: {.palco data-scena="certificato"}
+Certificato immaginario, percentuali vere: due magistrali di Psicologia a Padova, laureati 2025 ([dati](../padova.qmd)).
+:::
+
+::: {.tesi}
+Due persone si presentano allo stesso concorso, tutte e due con 110 e lode. Per una era un voto raro, per l'altra la norma. Chi legge non lo saprà mai.
+:::
+
+## Due corsi, lo stesso voto
+
+Prendiamo due magistrali di Psicologia dell'Università di Padova, laureati 2025 ([dati AlmaLaurea](../padova.qmd)). Ogni cerchio è un laureato su cento, in rosso chi ha preso 110 e lode.
+
+:::: {.coppia}
+::: {}
+**Corso A.** Il 110 e lode l'ha preso il 16%.
+
+![](../figs/cento_16.svg){fig-alt="Cento cerchi, 16 rossi"}
+:::
+
+::: {}
+**Corso B.** Il 110 e lode l'ha preso il 60%.
+
+![](../figs/cento_60.svg){fig-alt="Cento cerchi, 60 rossi"}
+:::
+::::
+
+Chi si è laureato nel corso A è più bravo? Non necessariamente. Ma le due informazioni non sono equivalenti, e un certificato potrebbe dirlo con mezza riga: *110 e lode, come il 16% dei laureati dello stesso corso*. Nessun voto cambia, nessuna quota da rispettare.
+
+## Un voto con il contesto esiste già
+
+- **In Europa.** La [guida ECTS](https://education.ec.europa.eu/education-levels/higher-education/inclusive-and-connected-higher-education/european-credit-transfer-and-accumulation-system) prevede che gli atenei pubblichino la distribuzione dei voti, per convertirli da un paese all'altro. L'Università di Padova [lo fa](https://www.unipd.it/tabella-ects-conversione-voti), ma per classe di laurea: tutti i corsi della stessa classe hanno la stessa tabella.
+- **All'Università di Padova.** L'[Open Badge di laurea](https://blog.bestr.it/en/node/139) riporta già il voto finale e la media degli esami in confronto con gli altri studenti dello stesso corso.
+- **A Harvard.** Insieme al tetto alle A, i docenti hanno [approvato](https://current.fas.harvard.edu/stories/faculty-decisively-approve-grading-changes) l'uso interno della posizione percentile media per assegnare onori e premi.
+
+Manca l'ultimo passo, cioè portare questa informazione dove si decide davvero: sul certificato, nei bandi, nelle selezioni.
+
+## Pregi e limiti
+
+| A favore | Contro |
+|:--|:--|
+| Non tocca i voti né la libertà di chi valuta | Può aumentare la competizione tra studenti |
+| Toglie il vantaggio di avere un metro generoso | In un corso molto selettivo un buon laureato può risultare a metà classifica |
+| Usa dati che ci sono già | Con pochi laureati il dato è instabile: servono più anni insieme |
+
+Il secondo limite è il più serio. Per questo il contesto va messo **accanto** al voto, senza sostituirlo, e andrebbe letto insieme a una descrizione del corso.
+
+## Prova tu
+
+In questa [applicazione interattiva](https://enricotoffalini-voti-percentili.share.connect.posit.cloud/) si può vedere che cosa succede a voti e percentili quando cambiano la severità dei docenti e la preparazione degli studenti. **Usa dati simulati**: serve a ragionare, non a dimostrare.

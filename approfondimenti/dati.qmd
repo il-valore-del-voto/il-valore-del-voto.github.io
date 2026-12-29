@@ -1,0 +1,107 @@
+---
+title: "Dati, metodo e fonti"
+image: /assets/social/dati.jpg
+image-alt: "Come si rifanno i conti?"
+subtitle: "Tutto quello che serve per ricontrollarci"
+---
+
+## Le nostre regole
+
+1. **Fonti pubbliche.** Con le due eccezioni qui sotto, e nessuna informazione su singole persone.
+2. **Grafici nostri.** I dati altrui sono citati e ridisegnati, le figure non sono copiate.
+3. **Una figura, uno studio.** Non mettiamo nello stesso grafico numeri di ricerche diverse. Quando un numero è calcolato o stimato da noi, o un'idea è un nostro ragionamento, è scritto lì accanto.
+4. **Anche ciò che ci dà torto.** Se una fonte dice qualcosa contro la nostra tesi, lo scriviamo.
+5. **Posizioni personali.** Questo sito non rappresenta l'Università di Padova né la Scuola di Psicologia.
+
+### Due eccezioni {#eccezioni}
+
+- **110 e lode nelle magistrali di Psicologia a Padova prima del 2025.** AlmaLaurea pubblica la quota solo per l'ultimo anno. Per chi ha iniziato tra il 2014 e il 2020 ci basiamo su dati interni, e per questo restiamo sul generico ("più della metà", "poco più di un terzo").
+- **Il premio ai ricercatori per il 2024/25.** In Ateneo la conferma è nota, ma in rete non abbiamo trovato un documento da linkare. I numeri che riportiamo sono quelli pubblici, del 2023/24.
+
+## Dati da scaricare
+
+::: {.impila .file}
+| File | Contenuto | Fonte |
+|:----------|:---------|:-------|
+| [lode_gruppi_2025.csv](../data/lode_gruppi_2025.csv) | 110 e lode e voto medio per gruppo disciplinare, Italia e Padova, magistrali biennali | AlmaLaurea, laureati 2025 |
+| [lode_livelli_2025.csv](../data/lode_livelli_2025.csv) | Voti di laurea in quattro fasce (110 e lode, 105-110, 100-104, meno di 100), triennali e magistrali, Psicologia e tutti i corsi, Padova e Italia | AlmaLaurea, laureati 2025 |
+| [lode_psicologia_padova_2025.csv](../data/lode_psicologia_padova_2025.csv) | Voti di laurea negli 11 corsi magistrali di Psicologia a Padova | AlmaLaurea, laureati 2025 |
+| [lode_italia_stima.csv](../data/lode_italia_stima.csv) | Quota di 110 e lode in tutte le magistrali italiane, 2012-2025: stima nostra, tranne il 2025 | Elaborazione su dati AlmaLaurea |
+| [lode_atenei_2025.csv](../data/lode_atenei_2025.csv) | 110 e lode e voto medio nelle magistrali, ateneo per ateneo | AlmaLaurea, laureati 2025 |
+| [voto_magistrali_italia_serie.csv](../data/voto_magistrali_italia_serie.csv) | Voto medio di laurea magistrale in Italia, 2012-2025 | AlmaLaurea |
+| [lode_psicologia_atenei_2025.csv](../data/lode_psicologia_atenei_2025.csv) | 110 e lode e voto medio nelle magistrali di Psicologia, ateneo per ateneo | AlmaLaurea, laureati 2025 |
+| [lode_psicologia_padova_stima.csv](../data/lode_psicologia_padova_stima.csv) | Quota di 110 e lode in magistrale a Psicologia, Padova, 2012-2025: stima nostra, tranne il 2025 | Elaborazione su dati AlmaLaurea |
+| [voto_psicologia_padova_serie.csv](../data/voto_psicologia_padova_serie.csv) | Voto medio di laurea magistrale in Psicologia a Padova, 2005-2025 | AlmaLaurea |
+| [voto_italia_serie.csv](../data/voto_italia_serie.csv) | Voto medio di laurea in Italia, 2015-2025 | AlmaLaurea, Rapporto 2026, figura 9.1 |
+| [ects_psicologia_padova_2526.csv](../data/ects_psicologia_padova_2526.csv) | Voti degli esami a Psicologia, triennali e magistrali | Università di Padova, tabelle ECTS 2025/26 |
+| [bologna_appelli.csv](../data/bologna_appelli.csv) | Effetti stimati del passaggio da sei a tre appelli | Bratti, Granato e Havari 2026 |
+| [opinioni_apprendimento.csv](../data/opinioni_apprendimento.csv) | Correlazioni tra opinioni, voti e apprendimento, studio per studio | Gilbert e Gilbert 2025, Boring e colleghi 2016, Uttl e colleghi 2017 |
+| [soddisfazione_biscotti.csv](../data/soddisfazione_biscotti.csv) | Effetto dei biscotti sui giudizi degli studenti | Hessler e colleghi 2018 |
+:::
+
+I dati AlmaLaurea si possono riprodurre per fini non commerciali citando la fonte. Li abbiamo consultati il 28 dicembre 2026.
+
+## Come leggere i dati
+
+- **Magistrali biennali.** Quando scriviamo "laureati magistrali" intendiamo le lauree biennali, senza le magistrali a ciclo unico come Medicina o Giurisprudenza.
+- **La lode.** Nelle medie AlmaLaurea il 110 e lode vale 113. Una media di 107 non è quindi "107 su 110".
+- **Le fasce di voto.** AlmaLaurea divide i voti di laurea in quattro fasce: 110 e lode, da 105 a 110, da 100 a 104, meno di 100. I singoli voti dentro ogni fascia non li pubblica.
+- **110 e lode nel tempo.** AlmaLaurea pubblica la quota di 110 e lode solo per il 2025. Per gli anni precedenti abbiamo soltanto il voto medio, da cui ricaviamo una [stima](#stima).
+- **Confronti nel tempo.** Prima del 2012 circa i dati nazionali mescolano laureati vecchi e nuovi, per il passaggio alla riforma del 3+2. Per questo la serie italiana parte dal 2015. Nel 2025 sono compresi anche due atenei telematici, che abbassano un po' la media.
+- **Dati mancanti.** Per i gruppi con pochissimi laureati a Padova AlmaLaurea non pubblica il dato. Li abbiamo esclusi dal grafico di confronto.
+- **Tabelle ECTS.** Contano gli esami, non gli studenti. Le nostre percentuali sono calcolate sui numeri assoluti.
+
+### La stima dei 110 e lode anno per anno {#stima}
+
+Riguarda le magistrali, a Psicologia a Padova e in tutta Italia, [in questo grafico](../padova.qmd#stima) e nell'[apertura del sito](../index.qmd).
+
+1. Abbiamo preso le magistrali di Psicologia di 33 atenei, laureati 2025: quelli con almeno 40 laureati e un voto medio di almeno 103.
+2. Una regressione, pesata per il numero di laureati, dice quanto cambia la quota di 110 e lode quando cambia il voto medio: circa 7,4 punti percentuali per ogni punto di voto.
+3. Siamo partiti dal 41,3% osservato a Padova nel 2025 e siamo tornati indietro con i voti medi di ogni anno.
+
+La fascia del grafico è di 4,7 punti in più o in meno, lo scarto tipico tra atenei con la stessa media. Non è un intervallo di confidenza. Usando come riferimento gli undici corsi di Padova al posto degli atenei, la pendenza scende a circa 5 punti e il massimo del 2022 passa da circa 52% a circa 49%: la salita e la discesa restano, un po' meno ripide. Il metodo suppone che il legame tra media e lodi, visto tra atenei nel 2025, valga anche negli anni a Padova. Il conteggio vero, anno per anno, chiuderebbe la questione.
+
+**Italia.** Il procedimento è lo stesso, con tutte le magistrali di 72 atenei: circa 6 punti percentuali per ogni punto di voto, e uno scarto tipico di 2,9. Nel 2025 sono entrati nei dati due atenei telematici, uno dei quali con pochissime lodi (2,3%). Per poter confrontare gli anni li abbiamo tolti: la quota del 2025 passa dal 40,7% pubblicato al 42,8%.
+
+**Perché la media di cinque anni.** Un anno solo dipende troppo da quale si sceglie. La media dei laureati 2021-2025, pesata per il loro numero, è circa 48% a Psicologia a Padova (46% con la pendenza più bassa) e 44% in Italia. Su dieci anni, dal 2016, sarebbe circa 45% e 44%.
+
+## Che cosa ci manca
+
+Alcune informazioni sarebbero decisive e non sono pubbliche, o non le abbiamo trovate:
+
+- la quota di 110 e lode, anno per anno, in ogni corso italiano;
+- una valutazione degli effetti dei premi basati sulla soddisfazione;
+- misure dell'apprendimento confrontabili tra corsi e atenei, con i risultati e non solo la partecipazione;
+- la distribuzione dei voti per singolo insegnamento: a Padova le tabelle pubbliche si fermano alla classe di laurea;
+- quanto pesano gli indicatori nelle decisioni delle commissioni didattiche;
+- il numero di appelli per insegnamento e i loro esiti, ateneo per ateneo.
+
+Se qualcuno le ha, ci farebbe molto comodo vederle.
+
+## Documenti ufficiali
+
+- ANVUR, [Linee guida 2026 per i Nuclei di valutazione](https://www.anvur.it/sites/default/files/2026-03/LG_Nuclei_2026.pdf)
+- ANVUR, [Proposta di linee guida sulla rilevazione delle opinioni degli studenti, 2019](https://www.anvur.it/sites/default/files/2025-02/Proposta-LG-rilevazione-opinioni-studenti-2019.pdf)
+- Ministero dell'università, [DM 982/2026, criteri del fondo ordinario](https://www.mur.gov.it/it/atti-e-normativa/decreto-ministeriale-n-982-del-29-07-2026)
+- Ministero dell'università, [DM 1166/2024, costo standard per studente](https://www.mur.gov.it/sites/default/files/2024-09/Decreto%20Ministeriale%20n.%201166%20del%2007-08-2024.pdf)
+- Ministero dell'università, [DM 773/2024, programmazione 2024-2026 e indicatori](https://www.mur.gov.it/sites/default/files/2024-07/Decreto%20Ministeriale%20n.%20773%20del%2010-06-2024.pdf)
+- ANVUR, [Programma delle attività 2026-2028](https://anvur.amministrazionetrasparente.cineca.it/archiviofile/anvur/ATTI%20GENERALI/Piani%20delle%20attivit%C3%A0/Piano-attivit%C3%A0-ANVUR-2026-28.pdf), per il TECO
+- Commissione europea, [Country Report Italy 2026, SWD(2026) 212](http://publications.europa.eu/resource/cellar/6f9d0be8-5f63-11f1-9af0-01aa75ed71a1.0001.03/DOC_1)
+- OCSE, [Indagine sulle competenze degli adulti, scheda sull'Italia](https://inapp.gov.it/wp-content/uploads/Non-organizzati/PIAAC_IIc_Country-note_IT.pdf)
+- OCSE, [Insights and Interpretations, 2024](https://educacionfpydeportes.gob.es/dam/jcr:a8e49b84-bc36-4225-ba3e-353fa97c7f6b/insightsinterpretations.pdf), per leggere i punteggi della stessa indagine (copia del ministero spagnolo dell'istruzione)
+- AlmaLaurea, [Rapporto 2026 sui percorsi di laurea](https://www.almalaurea.it/document-download/rapporto-almalaurea-2026-sui-percorsi-di-laurea)
+- Università di Padova, [Premialità per i ricercatori](https://www.unipd.it/premialita-rtd-didattica) e [verbale del Senato accademico, 5 novembre 2024](https://wwwassets.unipd.it/sites/default/files/pdf_imported_files/vsa05112024%2520OMISSIS.pdf)
+- ANVUR, [Nota metodologica sugli indicatori dei corsi di studio, 2023](https://www.ec.unifi.it/upload/sub/Nota_Metodologica_Versione20230403.pdf) (copia dell'Università di Firenze)
+- Università di Trento, [Linee guida per la scheda di monitoraggio annuale, 2026](https://www.unitn.it/sites/default/files/2026-02/Linee_Guida_Scheda_di_monitoraggio_annuale_%28SMA-CdS%29-2026.pdf)
+- Censis, [Nota metodologica della classifica 2026](https://www.censis.it/wp-content/uploads/2026/07/Nota-metodologica-completa-2026-1.pdf)
+- Università di Padova, [Politiche per la programmazione didattica, dicembre 2025](https://wwwassets.unipd.it/sites/default/files/pdf_imported_files/Politiche%20di%20Ateneo%20programmazione%20didattica_0.pdf) e [Piano strategico, riesame](https://wwwassets.unipd.it/sites/default/files/pdf_imported_files/Piano%20Strategico%202023-2027%20-%20Riesame_0.pdf)
+- Università di Padova, [Relazione sulle opinioni degli studenti 2023/24](https://wwwassets.unipd.it/sites/default/files/pdf_imported_files/CPQD_2025_2_Relazione%2520indagini%2520didattica%2520CPQD%25202023_24.pdf)
+- Università di Padova, [Contribuzione ed esoneri 2026/27](https://wwwassets.unipd.it/sites/default/files/2026-07/1.Bando%20ContribuzioneEsoneri%202026-27.pdf)
+- Università di Padova, [Opinioni degli studenti](https://opinionistudenti.didattica.unipd.it/) e [tabelle ECTS](https://www.unipd.it/tabella-ects-conversione-voti)
+
+## Per continuare a leggere
+
+- [Student evaluations and learning](https://www.stat.berkeley.edu/~stark/Seminars/setUCBEECS20.htm), seminario di Philip Stark
+- [gradeinflation.com](https://www.gradeinflation.com/), i voti nelle università americane dal 1940
+
+Gli articoli scientifici sono nella pagina sulle [ricerche](ricerche.qmd).

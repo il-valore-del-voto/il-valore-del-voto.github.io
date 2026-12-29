@@ -1,0 +1,98 @@
+---
+title: "Che cosa dicono le opinioni degli studenti"
+image: /assets/social/opinioni.jpg
+image-alt: "Chi valuta chi?"
+subtitle: "Preziose per migliorare un corso, inadatte a dare un voto a chi insegna"
+---
+
+::: {.palco data-scena="correlazione"}
+Punti simulati: ogni volta riproducono la correlazione riportata dallo studio indicato. [Gli studi, uno per uno](#apprendimento).
+:::
+
+::: {.tesi}
+Gli studenti più soddisfatti sono anche i più preparati? Quando la preparazione la misura qualcun altro, il legame è quasi nullo. A volte è negativo.
+:::
+
+:::: {.numeri}
+::: {}
+[−0,18]{.num} la correlazione tra gradimento dei corsi e risultati a un esame nazionale esterno, in 160 corsi di veterinaria
+
+[[Gilbert e Gilbert 2025](https://doi.org/10.1186/s12909-025-06896-3)]{.fonte}
+:::
+
+::: {}
+[0,04]{.num} quella tra gradimento dei docenti ed esame finale comune e anonimo, in un'università francese
+
+[[Boring, Ottoboni e Stark 2016](https://doi.org/10.14293/S2199-1006.1.SOR-EDU.AETBZC.v1)]{.fonte}
+:::
+
+::: {}
+[−0,06]{.num} quella stimata da una meta-analisi, negli studi che tengono conto della preparazione iniziale (0,12 in tutti gli studi)
+
+[[Uttl, White e Gonzalez 2017](https://doi.org/10.1016/j.stueduc.2016.08.007)]{.fonte}
+:::
+::::
+
+## Chi piace di più insegna meglio? {#apprendimento}
+
+Per scoprirlo serve una misura dell'apprendimento che non dipenda da quel docente: un esame comune corretto in modo anonimo, un esame esterno, i risultati nei corsi successivi. Gli studi recenti che ci sono riusciti trovano un legame debole, nullo o **negativo**.
+
+::: {.impila}
+| Studio | Chi misura la preparazione | Chi piace di più prepara meglio? |
+|:---|:-----|:-----|
+| [Gilbert e Gilbert 2025](https://doi.org/10.1186/s12909-025-06896-3), veterinaria, 160 corsi | Un esame nazionale esterno | **No, un po' peggio** (ρ = −0,18) |
+| [Braga, Paccagnella e Pellizzari 2014](https://doi.org/10.1016/j.econedurev.2014.04.002), Bocconi, studenti assegnati a caso ai docenti | I voti nei corsi successivi | **No, peggio.** I docenti che preparano meglio ricevono opinioni peggiori |
+| [Carrell e West 2010](https://doi.org/10.1086/653808), accademia dell'aeronautica degli Stati Uniti, studenti assegnati a caso ai docenti | I voti nei corsi avanzati | **No, peggio.** È più apprezzato chi fa andare bene gli studenti nel proprio esame, ma nei corsi avanzati quegli studenti vanno peggio |
+| [Boring, Ottoboni e Stark 2016](https://doi.org/10.14293/S2199-1006.1.SOR-EDU.AETBZC.v1), università francese, 379 docenti | Un esame finale comune e anonimo | **Quasi nessun legame** (r = 0,04) |
+| [Uttl, White e Gonzalez 2017](https://doi.org/10.1016/j.stueduc.2016.08.007), meta-analisi di 97 studi | Un esame comune a più gruppi dello stesso corso | **Legame debole** (r = 0,12), che sparisce tenendo conto della preparazione iniziale (r = −0,06) |
+:::
+
+Sui corsi successivi la rassegna di [Stroebe 2020](https://doi.org/10.1080/01973533.2020.1756817) conta sei studi, compresi i due della tabella. In tutti e sei il gradimento va insieme ai voti presi *in quel corso*. Con i voti presi *dopo*, in cinque il legame è negativo e in uno è assente.
+
+### Stessi corsi, due misure
+
+Lo studio di Gilbert e Gilbert fa vedere bene la differenza, perché mette a confronto le due cose negli stessi 160 corsi. Dove i voti erano più alti, anche le opinioni erano migliori. Poi gli studenti hanno fatto l'esame nazionale, e nelle materie dei corsi più graditi sono andati leggermente **peggio**.
+
+![Correlazione (ρ di Spearman) tra il gradimento di 160 corsi di veterinaria e due misure diverse: il voto mediano dato nel corso e il punteggio in un esame nazionale esterno. Grafico nostro. Fonte dei due valori: [Gilbert e Gilbert 2025](https://doi.org/10.1186/s12909-025-06896-3).](figs/opinioni_apprendimento.png){fig-alt="Due barre: correlazione del gradimento con il voto nel corso +0,35, con l'esame nazionale esterno -0,18."}
+
+## A che cosa servono i questionari
+
+Alla fine di ogni corso gli studenti compilano un questionario (le OPIS, *opinioni degli studenti*). È giusto farlo. Loro vedono cose che nessun altro vede, dal docente che arriva sempre in ritardo alle regole d'esame cambiate a metà corso, e un questionario può far emergere un problema serio in poche settimane.
+
+È anche l'uso che ne indica l'ANVUR, l'agenzia nazionale di valutazione, nelle [linee guida 2026 per i Nuclei di valutazione](https://www.anvur.it/sites/default/files/2026-03/LG_Nuclei_2026.pdf) (p. 13):
+
+> "Le opinioni degli studenti, pur non essendo adatte alla valutazione dei singoli docenti in quanto sensibili al contesto della formazione, costituiscono uno strumento essenziale per il monitoraggio e miglioramento delle attività dei Corsi di studio."
+
+In nota l'ANVUR elenca ciò che può distorcerle. Tra le altre cose: il carisma del docente, il suo genere, la generosità nei voti, il voto che lo studente si aspetta, la difficoltà della disciplina, l'affollamento della classe.
+
+## Che cosa sposta il punteggio, oltre alla didattica
+
+### I biscotti {#biscotti}
+
+In un esperimento 118 studenti di medicina sono stati divisi a caso in 20 gruppi, con gli stessi docenti e lo stesso materiale. In dieci gruppi c'erano biscotti al cioccolato a disposizione. Quei gruppi hanno dato giudizi migliori ai docenti, al corso e perfino al materiale didattico.
+
+![Differenza tra i giudizi dei gruppi con e senza biscotti, in deviazioni standard. Grafico nostro. Fonte dei tre valori: [Hessler e colleghi 2018](https://doi.org/10.1111/medu.13627).](figs/biscotti.png){fig-alt="Tre barre: giudizio sui docenti +0,68, sul materiale +0,66, sul corso nel complesso +0,51."}
+
+### Il genere di chi insegna
+
+Nell'università francese studiata da [Boring, Ottoboni e Stark 2016](https://doi.org/10.14293/S2199-1006.1.SOR-EDU.AETBZC.v1) i docenti uomini ricevevano opinioni migliori, soprattutto dagli studenti maschi. Ma i loro allievi non andavano meglio all'esame comune.
+
+### Il modo di usare la scala
+
+Sullo stesso corso c'è chi dà 6 e chi dà 9 volendo dire la stessa cosa. [Bertoni, Rettore e Rocco 2024](https://doi.org/10.1016/j.labeco.2024.102567), su dati di un grande ateneo italiano, stimano che almeno un terzo delle differenze tra i giudizi sullo stesso corso venga da qui.
+
+## Studenti o clienti?
+
+Da dove nasce questa volontà di "soddisfare" gli studenti? Forse è solo un modo pratico, economico e rassicurante di ottenere dei numeri. Forse c'è dell'altro, un clima culturale in cui chi studia è percepito sempre più come un cliente. Ma la formazione universitaria implica una responsabilità verso la società intera, che la finanzia con le tasse e poi si affida a quei laureati.
+
+::: {.limiti}
+Le opinioni non sono inutili, e gli studenti sanno giudicare molte cose. Quanto hanno imparato, però, dal questionario non si ricava. Gli studi della tabella usano misure e metodi diversi, quindi i loro numeri non vanno confrontati tra loro: conta che nessuno trovi un legame forte. Meta-analisi più vecchie lo trovavano ([Cohen 1981](https://doi.org/10.3102/00346543051003281): r = 0,43); secondo Uttl e colleghi dipendeva soprattutto da studi molto piccoli. Quasi tutte queste ricerche vengono da altri paesi e da altre discipline.
+:::
+
+::: {.qui}
+All'Università di Padova i risultati dei questionari sono [pubblici](https://opinionistudenti.didattica.unipd.it/), docente per docente. I voti assegnati [non lo sono](padova.qmd#asimmetria). Bertoni, Rettore e Rocco, che insegnano a Padova, raccomandano cautela nell'usare le opinioni per premiare o promuovere i docenti, soprattutto quando li si mette in gara tra loro. Il loro articolo è uscito nel 2024, l'anno in cui l'Ateneo ha introdotto [un premio basato su una di quelle domande](premi.qmd). Sarebbe bello che ricerca e regole, che qui abitano a pochi passi, si parlassero un po' di più.
+:::
+
+::: {.avanti}
+Per approfondire: [le ricerche, una per una](approfondimenti/ricerche.qmd). Avanti: [i premi ai docenti →](premi.qmd)
+:::

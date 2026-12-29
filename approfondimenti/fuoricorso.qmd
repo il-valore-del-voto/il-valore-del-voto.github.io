@@ -1,0 +1,118 @@
+---
+title: "Perché tutti vogliono meno studenti fuori corso"
+image: /assets/social/fuoricorso.jpg
+image-alt: "Perché conta finire in tempo?"
+subtitle: "I soldi c'entrano, ma non spiegano tutto"
+---
+
+::: {.palco data-scena="ritardo"}
+Le fonti sono nelle tabelle qui sotto.
+:::
+
+::: {.tesi}
+Che un ateneo voglia meno fuori corso è comprensibile. Ma perché, nelle commissioni didattiche, a volte sembra non esserci altro?
+:::
+
+:::: {.numeri}
+::: {}
+[38%]{.num} del fondo statale 2026 segue gli studenti in corso o fuori corso da un solo anno
+
+[[DM 982/2026](https://www.mur.gov.it/it/atti-e-normativa/decreto-ministeriale-n-982-del-29-07-2026), al netto delle quote vincolate]{.fonte}
+:::
+
+::: {}
+[6 indicatori]{.num} sulla regolarità, nel controllo dei corsi di studio di Padova
+
+[Conteggio nostro sulle [Politiche per la programmazione didattica](https://wwwassets.unipd.it/sites/default/files/pdf_imported_files/Politiche%20di%20Ateneo%20programmazione%20didattica_0.pdf)]{.fonte}
+:::
+
+::: {}
+[0]{.num} sui voti o su ciò che si è imparato, nello stesso controllo
+
+[Stesso documento]{.fonte}
+:::
+::::
+
+Abbiamo cercato nei documenti pubblici chi guarda quel numero e che cosa c'è in gioco.
+
+## Il denaro tollera un anno di ritardo, la reputazione no
+
+::: {.quadro}
+| | In corso | Primo anno fuori corso | Dal secondo anno |
+|:---|:--:|:--:|:--:|
+| **Denaro:** fondo statale | [conta]{.si} | [conta]{.si} | [non conta]{.no} |
+| **Denaro:** tasse a Padova | [normali]{.si} | [normali]{.si} | [aumentate]{.no} |
+| **Reputazione:** indicatori ANVUR iC02 e iC22 | [conta]{.si} | [non conta]{.no} | [non conta]{.no} |
+| **Reputazione:** classifica Censis | [conta]{.si} | [non conta]{.no} | [non conta]{.no} |
+:::
+
+Fonti, riga per riga: [DM 1166/2024](https://www.mur.gov.it/sites/default/files/2024-09/Decreto%20Ministeriale%20n.%201166%20del%2007-08-2024.pdf); [bando contribuzione 2026/27](https://wwwassets.unipd.it/sites/default/files/2026-07/1.Bando%20ContribuzioneEsoneri%202026-27.pdf); [nota metodologica ANVUR](https://www.ec.unifi.it/upload/sub/Nota_Metodologica_Versione20230403.pdf); [nota metodologica Censis](https://www.censis.it/wp-content/uploads/2026/07/Nota-metodologica-completa-2026-1.pdf).
+
+Chi si laurea con un anno di ritardo non toglie niente a quella quota del fondo statale. Fa però peggiorare le tabelle del suo corso. **Una buona parte della pressione, ne deduciamo, non viene dai soldi ma dai confronti e dalle classifiche.**
+
+### Avere meno ritardatari porta soldi? Non da qui {#zero}
+
+Con il costo standard, uno studente fuori corso da due anni o più vale zero. Non è una multa: smette di contare. Se domani si laurea, o lascia l'università, vale ancora zero, e la quota dell'ateneo resta la stessa. Porta soldi avere più studenti che contano, quindi più iscritti e meno abbandoni nei primi anni.
+
+E chi è in ritardo continua a pagare le tasse, se non ha un esonero. Vanno all'ateneo, e a Padova dal secondo anno fuori corso sono [più alte](https://wwwassets.unipd.it/sites/default/files/2026-07/1.Bando%20ContribuzioneEsoneri%202026-27.pdf). In cambio occupa appelli, ricevimenti e tesi, per cui lo Stato, con questa quota, non dà più niente. Se alla fine l'ateneo ci guadagni o ci perda non lo sappiamo: non abbiamo trovato un conto pubblico.
+
+Laurearsi in tempo può portare fondi per un'altra strada, molto più piccola: i programmi di ateneo, se l'ateneo ha scelto quell'indicatore.
+
+Anche sui soldi, poi, è una corsa strana. La quota da dividere è fissata: se tutti gli atenei aumentano nella stessa misura gli studenti che contano, alla fine nessuno ci guadagna.
+
+## Chi guarda il numero dei fuori corso
+
+::: {.impila}
+| Chi | Che cosa conta | Che cosa c'è in gioco |
+|:---|:-----|:-----|
+| Ministero, fondo ordinario | Studenti in corso o al primo anno fuori corso | **Denaro.** Il [38% del fondo 2026](../fondi.qmd), al netto delle quote vincolate |
+| Ministero, programmazione | Laureati nei tempi, studenti con 40 crediti al primo anno | **Denaro.** Sono tra gli [indicatori](https://www.mur.gov.it/sites/default/files/2024-07/Decreto%20Ministeriale%20n.%20773%20del%2010-06-2024.pdf) che ogni ateneo può scegliere per i propri programmi. I 40 crediti contano per tutti anche in una parte della quota premiale |
+| ANVUR | Laureati entro la durata normale del corso ([iC02, iC22](https://www.ec.unifi.it/upload/sub/Nota_Metodologica_Versione20230403.pdf)) | **Valutazione.** Sono tra gli indicatori [essenziali](https://www.unitn.it/sites/default/files/2026-02/Linee_Guida_Scheda_di_monitoraggio_annuale_%28SMA-CdS%29-2026.pdf) per l'accreditamento, da commentare ogni anno |
+| Censis | Iscritti regolari e laureati regolari | **Reputazione.** Con la persistenza al secondo anno formano [metà del punteggio](https://www.censis.it/wp-content/uploads/2026/07/Nota-metodologica-completa-2026-1.pdf) di ogni area didattica. L'altra metà è l'internazionalizzazione |
+| Studenti | Anni oltre la durata del corso | **Denaro.** A Padova dal secondo anno fuori corso le tasse [aumentano del 10%](https://wwwassets.unipd.it/sites/default/files/2026-07/1.Bando%20ContribuzioneEsoneri%202026-27.pdf), o del 40% con ISEE oltre 150.000 euro. E chi finisce in tempo può avere [punti in più](../padova.qmd) nel voto di laurea |
+:::
+
+La commissione didattica sta in mezzo. I soldi non li vede, ma ogni anno riceve gli indicatori, li confronta con quelli degli altri corsi e deve spiegare perché sono bassi. Che cosa farebbe chiunque al suo posto?
+
+## Quattro modi per ottenere lo stesso numero
+
+È un nostro ragionamento. L'unico dato è quello di Bologna, che viene da [Bratti, Granato e Havari 2026](https://doi.org/10.1016/j.euroecorev.2025.105222).
+
+::: {.impila}
+| Che cosa si fa | Quanto costa | Si impara di più? |
+|:-----|:---|:-----|
+| Tutorato, esercitazioni, recupero di chi è in difficoltà | Tempo e denaro | Probabilmente sì |
+| Carico di studio realistico e ben distribuito nell'anno | Accordo tra docenti | Probabilmente sì |
+| Meno appelli, con un calendario rivisto | Riorganizzazione | Non si sa. [A Bologna](../appelli.qmd) più crediti e meno abbandoni |
+| Programmi più corti, domande prevedibili, voti generosi | Niente | No |
+:::
+
+L'indicatore sale in tutti e quattro i casi. L'ultima strada è la più veloce e non costa niente. Ed è anche difficile accorgersene, visto che [i voti non sono pubblici](../padova.qmd#asimmetria).
+
+## Un ritardo è sempre un fallimento?
+
+C'è chi lavora, chi assiste un familiare, chi si ammala, e c'è perfino chi ripete un esame perché vuole capirlo. L'indicatore li tratta tutti allo stesso modo.
+
+Questo non vuol dire che il ritardo sia innocuo. Tasse, affitti e anni di stipendio persi pesano, soprattutto sulle famiglie con meno mezzi. Proprio per questo bisognerebbe partire dalle cause.
+
+## Cinque domande da portare in commissione
+
+1. Chi è in ritardo, e perché?
+2. Quali esami lo bloccano? Perché la materia è difficile o perché il corso è organizzato male?
+3. L'indicatore è migliorato: nel frattempo sono cambiati i programmi, le prove o i voti?
+4. Chi è passato più in fretta va bene anche negli esami successivi?
+5. Lo faremmo lo stesso, se nessuno guardasse quel numero?
+
+::: {.limiti}
+I documenti dicono chi guarda l'indicatore e con quali conseguenze, non quanto pesi nelle decisioni di una commissione: servirebbe uno studio apposito. La tabella sui quattro modi è un nostro ragionamento. Un indicatore ministeriale, inoltre, spinge nella direzione opposta: il rapporto tra studenti regolari e docenti migliora se gli studenti regolari diminuiscono.
+:::
+
+::: {.qui}
+L'Università di Padova vuole portare al [66%](https://wwwassets.unipd.it/sites/default/files/pdf_imported_files/Piano%20Strategico%202023-2027%20-%20Riesame_0.pdf) gli studenti in corso che superano almeno 40 crediti l'anno (nel 2024 erano il [64,7%](https://wwwassets.unipd.it/sites/default/files/pdf_imported_files/Misurazione%20degli%20indicatori%20strategici%20-%20Anno%202024_0.pdf)). Le [politiche per la didattica](https://wwwassets.unipd.it/sites/default/files/pdf_imported_files/Politiche%20di%20Ateneo%20programmazione%20didattica_0.pdf) approvate a dicembre 2025 prevedono un controllo di tutti i corsi, con dieci aspetti da verificare. Per quelli ancora critici nel 2029 si proporrà la disattivazione. Tra i dieci aspetti, per ora, non ci sono i voti, né quello che gli studenti hanno imparato: accanto agli altri starebbero bene.
+
+A Psicologia nel 2025 si è laureato in corso il 73,7% dei magistrali, contro il 69,5% di Psicologia in Italia. È un bel risultato, e varrebbe la pena capire da che cosa dipende.
+:::
+
+::: {.avanti}
+Torna a: [che cosa paga il sistema](../fondi.qmd). Avanti: [da dove cominciare →](../spunti.qmd)
+:::

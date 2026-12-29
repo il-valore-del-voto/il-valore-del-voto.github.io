@@ -1,0 +1,227 @@
+---
+pagetitle: "Il valore del voto"
+image: /assets/social/index.jpg
+image-alt: "Il valore del voto"
+description: "Voti, incentivi e formazione all'università. Un manifesto basato sui dati, nato a Psicologia a Padova."
+toc: false
+page-layout: full
+title-block-banner: false
+include-after-body: soffitto.html
+---
+
+::: {.eroe .piena}
+::: {.parole}
+```{=html}
+<!-- non un h1: Quarto lo sposterebbe fuori dal riquadro -->
+<div class="titolone" role="heading" aria-level="1">Il valore<br>del voto</div>
+```
+
+::: {.sotto}
+Che cosa ci dice un 110 e lode, se in Italia, in magistrale, lo prendono quattro laureati su dieci?
+:::
+:::
+
+```{=html}
+<div id="soffitto">
+<div class="scena"></div>
+<p class="esito" aria-live="polite"><span class="cifrona">40,7%</span> <span class="chi">di tutti i laureati magistrali in Italia nel 2025 ha preso "110 e lode" (dato AlmaLaurea).</span></p>
+<p class="guida">E negli altri anni? Scegline uno.</p>
+<div class="anni" role="group" aria-label="Scegli un anno di laurea"></div>
+<div class="comandi"><div class="media"></div><div class="scelte" role="group" aria-label="Scegli un gruppo di laureati"></div></div>
+<p class="rimando"><a href="padova.html#stima">Il grafico anno per anno, spiegato →</a></p>
+</div>
+```
+:::
+
+::: {.premessa}
+::: {.sotto}
+Poco. E il voto è solo il pezzo più visibile. I fondi alle università seguono i tempi di laurea, i premi ai docenti seguono il gradimento, e che cosa si sia imparato nel frattempo non lo controlla quasi nessuno. Ogni scelta avrà avuto le sue ragioni. Messe insieme, però, a nostro parere ci stanno portando verso un laureificio.
+:::
+
+::: {}
+Questo manifesto **nasce a Psicologia, a Padova, e parla per primi a noi**, perché i voti, i premi e gli appelli di cui discutiamo sono anche i nostri. Il meccanismo riguarda comunque tutta l'università italiana, qualunque sia la disciplina.
+
+Nel 2025, in Italia, ha preso 110 e lode il 40,7% dei laureati magistrali. A Psicologia a Padova, tra il 2021 e il 2025, circa il 48%: nel 2014 era un terzo, nel 2022 più o meno la metà, nel 2025 il 41,3%. In Italia la quota si muove molto meno, e nella media degli stessi cinque anni è intorno al 44% ([tutti gli anni](padova.qmd#stima)).
+
+::: {.nota}
+Lauree magistrali biennali. AlmaLaurea pubblica la quota di 110 e lode [solo per il 2025](https://www2.almalaurea.it/cgi-php/universita/statistiche/visualizza.php?anno=2025&corstipo=LS&ateneo=tutti&facolta=tutti&gruppo=tutti&livello=2&area4=tutti&pa=tutti&classe=tutti&postcorso=tutti&isstella=0&presiui=tutti&disaggregazione=gruppo&LANG=it&CONFIG=profilo); per gli altri anni la stimiamo dal voto medio ([come](approfondimenti/dati.qmd#stima)). Il dato italiano del 2025 comprende due atenei telematici appena entrati, che lo abbassano: senza, sarebbe il 42,8%. La media e gli altri anni non li contano. Per i confronti preferiamo la media di cinque anni, perché un anno solo può ingannare. Nelle triennali la quota è molto più bassa: 13,5% in Italia e 21,8% a Psicologia a Padova, nel 2025.
+:::
+:::
+:::
+
+## Sei fatti su voti, fondi e opinioni
+
+::: {.punto}
+::: {.cifra}
+40,7%
+:::
+::: {}
+### In magistrale il voto massimo è anche il più comune
+
+Sono i laureati magistrali con 110 e lode in tutta Italia, nel 2025. Altri tre su dieci hanno preso tra 105 e 110, e sotto 100 è rimasto uno su sette ([tutti i voti](voti.qmd#distribuzione)). Chi è andato molto oltre come lo dimostra? E poi dipende dal corso: a Psicologia a Padova, nello stesso anno, tra una magistrale e l'altra si andava dal 16% al 60%. Lì la nostra stima sugli ultimi cinque anni è di circa 48 su 100 ([anno per anno](padova.qmd#stima)).
+[I voti →](voti.qmd)
+
+[Fonti: AlmaLaurea, laureati 2025, [Italia](https://www2.almalaurea.it/cgi-php/universita/statistiche/visualizza.php?anno=2025&corstipo=LS&ateneo=tutti&facolta=tutti&gruppo=tutti&livello=2&area4=tutti&pa=tutti&classe=tutti&postcorso=tutti&isstella=0&presiui=tutti&disaggregazione=gruppo&LANG=it&CONFIG=profilo) e [Psicologia a Padova](https://www2.almalaurea.it/cgi-php/universita/statistiche/visualizza.php?anno=2025&corstipo=LS&ateneo=70019&facolta=tutti&gruppo=6&livello=2&area4=tutti&pa=70019&classe=tutti&postcorso=tutti&isstella=0&presiui=tutti&disaggregazione=postcorso&LANG=it&CONFIG=profilo); la media 2021-2025 è una [stima nostra](approfondimenti/dati.qmd#stima)]{.fonte}
+:::
+
+```{=html}
+<div class="pitto" aria-hidden="true"><svg viewBox="0 0 200 130"><circle cx="5" cy="11" r="4.4" style="fill:#9b0014"/><circle cx="5" cy="33" r="4.4" style="fill:#9b0014"/><circle cx="5" cy="55" r="4.4" style="fill:#9b0014"/><circle cx="5" cy="77" r="4.4" style="fill:#9b0014"/><circle cx="5" cy="99" r="4.4" style="fill:#9b0014"/><circle cx="15" cy="11" r="4.4" style="fill:#9b0014"/><circle cx="15" cy="33" r="4.4" style="fill:#9b0014"/><circle cx="15" cy="55" r="4.4" style="fill:#9b0014"/><circle cx="15" cy="77" r="4.4" style="fill:#9b0014"/><circle cx="15" cy="99" r="4.4" style="fill:#9b0014"/><circle cx="25" cy="11" r="4.4" style="fill:#9b0014"/><circle cx="25" cy="33" r="4.4" style="fill:#9b0014"/><circle cx="25" cy="55" r="4.4" style="fill:#9b0014"/><circle cx="25" cy="77" r="4.4" style="fill:#9b0014"/><circle cx="25" cy="99" r="4.4" style="fill:#9b0014"/><circle cx="35" cy="11" r="4.4" style="fill:#9b0014"/><circle cx="35" cy="33" r="4.4" style="fill:#9b0014"/><circle cx="35" cy="55" r="4.4" style="fill:#9b0014"/><circle cx="35" cy="77" r="4.4" style="fill:#9b0014"/><circle cx="35" cy="99" r="4.4" style="fill:#9b0014"/><circle cx="45" cy="11" r="4.4" style="fill:#9b0014"/><circle cx="45" cy="33" r="4.4" style="fill:#9b0014"/><circle cx="45" cy="55" r="4.4" style="fill:#9b0014"/><circle cx="45" cy="77" r="4.4" style="fill:#9b0014"/><circle cx="45" cy="99" r="4.4" style="fill:#9b0014"/><circle cx="55" cy="11" r="4.4" style="fill:#9b0014"/><circle cx="55" cy="33" r="4.4" style="fill:#9b0014"/><circle cx="55" cy="55" r="4.4" style="fill:#9b0014"/><circle cx="55" cy="77" r="4.4" style="fill:#9b0014"/><circle cx="55" cy="99" r="4.4" style="fill:#9b0014"/><circle cx="65" cy="11" r="4.4" style="fill:#9b0014"/><circle cx="65" cy="33" r="4.4" style="fill:#9b0014"/><circle cx="65" cy="55" r="4.4" style="fill:#9b0014"/><circle cx="65" cy="77" r="4.4" style="fill:#9b0014"/><circle cx="65" cy="99" r="4.4" style="fill:#9b0014"/><circle cx="75" cy="11" r="4.4" style="fill:#9b0014"/><circle cx="75" cy="33" r="4.4" style="fill:#9b0014"/><circle cx="75" cy="55" r="4.4" style="fill:#9b0014"/><circle cx="75" cy="77" r="4.4" style="fill:#9b0014"/><circle cx="75" cy="99" r="4.4" style="fill:#9b0014"/><circle cx="85" cy="11" r="4.4" style="fill:#9b0014"/><circle cx="85" cy="33" r="4.4" style="fill:#d0717c"/><circle cx="85" cy="55" r="4.4" style="fill:#d0717c"/><circle cx="85" cy="77" r="4.4" style="fill:#d0717c"/><circle cx="85" cy="99" r="4.4" style="fill:#d0717c"/><circle cx="95" cy="11" r="4.4" style="fill:#d0717c"/><circle cx="95" cy="33" r="4.4" style="fill:#d0717c"/><circle cx="95" cy="55" r="4.4" style="fill:#d0717c"/><circle cx="95" cy="77" r="4.4" style="fill:#d0717c"/><circle cx="95" cy="99" r="4.4" style="fill:#d0717c"/><circle cx="105" cy="11" r="4.4" style="fill:#d0717c"/><circle cx="105" cy="33" r="4.4" style="fill:#d0717c"/><circle cx="105" cy="55" r="4.4" style="fill:#d0717c"/><circle cx="105" cy="77" r="4.4" style="fill:#d0717c"/><circle cx="105" cy="99" r="4.4" style="fill:#d0717c"/><circle cx="115" cy="11" r="4.4" style="fill:#d0717c"/><circle cx="115" cy="33" r="4.4" style="fill:#d0717c"/><circle cx="115" cy="55" r="4.4" style="fill:#d0717c"/><circle cx="115" cy="77" r="4.4" style="fill:#d0717c"/><circle cx="115" cy="99" r="4.4" style="fill:#d0717c"/><circle cx="125" cy="11" r="4.4" style="fill:#d0717c"/><circle cx="125" cy="33" r="4.4" style="fill:#d0717c"/><circle cx="125" cy="55" r="4.4" style="fill:#d0717c"/><circle cx="125" cy="77" r="4.4" style="fill:#d0717c"/><circle cx="125" cy="99" r="4.4" style="fill:#d0717c"/><circle cx="135" cy="11" r="4.4" style="fill:#d0717c"/><circle cx="135" cy="33" r="4.4" style="fill:#d0717c"/><circle cx="135" cy="55" r="4.4" style="fill:#d0717c"/><circle cx="135" cy="77" r="4.4" style="fill:#d0717c"/><circle cx="135" cy="99" r="4.4" style="fill:#d0717c"/><circle cx="145" cy="11" r="4.4" style="fill:#d0717c"/><circle cx="145" cy="33" r="4.4" style="fill:#ecc9cd"/><circle cx="145" cy="55" r="4.4" style="fill:#ecc9cd"/><circle cx="145" cy="77" r="4.4" style="fill:#ecc9cd"/><circle cx="145" cy="99" r="4.4" style="fill:#ecc9cd"/><circle cx="155" cy="11" r="4.4" style="fill:#ecc9cd"/><circle cx="155" cy="33" r="4.4" style="fill:#ecc9cd"/><circle cx="155" cy="55" r="4.4" style="fill:#ecc9cd"/><circle cx="155" cy="77" r="4.4" style="fill:#ecc9cd"/><circle cx="155" cy="99" r="4.4" style="fill:#ecc9cd"/><circle cx="165" cy="11" r="4.4" style="fill:#ecc9cd"/><circle cx="165" cy="33" r="4.4" style="fill:#ecc9cd"/><circle cx="165" cy="55" r="4.4" style="fill:#ecc9cd"/><circle cx="165" cy="77" r="4.4" style="fill:#ecc9cd"/><circle cx="165" cy="99" r="4.4" style="fill:#ecc9cd"/><circle cx="175" cy="11" r="4.4" style="fill:#b9b2ae"/><circle cx="175" cy="33" r="4.4" style="fill:#b9b2ae"/><circle cx="175" cy="55" r="4.4" style="fill:#b9b2ae"/><circle cx="175" cy="77" r="4.4" style="fill:#b9b2ae"/><circle cx="175" cy="99" r="4.4" style="fill:#b9b2ae"/><circle cx="185" cy="11" r="4.4" style="fill:#b9b2ae"/><circle cx="185" cy="33" r="4.4" style="fill:#b9b2ae"/><circle cx="185" cy="55" r="4.4" style="fill:#b9b2ae"/><circle cx="185" cy="77" r="4.4" style="fill:#b9b2ae"/><circle cx="185" cy="99" r="4.4" style="fill:#b9b2ae"/><circle cx="195" cy="11" r="4.4" style="fill:#b9b2ae"/><circle cx="195" cy="33" r="4.4" style="fill:#b9b2ae"/><circle cx="195" cy="55" r="4.4" style="fill:#b9b2ae"/><circle cx="195" cy="77" r="4.4" style="fill:#b9b2ae"/><circle cx="195" cy="99" r="4.4" style="fill:#b9b2ae"/><text x="0" y="126">110 e lode</text><text x="84" y="126">105-110</text><text x="200" y="126" text-anchor="end">meno</text></svg></div>
+```
+:::
+
+::: {.punto}
+::: {.cifra}
+38%
+:::
+::: {}
+### I soldi seguono chi non resta indietro
+
+È la parte del fondo statale 2026, al netto delle quote vincolate, che si divide contando gli studenti in corso o fuori corso da un solo anno. Aiutarli ad arrivare in fondo è giusto, ci mancherebbe. Con quale preparazione ci arrivino, però, per ora nessun indicatore ministeriale va a vederlo, e nelle commissioni didattiche avere [meno fuori corso](approfondimenti/fuoricorso.qmd) rischia di diventare un fine in sé.
+[I fondi →](fondi.qmd)
+
+[Fonti: [DM 982/2026](https://www.mur.gov.it/it/atti-e-normativa/decreto-ministeriale-n-982-del-29-07-2026) per il 38%, [DM 773/2024](https://www.mur.gov.it/sites/default/files/2024-07/Decreto%20Ministeriale%20n.%20773%20del%2010-06-2024.pdf) per gli indicatori]{.fonte}
+:::
+
+```{=html}
+<div class="pitto" aria-hidden="true"><svg viewBox="0 0 200 110"><rect class="p" x="0" y="0" width="8" height="19"/><rect class="p" x="0" y="22" width="8" height="19"/><rect class="p" x="0" y="44" width="8" height="19"/><rect class="p" x="0" y="66" width="8" height="19"/><rect class="p" x="0" y="88" width="8" height="19"/><rect class="p" x="10" y="0" width="8" height="19"/><rect class="p" x="10" y="22" width="8" height="19"/><rect class="p" x="10" y="44" width="8" height="19"/><rect class="p" x="10" y="66" width="8" height="19"/><rect class="p" x="10" y="88" width="8" height="19"/><rect class="p" x="20" y="0" width="8" height="19"/><rect class="p" x="20" y="22" width="8" height="19"/><rect class="p" x="20" y="44" width="8" height="19"/><rect class="p" x="20" y="66" width="8" height="19"/><rect class="p" x="20" y="88" width="8" height="19"/><rect class="p" x="30" y="0" width="8" height="19"/><rect class="p" x="30" y="22" width="8" height="19"/><rect class="p" x="30" y="44" width="8" height="19"/><rect class="p" x="30" y="66" width="8" height="19"/><rect class="p" x="30" y="88" width="8" height="19"/><rect class="p" x="40" y="0" width="8" height="19"/><rect class="p" x="40" y="22" width="8" height="19"/><rect class="p" x="40" y="44" width="8" height="19"/><rect class="p" x="40" y="66" width="8" height="19"/><rect class="p" x="40" y="88" width="8" height="19"/><rect class="p" x="50" y="0" width="8" height="19"/><rect class="p" x="50" y="22" width="8" height="19"/><rect class="p" x="50" y="44" width="8" height="19"/><rect class="p" x="50" y="66" width="8" height="19"/><rect class="p" x="50" y="88" width="8" height="19"/><rect class="p" x="60" y="0" width="8" height="19"/><rect class="p" x="60" y="22" width="8" height="19"/><rect class="p" x="60" y="44" width="8" height="19"/><rect class="p" x="60" y="66" width="8" height="19"/><rect class="p" x="60" y="88" width="8" height="19"/><rect class="p" x="70" y="0" width="8" height="19"/><rect class="p" x="70" y="22" width="8" height="19"/><rect class="p" x="70" y="44" width="8" height="19"/><rect class="v" x="70" y="66" width="8" height="19"/><rect class="v" x="70" y="88" width="8" height="19"/><rect class="v" x="80" y="0" width="8" height="19"/><rect class="v" x="80" y="22" width="8" height="19"/><rect class="v" x="80" y="44" width="8" height="19"/><rect class="v" x="80" y="66" width="8" height="19"/><rect class="v" x="80" y="88" width="8" height="19"/><rect class="v" x="90" y="0" width="8" height="19"/><rect class="v" x="90" y="22" width="8" height="19"/><rect class="v" x="90" y="44" width="8" height="19"/><rect class="v" x="90" y="66" width="8" height="19"/><rect class="v" x="90" y="88" width="8" height="19"/><rect class="v" x="100" y="0" width="8" height="19"/><rect class="v" x="100" y="22" width="8" height="19"/><rect class="v" x="100" y="44" width="8" height="19"/><rect class="v" x="100" y="66" width="8" height="19"/><rect class="v" x="100" y="88" width="8" height="19"/><rect class="v" x="110" y="0" width="8" height="19"/><rect class="v" x="110" y="22" width="8" height="19"/><rect class="v" x="110" y="44" width="8" height="19"/><rect class="v" x="110" y="66" width="8" height="19"/><rect class="v" x="110" y="88" width="8" height="19"/><rect class="v" x="120" y="0" width="8" height="19"/><rect class="v" x="120" y="22" width="8" height="19"/><rect class="v" x="120" y="44" width="8" height="19"/><rect class="v" x="120" y="66" width="8" height="19"/><rect class="v" x="120" y="88" width="8" height="19"/><rect class="v" x="130" y="0" width="8" height="19"/><rect class="v" x="130" y="22" width="8" height="19"/><rect class="v" x="130" y="44" width="8" height="19"/><rect class="v" x="130" y="66" width="8" height="19"/><rect class="v" x="130" y="88" width="8" height="19"/><rect class="v" x="140" y="0" width="8" height="19"/><rect class="v" x="140" y="22" width="8" height="19"/><rect class="v" x="140" y="44" width="8" height="19"/><rect class="v" x="140" y="66" width="8" height="19"/><rect class="v" x="140" y="88" width="8" height="19"/><rect class="v" x="150" y="0" width="8" height="19"/><rect class="v" x="150" y="22" width="8" height="19"/><rect class="v" x="150" y="44" width="8" height="19"/><rect class="v" x="150" y="66" width="8" height="19"/><rect class="v" x="150" y="88" width="8" height="19"/><rect class="v" x="160" y="0" width="8" height="19"/><rect class="v" x="160" y="22" width="8" height="19"/><rect class="v" x="160" y="44" width="8" height="19"/><rect class="v" x="160" y="66" width="8" height="19"/><rect class="v" x="160" y="88" width="8" height="19"/><rect class="v" x="170" y="0" width="8" height="19"/><rect class="v" x="170" y="22" width="8" height="19"/><rect class="v" x="170" y="44" width="8" height="19"/><rect class="v" x="170" y="66" width="8" height="19"/><rect class="v" x="170" y="88" width="8" height="19"/><rect class="v" x="180" y="0" width="8" height="19"/><rect class="v" x="180" y="22" width="8" height="19"/><rect class="v" x="180" y="44" width="8" height="19"/><rect class="v" x="180" y="66" width="8" height="19"/><rect class="v" x="180" y="88" width="8" height="19"/><rect class="v" x="190" y="0" width="8" height="19"/><rect class="v" x="190" y="22" width="8" height="19"/><rect class="v" x="190" y="44" width="8" height="19"/><rect class="v" x="190" y="66" width="8" height="19"/><rect class="v" x="190" y="88" width="8" height="19"/></svg></div>
+```
+:::
+
+::: {.punto}
+::: {.cifra}
+−0,18
+:::
+::: {}
+### Uno studente soddisfatto ha imparato di più?
+
+No, se a misurarlo non è il suo docente. In 160 corsi di veterinaria il gradimento cresceva con i voti (+0,35), ma all'esame nazionale esterno i corsi più graditi andavano un po' **peggio** (−0,18). Altri studi, con esami comuni o con i voti dei corsi successivi, trovano un legame debole, nullo o negativo.
+[Le opinioni →](opinioni.qmd)
+
+[Fonte dei due numeri: [Gilbert e Gilbert 2025](https://doi.org/10.1186/s12909-025-06896-3). [Gli altri studi](opinioni.qmd#apprendimento)]{.fonte}
+:::
+
+```{=html}
+<div class="pitto" aria-hidden="true"><svg viewBox="0 0 200 110"><text x="0" y="14">Voti nel corso</text><rect class="v" x="80" y="22" width="105" height="22" style="fill:#b9b2ae"/><text x="0" y="68">Esame esterno</text><rect class="p" x="26" y="76" width="54" height="22"/><rect class="n" x="79" y="18" width="2" height="32"/><rect class="n" x="79" y="72" width="2" height="32"/></svg></div>
+```
+:::
+
+::: {.punto}
+::: {.cifra}
+500 €
+:::
+::: {}
+### A Padova la soddisfazione si premia
+
+Per il 2023/24 l'Università di Padova ha dato 107 premi da 500 euro ai ricercatori a tempo determinato con i punteggi più alti in una sola domanda, quella sulla soddisfazione complessiva. L'anno dopo lo ha [confermato](approfondimenti/dati.qmd#eccezioni). Riconoscere chi insegna bene è una buona idea. Sul metodo, però, già nel 2019 l'ANVUR scriveva che usare solo quella domanda «sarebbe del tutto inadeguato».
+[I premi →](premi.qmd)
+
+[Fonti: [Università di Padova](https://www.unipd.it/premialita-rtd-didattica) per il premio, [ANVUR 2019, p. 6](https://www.anvur.it/sites/default/files/2025-02/Proposta-LG-rilevazione-opinioni-studenti-2019.pdf) per la citazione]{.fonte}
+:::
+
+```{=html}
+<div class="pitto" aria-hidden="true"><svg viewBox="0 0 200 110"><circle class="p" cx="6" cy="8" r="4.4"/><circle class="p" cx="17" cy="8" r="4.4"/><circle class="p" cx="28" cy="8" r="4.4"/><circle class="p" cx="39" cy="8" r="4.4"/><circle class="p" cx="50" cy="8" r="4.4"/><circle class="p" cx="61" cy="8" r="4.4"/><circle class="p" cx="72" cy="8" r="4.4"/><circle class="p" cx="83" cy="8" r="4.4"/><circle class="p" cx="94" cy="8" r="4.4"/><circle class="p" cx="105" cy="8" r="4.4"/><circle class="p" cx="116" cy="8" r="4.4"/><circle class="p" cx="127" cy="8" r="4.4"/><circle class="p" cx="138" cy="8" r="4.4"/><circle class="p" cx="149" cy="8" r="4.4"/><circle class="p" cx="160" cy="8" r="4.4"/><circle class="p" cx="171" cy="8" r="4.4"/><circle class="p" cx="182" cy="8" r="4.4"/><circle class="p" cx="193" cy="8" r="4.4"/><circle class="p" cx="6" cy="25" r="4.4"/><circle class="p" cx="17" cy="25" r="4.4"/><circle class="p" cx="28" cy="25" r="4.4"/><circle class="p" cx="39" cy="25" r="4.4"/><circle class="p" cx="50" cy="25" r="4.4"/><circle class="p" cx="61" cy="25" r="4.4"/><circle class="p" cx="72" cy="25" r="4.4"/><circle class="p" cx="83" cy="25" r="4.4"/><circle class="p" cx="94" cy="25" r="4.4"/><circle class="p" cx="105" cy="25" r="4.4"/><circle class="p" cx="116" cy="25" r="4.4"/><circle class="p" cx="127" cy="25" r="4.4"/><circle class="p" cx="138" cy="25" r="4.4"/><circle class="p" cx="149" cy="25" r="4.4"/><circle class="p" cx="160" cy="25" r="4.4"/><circle class="p" cx="171" cy="25" r="4.4"/><circle class="p" cx="182" cy="25" r="4.4"/><circle class="p" cx="193" cy="25" r="4.4"/><circle class="p" cx="6" cy="42" r="4.4"/><circle class="p" cx="17" cy="42" r="4.4"/><circle class="p" cx="28" cy="42" r="4.4"/><circle class="p" cx="39" cy="42" r="4.4"/><circle class="p" cx="50" cy="42" r="4.4"/><circle class="p" cx="61" cy="42" r="4.4"/><circle class="p" cx="72" cy="42" r="4.4"/><circle class="p" cx="83" cy="42" r="4.4"/><circle class="p" cx="94" cy="42" r="4.4"/><circle class="p" cx="105" cy="42" r="4.4"/><circle class="p" cx="116" cy="42" r="4.4"/><circle class="p" cx="127" cy="42" r="4.4"/><circle class="p" cx="138" cy="42" r="4.4"/><circle class="p" cx="149" cy="42" r="4.4"/><circle class="p" cx="160" cy="42" r="4.4"/><circle class="p" cx="171" cy="42" r="4.4"/><circle class="p" cx="182" cy="42" r="4.4"/><circle class="p" cx="193" cy="42" r="4.4"/><circle class="p" cx="6" cy="59" r="4.4"/><circle class="p" cx="17" cy="59" r="4.4"/><circle class="p" cx="28" cy="59" r="4.4"/><circle class="p" cx="39" cy="59" r="4.4"/><circle class="p" cx="50" cy="59" r="4.4"/><circle class="p" cx="61" cy="59" r="4.4"/><circle class="p" cx="72" cy="59" r="4.4"/><circle class="p" cx="83" cy="59" r="4.4"/><circle class="p" cx="94" cy="59" r="4.4"/><circle class="p" cx="105" cy="59" r="4.4"/><circle class="p" cx="116" cy="59" r="4.4"/><circle class="p" cx="127" cy="59" r="4.4"/><circle class="p" cx="138" cy="59" r="4.4"/><circle class="p" cx="149" cy="59" r="4.4"/><circle class="p" cx="160" cy="59" r="4.4"/><circle class="p" cx="171" cy="59" r="4.4"/><circle class="p" cx="182" cy="59" r="4.4"/><circle class="p" cx="193" cy="59" r="4.4"/><circle class="p" cx="6" cy="76" r="4.4"/><circle class="p" cx="17" cy="76" r="4.4"/><circle class="p" cx="28" cy="76" r="4.4"/><circle class="p" cx="39" cy="76" r="4.4"/><circle class="p" cx="50" cy="76" r="4.4"/><circle class="p" cx="61" cy="76" r="4.4"/><circle class="p" cx="72" cy="76" r="4.4"/><circle class="p" cx="83" cy="76" r="4.4"/><circle class="p" cx="94" cy="76" r="4.4"/><circle class="p" cx="105" cy="76" r="4.4"/><circle class="p" cx="116" cy="76" r="4.4"/><circle class="p" cx="127" cy="76" r="4.4"/><circle class="p" cx="138" cy="76" r="4.4"/><circle class="p" cx="149" cy="76" r="4.4"/><circle class="p" cx="160" cy="76" r="4.4"/><circle class="p" cx="171" cy="76" r="4.4"/><circle class="p" cx="182" cy="76" r="4.4"/><circle class="p" cx="193" cy="76" r="4.4"/><circle class="p" cx="6" cy="93" r="4.4"/><circle class="p" cx="17" cy="93" r="4.4"/><circle class="p" cx="28" cy="93" r="4.4"/><circle class="p" cx="39" cy="93" r="4.4"/><circle class="p" cx="50" cy="93" r="4.4"/><circle class="p" cx="61" cy="93" r="4.4"/><circle class="p" cx="72" cy="93" r="4.4"/><circle class="p" cx="83" cy="93" r="4.4"/><circle class="p" cx="94" cy="93" r="4.4"/><circle class="p" cx="105" cy="93" r="4.4"/><circle class="p" cx="116" cy="93" r="4.4"/><circle class="p" cx="127" cy="93" r="4.4"/><circle class="p" cx="138" cy="93" r="4.4"/><circle class="p" cx="149" cy="93" r="4.4"/><circle class="p" cx="160" cy="93" r="4.4"/><circle class="p" cx="171" cy="93" r="4.4"/><circle class="p" cx="182" cy="93" r="4.4"/></svg></div>
+```
+:::
+
+::: {.punto}
+::: {.cifra}
+0 voti
+:::
+::: {}
+### Il gradimento è pubblico, i voti no
+
+A Padova chiunque, compresa la madre di un docente, può leggere online quanto sono soddisfatti i suoi studenti. E i voti che quel docente assegna? Non sono pubblicati, per nessun insegnamento. Se vuole conoscerli chi dirige la Scuola, deve chiederli agli uffici dell'Ateneo.
+[L'asimmetria →](padova.qmd#asimmetria)
+
+[Fonti: [opinioni degli studenti](https://opinionistudenti.didattica.unipd.it/it/public/opinione) e [tabelle dei voti](https://www.unipd.it/tabella-ects-conversione-voti), Università di Padova. La richiesta agli uffici è esperienza nostra]{.fonte}
+:::
+
+```{=html}
+<div class="pitto" aria-hidden="true"><svg viewBox="0 0 200 110"><text x="0" y="14">Gradimento</text><text x="106" y="14">Voti</text><rect class="v" x="0" y="26" width="92" height="13"/><rect class="p" x="0" y="26" width="78" height="13"/><rect class="n" x="106" y="26" width="92" height="13"/><rect class="v" x="0" y="47" width="92" height="13"/><rect class="p" x="0" y="47" width="70" height="13"/><rect class="n" x="106" y="47" width="92" height="13"/><rect class="v" x="0" y="68" width="92" height="13"/><rect class="p" x="0" y="68" width="84" height="13"/><rect class="n" x="106" y="68" width="92" height="13"/><rect class="v" x="0" y="89" width="92" height="13"/><rect class="p" x="0" y="89" width="62" height="13"/><rect class="n" x="106" y="89" width="92" height="13"/></svg></div>
+```
+:::
+
+::: {.punto}
+::: {.cifra}
+−32%
+:::
+::: {}
+### Meno appelli, e gli abbandoni sono scesi
+
+È successo a Economia, a Bologna, passando da sei a tre appelli l'anno. Gli abbandoni al primo anno sono calati di circa un terzo, mentre crediti e lauree nei tempi sono aumentati. È un caso solo, d'accordo, ma studiato bene. Perché non provare anche altrove?
+[Gli appelli →](appelli.qmd)
+
+[Fonte: [Bratti, Granato e Havari 2026](https://doi.org/10.1016/j.euroecorev.2025.105222)]{.fonte}
+:::
+
+```{=html}
+<div class="pitto" aria-hidden="true"><svg viewBox="0 0 200 110"><rect class="v" x="10" y="0" width="76" height="88"/><rect class="p" x="110" y="28.2" width="76" height="59.8"/><text x="48" y="106" text-anchor="middle">6 appelli</text><text x="148" y="106" text-anchor="middle">3 appelli</text></svg></div>
+```
+:::
+
+::::: {.buio .piena}
+## Come si arriva a un laureificio
+
+Nessuno decide di abbassare il livello. Basta che a ciascuno convenga un po'. È un nostro ragionamento, a partire dagli studi citati qui sotto.
+
+::: {.giro}
+::: {}
+**1.** Si conta quello che è facile contare: crediti, lauree nei tempi, soddisfazione.
+:::
+::: {}
+**2.** A quei numeri si legano soldi, premi e reputazione.
+:::
+::: {}
+**3.** Alleggerire comincia a convenire. Un ripasso in più, un argomento difficile in meno, un voto un po' più alto.
+:::
+::: {}
+**4.** I numeri migliorano. Se sia migliorata anche la preparazione, non l'ha misurato nessuno.
+:::
+
+::: {.ritorno}
+```{=html}
+<svg viewBox="0 0 200 200" aria-hidden="true"><g class="ruota"><path d="M100 14A86 86 0 0 1 183 78M186 100A86 86 0 0 1 122 183M100 186A86 86 0 0 1 17 122M14 100A86 86 0 0 1 78 17"/><path class="punta" d="M172 72L186 92L193 68ZM128 172L108 186L132 193ZM28 128L14 108L7 132ZM72 28L92 14L68 7Z"/></g></svg>
+```
+
+e il giro ricomincia
+:::
+:::
+:::::
+
+Si chiama legge di Goodhart: quando una misura diventa un obiettivo, smette di essere una buona misura ([Strathern 1997](https://doi.org/10.1002/(SICI)1234-981X(199707)5:3%3C305::AID-EURO184%3E3.0.CO;2-4)).
+
+A che punto siamo in Italia? È difficile dirlo. Il terzo passaggio è documentato soprattutto [all'estero](approfondimenti/ricerche.qmd), e in Italia mancano proprio le misure che servirebbero per saperlo. Il che, a pensarci, è già una risposta.
+
+> "Studenti, docenti e vertici dell'ateneo sembrano impegnati in un gioco individualmente razionale, ma socialmente distruttivo"
+>
+> [Langbein, 2008](https://doi.org/10.1016/j.econedurev.2006.12.003) (traduzione nostra)
+
+## Se l'università non decide in base all'evidenza scientifica, chi dovrebbe farlo?
+
+In aula insegniamo a non scambiare una correlazione per una causa e a diffidare di una misura mai validata. Sarebbe paradossale che l'università introducesse premi o valorizzasse indicatori senza considerare la letteratura scientifica sull'argomento.
+
+A Psicologia costruire misure, verificarne la validità e studiare gli incentivi è il mestiere di molti di noi. Cominciare da casa ci sembra il minimo.
+
+## Da dove cominciare
+
+Non abbiamo una riforma in tasca. Prima delle regole, vorremmo cambiare il modo in cui ne parliamo.
+
+::: {.richieste}
+1. **Parlare dei voti** almeno quanto parliamo della soddisfazione.
+2. **Usare i questionari per migliorare i corsi**, più che per premiare o confrontare i docenti.
+3. **Dare un contesto ai voti**, così che chi li legge capisca se sono rari o comuni.
+4. **Essere curiosi.** Provare con meno appelli, o con una prova in comune, e vedere che cosa succede.
+5. **Chiedere le prove** quando qualcuno propone un nuovo incentivo. Anche quando siamo noi.
+:::
+
+[Qualche spunto per discuterne →](spunti.qmd)
+
+::::: {.studenti .piena}
+## E se all'università ci studi?
+
+Questo manifesto non ce l'ha con te, semmai il contrario. Un 110 e lode che hanno in tanti vale meno soprattutto per chi se l'è guadagnato, e un corso che ti chiede molto può piacerti poco oggi e tornarti utile fra qualche anno. Le tue opinioni ci servono per migliorare i corsi, molto meno per fare la classifica dei docenti. Abbiamo raccolto qui le [domande e le obiezioni](approfondimenti/obiezioni.qmd) più comuni.
+:::::
+
+::: {.limiti .metodo}
+Le fonti sono pubbliche e linkate; nei due casi in cui non lo sono, [lo diciamo](approfondimenti/dati.qmd#eccezioni). I grafici li abbiamo rifatti noi e i [dati si possono scaricare](approfondimenti/dati.qmd). Quando i dati non bastano a dimostrare qualcosa, lo scriviamo. Parliamo a titolo personale, non a nome dell'Ateneo.
+:::

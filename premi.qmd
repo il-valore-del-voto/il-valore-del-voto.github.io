@@ -1,0 +1,115 @@
+---
+title: "Premiare i docenti più graditi"
+image: /assets/social/premi.jpg
+image-alt: "Un premio a chi piace di più?"
+subtitle: "All'Università di Padova la soddisfazione degli studenti può valere 500 euro a un ricercatore a tempo determinato"
+---
+
+::: {.palco data-scena="graduatoria"}
+È una simulazione con dati inventati, non i risultati del premio. Come nel premio di Padova, vince il primo 10% (qui 2 docenti su 20) e bastano 5 risposte.
+:::
+
+::: {.tesi}
+Anche se la soddisfazione misurasse la qualità della didattica, sarebbe una buona idea trasformarla in un obiettivo da massimizzare?
+:::
+
+:::: {.numeri}
+::: {}
+[1 domanda]{.num} decide il premio, quella sulla soddisfazione complessiva
+
+[[Università di Padova](https://www.unipd.it/premialita-rtd-didattica)]{.fonte}
+:::
+
+::: {}
+[5 risposte]{.num} bastano per entrare in graduatoria
+
+[[Senato accademico, 5/11/2024](https://wwwassets.unipd.it/sites/default/files/pdf_imported_files/vsa05112024%2520OMISSIS.pdf)]{.fonte}
+:::
+
+::: {}
+[107 premi]{.num} da 500 euro per il 2023/24, solo a ricercatori a tempo determinato
+
+[[Università di Padova](https://www.unipd.it/premialita-rtd-didattica), decreto]{.fonte}
+:::
+::::
+
+## Come funziona il premio dell'Università di Padova
+
+Le regole sono pubbliche, sul [sito dell'Ateneo](https://www.unipd.it/premialita-rtd-didattica) e nel [verbale del Senato accademico del 5 novembre 2024](https://wwwassets.unipd.it/sites/default/files/pdf_imported_files/vsa05112024%2520OMISSIS.pdf). I risultati e la spesa sono nel [decreto di assegnazione](https://wwwassets.unipd.it/sites/default/files/pdf_imported_files/DR%2520d_urgenza%2520premio-riconoscim%2520a%2520Ricercatori.pdf.pdf).
+
+| | |
+|:---|:---------|
+| **Chi concorre** | Ricercatori a tempo determinato (RTDa, RTDb, RTT) a tempo pieno, cioè chi non è ancora professore. I professori associati e ordinari no |
+| **Che cosa conta** | Il punteggio della domanda sulla "soddisfazione complessiva" |
+| **Quali corsi** | Almeno 15 ore di didattica e almeno 5 risposte di studenti frequentanti |
+| **Come si vince** | Si entra nel primo 10% del proprio corso di studio: 500 euro lordi. Entro il 25%: attestato di merito |
+| **Chi è escluso** | Chi ha un altro insegnamento sotto la mediana del proprio corso di studio |
+| **Risultato 2023/24** | 704 ricercatori a tempo determinato valutati, 107 premi, 192 attestati |
+| **Spesa 2023/24** | 71.855,85 euro |
+
+Il premio è nato per il 2023/24 ed è stato confermato per il 2024/25 (di questa conferma [non abbiamo un documento pubblico](approfondimenti/dati.qmd#eccezioni)). È ancora un'iniziativa giovane, e forse è il momento migliore per ragionarci sopra.
+
+L'intenzione è buona, e la condividiamo: chi insegna bene merita di essere riconosciuto, e succede di rado. Sullo strumento, invece, abbiamo qualche perplessità, per almeno tre motivi.
+
+## Perché il criterio del premio ci lascia perplessi
+
+### 1. Una domanda sola è poco
+
+Lo diceva già l'ANVUR nel 2019, nella [proposta di linee guida](https://www.anvur.it/sites/default/files/2025-02/Proposta-LG-rilevazione-opinioni-studenti-2019.pdf) sul questionario (p. 6):
+
+> "Sarebbe del tutto inadeguato utilizzare il solo item dedicato alla soddisfazione complessiva come sintesi della scheda, sia per l'autovalutazione sia in vista della progettazione di indicatori."
+
+Il premio si basa proprio su quella domanda. Nel 2026 la stessa agenzia è tornata sul punto, nelle [linee guida per i Nuclei di valutazione](https://www.anvur.it/sites/default/files/2026-03/LG_Nuclei_2026.pdf) (p. 13):
+
+> "Le opinioni degli studenti, pur non essendo adatte alla valutazione dei singoli docenti in quanto sensibili al contesto della formazione, costituiscono uno strumento essenziale per il monitoraggio e miglioramento delle attività dei Corsi di studio."
+
+E in nota spiega perché:
+
+> "È nota la possibilità di distorsioni in base a caratteristiche dei docenti (effetto Dr. Fox, reputazione, carisma, status, genere, generosità nei voti), dei rispondenti [...], degli insegnamenti (carico di studio, difficoltà della disciplina, livello, affollamento della classe)."
+
+Sono quindi un riscontro prezioso per migliorare un corso. Una graduatoria con un premio in fondo, però, valuta proprio i singoli docenti.
+
+### 2. La graduatoria è fragile
+
+Con cinque risposte si entra in graduatoria. Basta quindi uno studente un po' più severo, o un po' più generoso, per spostare un docente di molte posizioni. Tre economisti dell'Università di Padova, [Bertoni, Rettore e Rocco 2024](https://doi.org/10.1016/j.labeco.2024.102567), hanno studiato il problema su dati di un grande ateneo italiano, con una simulazione: il modo in cui ciascuno usa la scala e il caso, insieme, alterano molto l'ordine dei corsi. Per questo invitano alla cautela nell'usare le opinioni per premiare o promuovere, soprattutto quando i docenti sono messi in gara tra loro. È il caso di questo premio.
+
+### 3. Prima o poi cambia il modo di insegnare
+
+È un nostro ragionamento, non il risultato di uno studio. Chi insegna, noi compresi, prepara un corso in modo diverso a seconda della domanda che si fa.
+
+| Devo massimizzare la qualità della formazione? | Devo massimizzare la soddisfazione? |
+|:--|:--|
+| Cerco di essere più chiaro | Cerco di essere più chiaro |
+| Tengo alto il livello delle richieste | Abbasso il livello delle richieste |
+| Introduco un argomento difficile | Faccio un ripasso in più |
+| Verifico se sanno ragionare | Verifico se hanno memorizzato |
+| Do voti che distinguono | Faccio capire che sarò di manica larga |
+| | Porto i cioccolatini |
+
+La prima riga è la stessa, e questo spiega perché l'idea del premio sembri sensata. È dalla seconda in poi che le strade si dividono. Un'ovvia considerazione economica suggerisce che si comincerà dai fattori che costano meno. Chi non si piega al gioco lo fa solo per un surplus di etica individuale, cioè per lo sforzo di restare indifferente agli incentivi.
+
+Anche in medicina la soddisfazione è molto usata come indicatore di qualità. [Fenton e colleghi 2012](https://doi.org/10.1001/archinternmed.2011.1662) hanno seguito un campione nazionale di circa 52.000 adulti americani. A parità di condizioni di salute e di altre caratteristiche, il quarto più soddisfatto delle cure andava un po' meno al pronto soccorso del quarto meno soddisfatto, ma aveva più ricoveri, spese più alte e una mortalità superiore del 26%. Lo studio è osservazionale e non dimostra una causa. Riguarda i pazienti, non gli studenti. Però mostra che piacere e fare bene possono essere due cose diverse.
+
+## E se togliessimo i 500 euro? {#reputazione}
+
+Qualcosa cambierebbe, ma non tutto. L'incentivo resta soprattutto sociale. Nella nostra esperienza, nei Consigli di corso di studio e di dipartimento questi punteggi si discutono spesso, e a lungo, anche solo per capire come arrivare ancora più in alto. A Padova, poi:
+
+- la soddisfazione di ogni insegnamento è [online, con il nome del docente](https://opinionistudenti.didattica.unipd.it/it/public/opinione), se ci sono almeno cinque risposte di frequentanti;
+- la [relazione annuale di Ateneo](https://wwwassets.unipd.it/sites/default/files/pdf_imported_files/CPQD_2025_2_Relazione%2520indagini%2520didattica%2520CPQD%25202023_24.pdf) elenca i corsi di studio in cui almeno il 10% delle valutazioni è sotto il 6;
+- la quota di valutazioni sotto il 6 rientra nel [controllo periodico](https://wwwassets.unipd.it/sites/default/files/pdf_imported_files/Politiche%20di%20Ateneo%20programmazione%20didattica_0.pdf) dei corsi, e nei [piani dei dipartimenti](https://wwwassets.unipd.it/sites/default/files/pdf_imported_files/Piano%20Strategico%20del%20Dipartimento_2026-2028_2.pdf) c'è quella dei docenti sotto il 6.
+
+Una soglia così bassa ha senso, perché serve a scoprire i problemi gravi. Ma quel numero gira anche dove nessuna regola lo prevede. In una commissione, in un corridoio, nella testa di chi deve preparare un esame e *pensa* che qualcuno, prima o poi, lo guarderà. Quanto pesa? Non lo sappiamo. Ma non ce ne chiamiamo fuori: insegniamo anche noi, e un punteggio alto fa piacere e fa comodo anche a noi.
+
+Con chi ha ricevuto il premio non ce l'abbiamo, ovviamente. Ce l'abbiamo con il criterio, anche quando ci favorisce.
+
+::: {.limiti}
+Non abbiamo prove che il premio di Padova abbia già cambiato il modo di insegnare o di dare i voti, e non abbiamo trovato nessuna valutazione pubblica dei suoi effetti. Sarebbe utile averne una.
+:::
+
+::: {.qui}
+Il premio riguarda solo i ricercatori a tempo determinato. Associati e ordinari, che hanno già un posto stabile, non concorrono. L'incentivo arriva quindi proprio ai colleghi in posizione più delicata, per i quali un punteggio basso può pesare di più. Si calcola dentro ogni corso di studio e mette quindi in fila persone che dovrebbero progettare insieme lo stesso percorso. A Psicologia le competenze per costruire una misura migliore non mancano. [Qualche idea →](spunti.qmd#premi)
+:::
+
+::: {.avanti}
+Avanti: [quante volte si può ripetere un esame →](appelli.qmd)
+:::

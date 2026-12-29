@@ -1,0 +1,6 @@
+<script>
+// sul telefono usa la versione stretta dei grafici
+if (window.matchMedia("(max-width: 767px)").matches) {
+  document.querySelectorAll('figure img[src*="figs/"][src$=".png"]').forEach(function (i) { i.src = i.getAttribute("src").replace(".png", "_m.png"); });
+}
+</script>
